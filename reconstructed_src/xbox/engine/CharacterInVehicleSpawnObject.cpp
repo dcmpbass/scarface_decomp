@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/CharacterInVehicleSpawnObject.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/CharacterInVehicleSpawnObject.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 8 functions matched (37.50%). NOT COMPLETE YET.
-// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 8 functions matched (50.00%). NOT COMPLETE YET.
+// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -94,6 +94,35 @@ void CharacterInVehicleSpawnObject::vfunc_37()
         r_esi += 1;
         r_ebx += 4;
     } while (r_esi < 4);
+}
+
+// ============================================================================
+// [VERIFIED] CharacterInVehicleSpawnObject::vfunc_39 (0x001D99A0, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_001D99A0.cpp --va 0x001D99A0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x001D99A0
+// tool: Claude Haiku
+
+extern "C" float DAT_0039D584;
+extern "C" float DAT_0039D664;
+extern "C" float DAT_0039DDE4;
+
+class Class_001D99A0
+{
+public:
+    float sub_001D99A0(int a1, int a2);
+    char m_pad00[0x23C];
+    float m_Field23C;
+};
+
+float Class_001D99A0::sub_001D99A0(int a1, int a2)
+{
+    if (m_Field23C >= DAT_0039D584) {
+        return *(volatile float*)&m_Field23C + DAT_0039D664;
+    }
+    return DAT_0039DDE4;
 }
 
 // ============================================================================

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_ReactToDangerReaction.cpp (6 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_ReactToDangerReaction.cpp (7 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 6 of 9 functions matched (66.67%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 7 of 9 functions matched (77.78%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -255,6 +255,18 @@ void* AITask_ReactToDangerReaction::vfunc_00()
 {
     return DAT_004295D8;
 }
+
+// ============================================================================
+// [VERIFIED] AITask_ReactToDangerReaction::vfunc_50 (0x00127A20, 25 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00127A20
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_00109480(int);
+class Class_00127A20 { public: void sub_00127A20(); char m_pad00[0x54]; int m_Field54; };
+void Class_00127A20::sub_00127A20() { sub_00109480(this ? (int)&m_Field54 : 0); }
 
 // ============================================================================
 // [VERIFIED] AITask_ReactToDangerReaction::vfunc_00 (0x0017EC20, 4 B)

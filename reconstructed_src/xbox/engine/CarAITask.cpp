@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/CarAITask.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/CarAITask.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 3 functions matched (66.67%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 3 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -63,5 +61,33 @@ CarAITask* CarAITask::vfunc_01(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] CarAITask::vfunc_29 (0x00146100, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00146100
+// tool: Claude Haiku
+
+struct Base_0014A630 { void sub_0014A630(int a); };
+struct Base_00098B90 { void sub_00098B90(int a); };
+
+class Class_00146100 {
+public:
+    char m_pad00[0x28];
+    void sub_00146100(int a1);
+};
+
+void Class_00146100::sub_00146100(int a1)
+{
+    ((Base_0014A630*)this)->sub_0014A630(a1);
+    ((Base_00098B90*)((char*)this + 0x2C))->sub_00098B90(a1);
+    if (a1 != 0) {
+        ((Base_00098B90*)((char*)this + 0x28))->sub_00098B90(*(int*)(a1 + 0xCC));
+    } else {
+        ((Base_00098B90*)((char*)this + 0x28))->sub_00098B90(0);
+    }
 }
 

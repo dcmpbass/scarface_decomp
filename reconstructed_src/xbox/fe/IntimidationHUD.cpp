@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/IntimidationHUD.cpp (5 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/IntimidationHUD.cpp (6 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 5 of 11 functions matched (45.45%). NOT COMPLETE YET.
-// The 6 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 6 of 11 functions matched (54.55%). NOT COMPLETE YET.
+// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -62,6 +62,37 @@ public:
 float IntimidationHUD::vfunc_41()
 {
     return DAT_003BDC94;
+}
+
+// ============================================================================
+// [VERIFIED] IntimidationHUD::vfunc_46 (0x001A37C0, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A37C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003BDDC8[];
+
+class Class_00193C60
+{
+public:
+    int sub_00193C60();
+    void sub_00193540(int a, char* b);
+};
+
+class Class_001A37C0
+{
+public:
+    int sub_001A37C0();
+};
+
+int Class_001A37C0::sub_001A37C0()
+{
+    Class_00193C60* self = (Class_00193C60*)this;
+    int t1 = self->sub_00193C60();
+    self->sub_00193540(t1, DAT_003BDDC8);
+    return t1;
 }
 
 // ============================================================================

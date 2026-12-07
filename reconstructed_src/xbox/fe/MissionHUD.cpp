@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/MissionHUD.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/MissionHUD.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 7 functions matched (57.14%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 7 functions matched (71.43%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -31,6 +31,48 @@ public:
 void* MissionHUD::vfunc_00()
 {
     return DAT_00437BCC;
+}
+
+// ============================================================================
+// [VERIFIED] MissionHUD::vfunc_29 (0x001AD670, 78 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001AD670
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001AD670 (Proto 0x001AD670, 78 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_00193150(void);
+extern "C" int __cdecl FindObjectByName(int);
+extern "C" char DAT_003BF438[];
+extern "C" char DAT_003BF44C[];
+extern "C" char DAT_003BF45C[];
+extern "C" char DAT_003BF46C[];
+extern "C" char DAT_003BF47C[];
+
+class Class_001AD670
+{
+public:
+    void sub_001AD670();
+    char m_pad00[0x64];
+    int m_Field64; // +0x64
+    int m_Field68; // +0x68
+    int m_Field6C; // +0x6C
+    int m_Field70; // +0x70
+    int m_Field74; // +0x74
+};
+
+void Class_001AD670::sub_001AD670()
+{
+    sub_00193150();
+    m_Field64 = FindObjectByName((int)DAT_003BF47C);
+    m_Field68 = FindObjectByName((int)DAT_003BF46C);
+    m_Field6C = FindObjectByName((int)DAT_003BF45C);
+    m_Field70 = FindObjectByName((int)DAT_003BF44C);
+    m_Field74 = FindObjectByName((int)DAT_003BF438);
 }
 
 // ============================================================================

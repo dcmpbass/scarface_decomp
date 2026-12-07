@@ -1,13 +1,47 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/ParticleSphereGenerator.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/ParticleSphereGenerator.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 7 functions matched (57.14%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 7 functions matched (71.43%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] pure3d::ParticleSphereGenerator::vfunc_09 (0x002A5EA0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002A5EA0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002A5EA0 (0x002A5EA0, 36 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_002A5EA0
+{
+public:
+    int sub_002A5EA0(int a1, int a2);
+    char m_pad00[0x38];
+    int m_Field38; // +0x38
+    int m_Field3C; // +0x3C
+};
+
+int Class_002A5EA0::sub_002A5EA0(int a1, int a2)
+{
+    if (a1 != 3) {
+        if (a1 != 6) goto L_20;
+        m_Field38 = a2;
+        return a2;
+    }
+    m_Field3C = a2;
+L_20:
+    return a1;
+}
 
 // ============================================================================
 // [VERIFIED] pure3d::ParticleSphereGenerator::vfunc_10 (0x002A5ED0, 26 B)

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GenericMenuClient.cpp (8 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GenericMenuClient.cpp (10 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8 of 11 functions matched (72.73%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 10 of 11 functions matched (90.91%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -37,6 +37,85 @@ public:
 void GenericMenuClient::vfunc_01()
 {
     m_Field14.Call();
+}
+
+// ============================================================================
+// [VERIFIED] GenericMenuClient::vfunc_04 (0x00197080, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00197080
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00197080 (0x00197080, 31 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Field14
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+};
+
+extern "C" void __cdecl sub_000802E0(int);
+
+class Class_00197080
+{
+public:
+    void sub_00197080(bool a1, int a2);
+    char m_pad00[0x14];
+    Field14 m_Field14; // +0x14
+};
+
+void Class_00197080::sub_00197080(bool a1, int a2)
+{
+    m_Field14.vfunc_03();
+    if (!a1) {
+        sub_000802E0(a2);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] GenericMenuClient::vfunc_05 (0x001970A0, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001970A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001970A0 (0x001970A0, 31 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Field14
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+};
+
+extern "C" void __cdecl sub_000802E0(int);
+
+class Class_001970A0
+{
+public:
+    void sub_001970A0(bool a1, int a2);
+    char m_pad00[0x14];
+    Field14 m_Field14; // +0x14
+};
+
+void Class_001970A0::sub_001970A0(bool a1, int a2)
+{
+    m_Field14.vfunc_04();
+    if (!a1) {
+        sub_000802E0(a2);
+    }
 }
 
 // ============================================================================

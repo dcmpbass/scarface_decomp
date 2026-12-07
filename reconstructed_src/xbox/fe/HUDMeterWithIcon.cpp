@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDMeterWithIcon.cpp (8 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDMeterWithIcon.cpp (11 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8 of 12 functions matched (66.67%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 11 of 12 functions matched (91.67%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -617,6 +617,137 @@ bool HUDMeterWithIcon::vfunc_37(int a1, int a2)
         m_Field78->vfunc_17(a1);
     }
     return false;
+}
+
+// ============================================================================
+// [VERIFIED] HUDMeterWithIcon::vfunc_00 (0x00198DF0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00198DF0
+// tool: Claude Haiku
+
+class Obj_00198DF0
+{
+public:
+    virtual void vf0(); virtual void vf1(); virtual void vf2(); virtual void vf3(); virtual void vf4();
+    virtual void vf5(); virtual void vf6(); virtual void vf7(); virtual void vf8(); virtual void vf9();
+    virtual void vf10(); virtual void vf11(); virtual void vf12(); virtual void vf13(); virtual void vf14();
+    virtual void vf15(); virtual void vf16(); virtual void vf17(); virtual void vf18(); virtual void vf19();
+    virtual void vf20(); virtual void vf21(); virtual void vf22(); virtual void vf23(); virtual void vf24();
+    virtual void vf25(); virtual void vf26(); virtual void vf27(); virtual void vf28(); virtual void vf29();
+    virtual void vf30(); virtual void vf31(); virtual void vf32(); virtual void vf33(); virtual void vf34();
+    virtual void vf35(); virtual void vf36(); virtual void vf37(); virtual void vf38(); virtual void vf39();
+    virtual void vf40(); virtual void vf41(); virtual void vf42(); virtual void vf43(); virtual void vf44();
+    virtual void vf45(); virtual void vf46(); virtual void vf47(); virtual void vf48(); virtual void vf49();
+    virtual void vf50(); virtual void vf51(); virtual void vf52(); virtual void vf53(); virtual void vf54();
+    virtual void vf55(); virtual void vf56(); virtual void vf57(); virtual void vf58(); virtual void vf59();
+    virtual void vf60(int, int);
+    virtual void vf61(int);
+};
+
+class Class_00198DF0
+{
+public:
+    char m_pad00[0x1c];
+    int m_Field1C;
+    int m_Field20;
+
+    void sub_00198DF0(int a1, int* a2);
+};
+
+void Class_00198DF0::sub_00198DF0(int a1, int* a2)
+{
+    if (a1 == m_Field1C) {
+        int v = a2[2];
+        ((Obj_00198DF0*)((char*)this - 0x64))->vf60(v, 0);
+        return;
+    }
+    if (a1 == m_Field20) {
+        int v = a2[2];
+        ((Obj_00198DF0*)((char*)this - 0x64))->vf61(v);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] HUDMeterWithIcon::vfunc_60 (0x00198E30, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00198E30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00198E30 (0x00198E30, 43 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Field68
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01(int);
+    virtual void vfunc_02(int);
+};
+
+class Class_00198E30
+{
+public:
+    void sub_00198E30(int a1, bool a2);
+    char m_pad00[0x60];
+    unsigned char m_Field60; // +0x60
+    char m_pad61[0x7];
+    Field68* m_Field68; // +0x68
+};
+
+void Class_00198E30::sub_00198E30(int a1, bool a2)
+{
+    Field68* t1;
+
+    t1 = m_Field68;
+    if (a2) {
+        t1->vfunc_02(a1);
+        m_Field60 |= 1;
+        return;
+    }
+    t1->vfunc_01(a1);
+    m_Field60 |= 1;
+}
+
+// ============================================================================
+// [VERIFIED] HUDMeterWithIcon::vfunc_61 (0x00198E60, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00198E60.cpp --va 0x00198E60 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00198E60
+// tool: Claude Haiku
+
+struct Field68
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04(float);
+};
+
+class Class_00198E60
+{
+public:
+    void sub_00198E60(float a1);
+    char m_pad00[0x60];
+    unsigned char m_Field60;
+    char m_pad61[0x7];
+    Field68* m_Field68;
+};
+
+void Class_00198E60::sub_00198E60(float a1)
+{
+    float z = 0.0f;
+    float v = (z > a1) ? z : a1;
+    m_Field68->vfunc_04(v);
+    m_Field60 |= 1;
 }
 
 // ============================================================================

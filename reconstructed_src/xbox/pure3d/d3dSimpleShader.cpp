@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/d3dSimpleShader.cpp (9 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/d3dSimpleShader.cpp (10 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 9 of 10 functions matched (90.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 10 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -174,6 +172,36 @@ void* d3dSimpleShader::vfunc_04()
     return DAT_003D57FC;
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] pure3d::d3dSimpleShader::vfunc_23 (0x0029F790, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0029F790
+// tool: Claude Haiku
+
+extern "C" char DAT_003D97B0[];
+extern "C" char DAT_003D97BC[];
+extern "C" char DAT_003D97EC[];
+
+class Class_0029F790
+{
+public:
+    int sub_0029F790();
+    char m_pad00[0x48];
+    bool m_Field48;
+    char m_pad49[0x34];
+    bool m_Field7D;
+};
+
+int Class_0029F790::sub_0029F790()
+{
+    if (!m_Field48) {
+        return (int)DAT_003D97BC;
+    }
+    return m_Field7D ? (int)DAT_003D97EC : (int)DAT_003D97B0;
 }
 
 // ============================================================================

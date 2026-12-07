@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/EmpireHUD.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/EmpireHUD.cpp (6 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 8 functions matched (50.00%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 6 of 8 functions matched (75.00%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -280,5 +280,97 @@ bool EmpireHUD::vfunc_45(int a1)
     }
     m_Field7D = (unsigned char)r_ebx;
     return false;
+}
+
+// ============================================================================
+// [VERIFIED] EmpireHUD::vfunc_00 (0x001B6930, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B6930
+// tool: Claude Haiku
+
+extern "C" char DAT_003C0700[];
+
+class Vt
+{
+public:
+    virtual void v0();
+    virtual void v1();
+    virtual void f2(int a, const char* b);
+};
+
+class Outer
+{
+public:
+    void sub_001B5530();
+    char p0[0x60];
+    unsigned char b60;
+    char p1[0x0b];
+    Vt* p6c;
+    char p2[0x0d];
+    unsigned char b7d;
+};
+
+class Part
+{
+public:
+    void sub_001B6930();
+};
+
+void Part::sub_001B6930()
+{
+    Outer* o = (Outer*)((char*)this - 0x68);
+    if (*(int*)((char*)this + 4) == 0)
+        return;
+    if ((o->b60 & 0x10) == 0)
+        return;
+    o->p6c->f2(0, (const char*)DAT_003C0700);
+    if (o->b7d == 0)
+        return;
+    o->sub_001B5530();
+}
+
+// ============================================================================
+// [VERIFIED] EmpireHUD::vfunc_01 (0x001B6970, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B6970
+// tool: Claude Haiku
+
+extern "C" char DAT_003C0700[];
+
+struct O1B6970 {
+    virtual void f0() = 0;
+    virtual void f1() = 0;
+    virtual void f2() = 0;
+    virtual void f3(int a, int b) = 0;
+};
+
+struct X1B6970 {
+    void sub_001B5530();
+};
+
+class C1B6970 {
+public:
+    void sub_001B6970();
+    char m_pad00[4];
+    O1B6970* m_04;
+};
+
+void C1B6970::sub_001B6970()
+{
+    char* s = (char*)this - 0x68;
+    O1B6970* first = m_04;
+    if (first != 0) {
+        if (*(unsigned char*)(s + 0x60) & 0x10) {
+            O1B6970* o = *(O1B6970**)(s + 0x6c);
+            o->f3(0, (int)DAT_003C0700);
+            if (*(unsigned char*)(s + 0x7d) != 0) {
+                ((X1B6970*)s)->sub_001B5530();
+            }
+        }
+    }
 }
 

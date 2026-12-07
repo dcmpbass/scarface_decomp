@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/VarietyFileBank.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/VarietyFileBank.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 3 functions matched (66.67%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 3 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -31,6 +29,30 @@ public:
 void* VarietyFileBank::vfunc_00()
 {
     return DAT_004234A4;
+}
+
+// ============================================================================
+// [VERIFIED] VarietyFileBank::vfunc_04 (0x00094CC0, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00094CC0
+// tool: Claude Haiku
+
+struct RefCounted { int GetRefCount(); };
+struct Obj_0020C440_00094CC0 { void sub_0020C440(int a); };
+
+extern "C" int sub_00092BD0(int a, int b, int c, int d, int e, int f, int g);
+
+struct Class_00094CC0 {
+    char m_pad00[0x40];
+    int m_Field40;
+    void sub_00094CC0(int a1);
+};
+
+void Class_00094CC0::sub_00094CC0(int a1) {
+    ((Obj_0020C440_00094CC0*)this)->sub_0020C440(a1);
+    m_Field40 = sub_00092BD0(((RefCounted*)this)->GetRefCount(), 4, 0, 0, 0, 0, 1);
 }
 
 // ============================================================================

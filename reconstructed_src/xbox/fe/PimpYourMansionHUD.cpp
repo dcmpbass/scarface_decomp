@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/PimpYourMansionHUD.cpp (6 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/PimpYourMansionHUD.cpp (7 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 6 of 11 functions matched (54.55%). NOT COMPLETE YET.
-// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 7 of 11 functions matched (63.64%). NOT COMPLETE YET.
+// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -60,6 +60,39 @@ public:
 void PimpYourMansionHUD::vfunc_01()
 {
     ((Object*)(int)this + -104)->sub_001B6090(0);
+}
+
+// ============================================================================
+// [VERIFIED] PimpYourMansionHUD::vfunc_29 (0x001BACF0, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001BACF0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001BACF0 (Proto 0x001BACF0, 45 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003C1794[];
+extern "C" char DAT_003C17A0[];
+extern "C" int __cdecl FindObjectByName(int);
+extern "C" void __cdecl sub_00193150(void);
+
+class Class_001BACF0
+{
+public:
+    void sub_001BACF0();
+    char m_pad00[0x80];
+    int m_Field80; // +0x80
+    int m_Field84; // +0x84
+};
+
+void Class_001BACF0::sub_001BACF0()
+{
+    sub_00193150();
+    m_Field80 = FindObjectByName((int)DAT_003C17A0);
+    m_Field84 = FindObjectByName((int)DAT_003C1794);
 }
 
 // ============================================================================

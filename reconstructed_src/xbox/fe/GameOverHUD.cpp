@@ -1,13 +1,44 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GameOverHUD.cpp (8 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GameOverHUD.cpp (9 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8 of 15 functions matched (53.33%). NOT COMPLETE YET.
-// The 7 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 9 of 15 functions matched (60.00%). NOT COMPLETE YET.
+// The 6 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] GameOverHUD::vfunc_46 (0x0018DF90, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0018DF90
+// tool: Claude Haiku
+
+extern "C" char DAT_003B9BE0[];
+
+class Class_00193C60
+{
+public:
+    int sub_00193C60();
+    void sub_00193540(int a, char* b);
+};
+
+class Class_0018DF90
+{
+public:
+    int sub_0018DF90();
+};
+
+int Class_0018DF90::sub_0018DF90()
+{
+    Class_00193C60* self = (Class_00193C60*)this;
+    int t1 = self->sub_00193C60();
+    self->sub_00193540(t1, DAT_003B9BE0);
+    return t1;
+}
 
 // ============================================================================
 // [VERIFIED] GameOverHUD::vfunc_47 (0x0018DFB0, 73 B)

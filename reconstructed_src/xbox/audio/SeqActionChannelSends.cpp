@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, audio/SeqActionChannelSends.cpp (1 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, audio/SeqActionChannelSends.cpp (2 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 1 of 2 functions matched (50.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 2 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -41,5 +39,37 @@ SeqActionChannelSends* SeqActionChannelSends::vfunc_00(int a1)
     return this;
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] audio::SeqActionChannelSends::vfunc_06 (0x002D96D0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D96D0
+// tool: Claude Haiku
+
+class Class_002D2970
+{
+public:
+    char* sub_002D2970(int a1);
+};
+
+class Class_002D96D0
+{
+public:
+    void sub_002D96D0(int a1);
+    char m_pad00[0x4];
+    int m_Field04; // +0x04
+};
+
+void Class_002D96D0::sub_002D96D0(int a1)
+{
+    int m4 = m_Field04;
+    char* p14 = *(char**)(a1 + 0x14);
+    char* p24 = *(char**)(p14 + 0x24);
+    char* obj = *(char**)(p24 + 0x34);
+    char* r = ((Class_002D2970*)obj)->sub_002D2970(m4 + 0x108);
+    *(int*)(r + 0x50) = m_Field04 + 8;
 }
 

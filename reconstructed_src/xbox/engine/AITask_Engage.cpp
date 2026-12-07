@@ -1,13 +1,55 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_Engage.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_Engage.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 6 functions matched (33.33%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 3 of 6 functions matched (50.00%). NOT COMPLETE YET.
+// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] AITask_Engage::vfunc_39 (0x0010ACB0, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0010ACB0
+// tool: x86-msvc71-r001 (our fine-tuned local model) draft, fixed by a deterministic rescue pass
+
+// sub_0010ACB0 (0x0010ACB0, 57 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    void sub_000F2770(int, int);
+    void sub_000F6770(int);
+};
+
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_0010ACB0
+{
+public:
+    void sub_0010ACB0();
+    char m_pad00[0x20];
+    int m_Field20; // +0x20
+    int m_Field24; // +0x24
+    char m_pad28[0x30];
+    int m_Field58; // +0x58
+};
+
+void Class_0010ACB0::sub_0010ACB0()
+{
+    int t2;
+
+    LookUpHandle(m_Field20);
+    t2 = LookUpHandle(m_Field24);
+    ((Object*)t2)->sub_000F2770(1, 0);
+    ((Object*)t2)->sub_000F6770(0);
+    m_Field58 = 0;
+}
 
 // ============================================================================
 // [VERIFIED] AITask_Engage::vfunc_00 (0x0010BEE0, 6 B)

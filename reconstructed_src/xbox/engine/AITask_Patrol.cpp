@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_Patrol.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_Patrol.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 6 functions matched (50.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -70,6 +70,44 @@ int AITask_Patrol::vfunc_38()
     m_Field80 = 0;
     m_Field7C = false;
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] AITask_Patrol::vfunc_40 (0x0010AAB0, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0010AAB0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0010AAB0 (0x0010AAB0, 69 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool DAT_00489694;
+extern "C" char DAT_003AC3A8[];
+extern "C" int DAT_00489690;
+extern "C" int __cdecl sub_0006FF50(int);
+extern "C" int __cdecl atoi(int);
+
+class Class_0010AAB0
+{
+public:
+    int sub_0010AAB0();
+    char m_pad00[0x7C];
+    bool m_Field7C; // +0x7C
+};
+
+int Class_0010AAB0::sub_0010AAB0()
+{
+    if (m_Field7C) {
+        return 0;
+    }
+    if (!(1 & DAT_00489694)) {
+        *(int*)&DAT_00489694 = *(int*)&DAT_00489694 | 1;
+        DAT_00489690 = atoi(sub_0006FF50((int)DAT_003AC3A8));
+    }
+    return DAT_00489690;
 }
 
 // ============================================================================

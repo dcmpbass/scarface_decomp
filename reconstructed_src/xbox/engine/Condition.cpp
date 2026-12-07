@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Condition.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Condition.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 6 functions matched (50.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -36,6 +36,57 @@ public:
 int Condition::vfunc_07()
 {
     return m_Field08;
+}
+
+// ============================================================================
+// [VERIFIED] Condition::vfunc_09 (0x00239D10, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00239D10
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00239D10 (0x00239D10, 54 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02(int, int);
+};
+
+class Class_00239D10
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual int vfunc_08(int);
+    bool sub_00239D10(int a1);
+};
+
+bool Class_00239D10::sub_00239D10(int a1)
+{
+    int r_edi, t1;
+
+    r_edi = 0;
+    t1 = vfunc_08(r_edi);
+    if (t1) {
+        do {
+            ((Object*)t1)->vfunc_02((int)this, a1);
+            r_edi += 1;
+            t1 = vfunc_08(r_edi);
+        } while (t1);
+    }
+    return true;
 }
 
 // ============================================================================

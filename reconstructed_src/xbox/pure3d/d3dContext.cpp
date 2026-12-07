@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/d3dContext.cpp (87 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/d3dContext.cpp (89 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 87 of 120 functions matched (72.50%). NOT COMPLETE YET.
-// The 33 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 89 of 120 functions matched (74.17%). NOT COMPLETE YET.
+// The 31 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -3657,6 +3657,46 @@ int d3dContext::vfunc_124()
 }
 
 // ============================================================================
+// [VERIFIED] pure3d::d3dContext::vfunc_125 (0x0029D3B0, 100 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0029D3B0
+// tool: GLM
+
+extern "C" float DAT_0039D584;
+
+struct C29D3B0 {
+    char pad[0x168];
+    float a;   // 0x168
+    char p1[4];
+    float b;   // 0x170
+    char p2[4];
+    float c;   // 0x178
+    char p3[0x10];
+    float o;   // 0x18c
+    char p4[8];
+    float d;   // 0x198
+    char p5[4];
+    float e;   // 0x1a0
+    float f;   // 0x1a4
+    void m();
+};
+
+void C29D3B0::m() {
+    float t;
+    if (c > DAT_0039D584)
+        t = (b + a) / c;
+    else
+        t = DAT_0039D584;
+    o = t;
+    if (e > DAT_0039D584)
+        f = d / e;
+    else
+        f = 0;
+}
+
+// ============================================================================
 // [VERIFIED] pure3d::d3dContext::vfunc_06 (0x0029D530, 19 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -5775,6 +5815,37 @@ int d3dContext::vfunc_50(int a1)
     return 0;
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] pure3d::d3dContext::vfunc_52 (0x0029DDD0, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0029DDD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0029DDD0 (0x0029DDD0, 46 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_0029DDD0
+{
+public:
+    int sub_0029DDD0(int a1, int a2);
+    char m_pad00[0x154];
+    int m_Field154; // +0x154
+};
+
+int Class_0029DDD0::sub_0029DDD0(int a1, int a2)
+{
+    if (a2 < 8) {
+        *(int*)a1 = *(int*)(m_Field154 + (a2 * 124) + 120);
+        return a1;
+    }
+    *(int*)a1 = 0;
+    return a1;
 }
 
 // ============================================================================

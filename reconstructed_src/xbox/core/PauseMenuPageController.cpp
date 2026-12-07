@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/PauseMenuPageController.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/PauseMenuPageController.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 5 functions matched (40.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -124,5 +124,99 @@ int PauseMenuPageController::vfunc_63()
         r_eax = sub_0006FB50((int)DAT_003C3F78, *(int*)(r_eax + 56) + *(int*)(r_eax + 40));
     }
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] PauseMenuPageController::vfunc_61 (0x001CAC40, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001CAC40
+// tool: Claude Haiku
+
+struct Res_001CAC40 { int m0; int m4; int m8; };
+
+struct Obj68_001CAC40 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual Res_001CAC40* v7();
+};
+
+struct Obj_00197B90 { void sub_00197B90(); };
+
+extern "C" void sub_0006FB50(int a, int b);
+extern "C" char DAT_003C3F94[];
+
+struct Class_001CAC40 {
+    char m_pad00[0x68];
+    Obj68_001CAC40* m_Field68;
+    void sub_001CAC40();
+};
+
+void Class_001CAC40::sub_001CAC40() {
+    if (m_Field68) {
+        Res_001CAC40* r = m_Field68->v7();
+        sub_0006FB50((int)DAT_003C3F94, r->m8);
+        ((Obj_00197B90*)m_Field68)->sub_00197B90();
+    }
+}
+
+// ============================================================================
+// [VERIFIED] PauseMenuPageController::vfunc_62 (0x001CAC70, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001CAC70
+// tool: Claude Haiku
+
+extern "C" char DAT_003C3FBC[];
+extern "C" void __cdecl sub_0006FB50(void* a, int b);
+
+struct Inner_001CAC70
+{
+    char m_pad[8];
+    int m_Field08;
+};
+
+struct Obj_001CAC70
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual Inner_001CAC70* vfunc_07();
+};
+
+class Helper_00197B90
+{
+public:
+    void sub_00197B90();
+};
+
+class Class_001CAC70
+{
+public:
+    void sub_001CAC70();
+    char m_pad00[0x68];
+    Obj_001CAC70* m_Field68; // +0x68
+};
+
+void Class_001CAC70::sub_001CAC70()
+{
+    Class_001CAC70* self = this;
+    if (self->m_Field68 != 0) {
+        Inner_001CAC70* q = self->m_Field68->vfunc_07();
+        int v = q->m_Field08;
+        sub_0006FB50(DAT_003C3FBC, v);
+        ((Helper_00197B90*)self->m_Field68)->sub_00197B90();
+    }
 }
 

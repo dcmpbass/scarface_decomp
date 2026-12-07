@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AttractPointTemplateGroup.cpp (1 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AttractPointTemplateGroup.cpp (2 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 1 of 2 functions matched (50.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 2 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -31,5 +29,46 @@ public:
 void* AttractPointTemplateGroup::vfunc_00()
 {
     return DAT_00429160;
+}
+
+// ============================================================================
+// [VERIFIED] AttractPointTemplateGroup::vfunc_13 (0x001100C0, 84 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001100C0
+// tool: Claude Haiku
+
+extern "C" int DAT_004897E4;
+extern "C" char DAT_00489700[];
+extern "C" char DAT_00489780[];
+extern "C" char DAT_003233B0[];
+extern "C" int __cdecl atexit(void (*fn)(void));
+extern "C" void* __cdecl sub_0010EA10();
+
+class O1100C0 { public: void sub_0010F930(); };
+
+class VG1100C0 {
+public:
+  virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7();
+  virtual void d8(); virtual void d9(); virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15();
+  virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19(); virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23();
+  virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28();
+  virtual void d29(void* a);
+};
+
+class C1100C0 {
+public:
+  void sub_001100C0();
+};
+
+void C1100C0::sub_001100C0() {
+  if ((DAT_004897E4 & 1) == 0) {
+    DAT_004897E4 = DAT_004897E4 | 1;
+    ((O1100C0*)(unsigned)DAT_00489700)->sub_0010F930();
+    atexit((void (*)(void))(unsigned)DAT_003233B0);
+  }
+  ((VG1100C0*)(unsigned)DAT_00489780)->d29(this);
+  ((VG1100C0*)sub_0010EA10())->d29(this);
 }
 

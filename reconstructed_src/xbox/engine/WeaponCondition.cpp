@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/WeaponCondition.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/WeaponCondition.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 3 functions matched (66.67%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 3 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -78,5 +76,43 @@ WeaponCondition* WeaponCondition::vfunc_03(int a1)
         sub_0023F7A0((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] WeaponCondition::vfunc_15 (0x00182AE0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00182AE0
+// tool: Claude Haiku
+
+extern "C" int __cdecl LookUpHandle(int h);
+
+class H {
+public:
+    int sub_00164720();
+};
+
+struct Rec {
+    char pad0[0x1c];
+    int m_Field1C;
+};
+
+class Obj {
+public:
+    char pad0[0x10];
+    int m_Field10;
+    bool sub_00182AE0(Rec* a1, int a2);
+};
+
+bool Obj::sub_00182AE0(Rec* a1, int a2) {
+    bool r = false;
+    if (a1 != 0) {
+        int h = LookUpHandle(a1->m_Field1C);
+        if (h != 0) {
+            r = ((H*)h)->sub_00164720() == m_Field10;
+        }
+    }
+    return r;
 }
 

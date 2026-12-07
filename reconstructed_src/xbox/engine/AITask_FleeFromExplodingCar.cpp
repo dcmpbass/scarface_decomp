@@ -1,13 +1,45 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_FleeFromExplodingCar.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_FleeFromExplodingCar.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 6 functions matched (50.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] AITask_FleeFromExplodingCar::vfunc_37 (0x00106FF0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00106FF0
+// tool: GLM
+
+struct Vec { int x, y, z; };
+
+struct Inner { Vec* sub_000E88D0(); };
+
+struct S {
+  char pad[0x54];
+  Inner inner;
+  char pad2[0xbc - 0x54 - sizeof(Inner)];
+  int m_bc; volatile int m_x; volatile int m_y; volatile int m_z; volatile int m_cc;
+  void sub_001066A0(int);
+  void sub_00106FF0();
+};
+
+void S::sub_00106FF0()
+{
+  Vec* r = inner.sub_000E88D0();
+  m_bc = 0;
+  m_x = r->x;
+  m_y = r->y;
+  m_z = r->z;
+  m_cc = 0;
+  sub_001066A0(1);
+}
 
 // ============================================================================
 // [VERIFIED] AITask_FleeFromExplodingCar::vfunc_39 (0x00107140, 41 B)

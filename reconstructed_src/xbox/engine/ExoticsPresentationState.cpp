@@ -1,13 +1,44 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ExoticsPresentationState.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ExoticsPresentationState.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 9 functions matched (33.33%). NOT COMPLETE YET.
-// The 6 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 9 functions matched (44.44%). NOT COMPLETE YET.
+// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] ExoticsPresentationState::vfunc_12 (0x0022DBC0, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022DBC0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0022DBC0 (0x0022DBC0, 51 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003D2658[];
+extern "C" char DAT_003D2674[];
+extern "C" void __cdecl sub_000702E0(int, int, int, int, int);
+
+class Class_0022DBC0
+{
+public:
+    void sub_0022DBC0();
+    char m_pad00[0x8];
+    int m_Field08; // +0x08
+};
+
+void Class_0022DBC0::sub_0022DBC0()
+{
+    sub_000702E0((int)DAT_003D2674, 0, 0, 0, -1);
+    sub_000702E0((int)DAT_003D2658, 0, 0, 0, -1);
+    m_Field08 = 10;
+}
 
 // ============================================================================
 // [VERIFIED] ExoticsPresentationState::vfunc_05 (0x0022E7A0, 48 B)

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ScatteredEnemyCharacterGeneratorSpawnObject.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ScatteredEnemyCharacterGeneratorSpawnObject.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
-// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 6 functions matched (83.33%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -91,6 +91,54 @@ public:
 float ScatteredEnemyCharacterGeneratorSpawnObject::vfunc_39(int a1, int a2)
 {
     return m_FieldA4;
+}
+
+// ============================================================================
+// [VERIFIED] ScatteredEnemyCharacterGeneratorSpawnObject::vfunc_42 (0x001E5320, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5320
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001E5320 (0x001E5320, 56 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_001E5320
+{
+public:
+    bool sub_001E5320();
+    char m_pad00[0xAC];
+    int m_FieldAC; // +0xAC
+    char m_padB0[0x1A];
+    bool m_FieldCA; // +0xCA
+};
+
+bool Class_001E5320::sub_001E5320()
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_ecx = (int)this;
+    r_eax = m_FieldCA;
+    if (!((unsigned char)r_eax)) goto L_30;
+    r_edx = m_FieldAC;
+    r_eax = 0;
+    if (r_edx <= 0) goto L_30;
+    r_ecx += 120;
+L_20:
+    if (*(unsigned char*)(*(int*)r_ecx + 22) & 127) goto L_34;
+    r_eax += 1;
+    r_ecx += 4;
+    if (r_eax < r_edx) goto L_20;
+L_30:
+    r_eax = 0;
+    return ((unsigned char)r_eax);
+L_34:
+    r_eax = 1;
+    return ((unsigned char)r_eax);
 }
 
 // ============================================================================

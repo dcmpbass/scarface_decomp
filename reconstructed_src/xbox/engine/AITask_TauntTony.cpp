@@ -1,13 +1,40 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_TauntTony.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_TauntTony.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 6 functions matched (50.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] AITask_TauntTony::vfunc_44 (0x00129AC0, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00129AC0
+// tool: Claude Haiku
+
+extern "C" char DAT_003B0E18[];
+int __stdcall sub_00104FC0(int, int);
+int __fastcall sub_0002B540(int);
+bool __cdecl dAtob(int);
+
+class Class_00129AC0
+{
+public:
+    void sub_00129AC0();
+    char m_pad00[0xC8];
+    bool m_FieldC8;
+};
+
+void Class_00129AC0::sub_00129AC0()
+{
+    int v = sub_0002B540(sub_00104FC0((int)DAT_003B0E18, 0));
+    m_FieldC8 = !dAtob(v);
+}
 
 // ============================================================================
 // [VERIFIED] AITask_TauntTony::vfunc_47 (0x00129B30, 56 B)

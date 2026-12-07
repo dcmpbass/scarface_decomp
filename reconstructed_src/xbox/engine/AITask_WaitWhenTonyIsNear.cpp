@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_WaitWhenTonyIsNear.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_WaitWhenTonyIsNear.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 7 functions matched (57.14%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 7 functions matched (71.43%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -68,6 +68,41 @@ public:
 void AITask_WaitWhenTonyIsNear::vfunc_38()
 {
     m_Field4C = 0;
+}
+
+// ============================================================================
+// [VERIFIED] AITask_WaitWhenTonyIsNear::vfunc_37 (0x0010E420, 75 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0010E420
+// tool: Claude Haiku
+
+extern "C" int __cdecl LookUpHandle(int h);
+extern "C" float __cdecl sub_0009A620();
+extern "C" double floor(double);
+extern "C" int DAT_004879E8;
+extern "C" float DAT_003AB298;
+
+struct Mgr { char pad[0x28]; int m_Field28; };
+
+class Obj {
+public:
+    char pad0[0x20];
+    int m_Field20;
+    char pad1[0x4c - 0x24];
+    int m_Field4C;
+    void sub_0010E420();
+};
+
+void Obj::sub_0010E420() {
+    LookUpHandle(m_Field20);
+    Mgr* g = (Mgr*)DAT_004879E8;
+    int edi = g->m_Field28;
+    if ((unsigned)m_Field4C < (unsigned)edi) {
+        double x = sub_0009A620() * DAT_003AB298;
+        m_Field4C = (int)floor(x) + edi + 0x1f4;
+    }
 }
 
 // ============================================================================

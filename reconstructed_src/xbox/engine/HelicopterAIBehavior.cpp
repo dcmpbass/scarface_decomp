@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/HelicopterAIBehavior.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/HelicopterAIBehavior.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 5 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -131,6 +129,56 @@ HelicopterAIBehavior* HelicopterAIBehavior::vfunc_01(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] HelicopterAIBehavior::vfunc_37 (0x001478F0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001478F0
+// tool: Claude Haiku
+
+extern "C" void* __cdecl LookUpHandle(void* p);
+
+class X
+{
+public:
+    void sub_000ABBD0();
+};
+
+class H
+{
+public:
+    char* sub_00217380();
+    X* sub_00217470();
+};
+
+class Obj
+{
+public:
+    void sub_001478F0();
+    char p0[0x20];
+    void* m20;
+    char p1[0x10];
+    H* m34;
+    X* m38;
+    char* m3c;
+    char* m40;
+    char* m44;
+};
+
+void Obj::sub_001478F0()
+{
+    H* h = (H*)LookUpHandle(m20);
+    m34 = h;
+    char* r = h->sub_00217380();
+    m3c = r;
+    X* x = m34->sub_00217470();
+    m40 = m3c + 0x660;
+    m44 = m40 + 8;
+    m38 = x;
+    x->sub_000ABBD0();
 }
 
 // ============================================================================

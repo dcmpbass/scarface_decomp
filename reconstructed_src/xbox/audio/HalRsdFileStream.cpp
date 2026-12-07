@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, audio/HalRsdFileStream.cpp (9 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, audio/HalRsdFileStream.cpp (10 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 9 of 12 functions matched (75.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 10 of 12 functions matched (83.33%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -307,6 +307,78 @@ extern "C" int __fastcall sub_002D6520(char* value, int unused, int value2, int 
         sub_00283BB0((unsigned int)(int)&value4);
     }
     return *(int*)((char*)(int)value + 0x3c);
+}
+
+// ============================================================================
+// [VERIFIED] audio::HalRsdFileStream::vfunc_06 (0x002D65A0, 80 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D65A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_002D65A0 (0x002D65A0, 80 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Field20
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04(int, int, int);
+};
+
+class Class_002D65A0
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15(int);
+    void sub_002D65A0(int a1, int a2, int a3);
+    char m_pad04[0x1C];
+    Field20* m_Field20; // +0x20
+    char m_pad24[0x8];
+    int m_Field2C; // +0x2C
+    char m_pad30[0xC];
+    int m_Field3C; // +0x3C
+    char m_pad40[0x4];
+    unsigned short m_Field44; // +0x44
+};
+
+void Class_002D65A0::sub_002D65A0(int a1, int a2, int a3)
+{
+    int t1;
+
+    t1 = m_Field2C;
+    if ((unsigned int)m_Field2C < (unsigned int)a3) {
+        m_Field3C = t1;
+    } else {
+        m_Field3C = a3;
+    }
+    if ((unsigned int)m_Field3C > (unsigned int)0) {
+        vfunc_15(2);
+        m_Field20->vfunc_04(a1, m_Field3C, a2);
+        m_Field44 = 5;
+        return;
+    }
+    m_Field44 = 6;
 }
 
 // ============================================================================

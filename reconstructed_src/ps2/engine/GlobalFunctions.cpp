@@ -1,13 +1,75 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, engine/GlobalFunctions.cpp (3552 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, engine/GlobalFunctions.cpp (4434 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3,552 of 22,789 functions matched (15.59%). NOT COMPLETE YET.
-// The 19,237 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4,434 of 22,801 functions matched (19.45%). NOT COMPLETE YET.
+// The 18,367 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Metrowerks CodeWarrior for PS2 (decomp.me: mwcps2-3.0.1b103-040528, or the build a block names: docs/PS2.md says why there are two).
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] func_0037A790 (0x0037A790, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037A790
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004152B0();                            /* extern */
+
+void func_0037A790(void) {
+    func_004152B0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037A7A0 (0x0037A7A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037A7A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004152C0();                            /* extern */
+
+void func_0037A7A0(void) {
+    func_004152C0();
+}
 
 // ============================================================================
 // [VERIFIED] func_0037AAA0 (0x0037AAA0, 8 B)
@@ -54,6 +116,37 @@ extern "C" void func_0037AAC0() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0037AAD0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0037AAE0 (0x0037AAE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037AAE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0040CE30();                            /* extern */
+
+void func_0037AAE0(void) {
+    func_0040CE30();
 }
 
 // ============================================================================
@@ -355,6 +448,68 @@ extern "C" void func_0037B2C0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0037B370 (0x0037B370, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B370
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C6350();                            /* extern */
+
+void func_0037B370(void) {
+    func_003C6350();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B380 (0x0037B380, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B380
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C5F90();                            /* extern */
+
+void func_0037B380(void) {
+    func_003C5F90();
+}
+
+// ============================================================================
 // [VERIFIED] func_0037B420 (0x0037B420, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -362,6 +517,347 @@ extern "C" void func_0037B2C0() {
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B430 (0x0037B430, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B430
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00459CB0();                                /* extern */
+
+s32 func_0037B430(void) {
+    return func_00459CB0() & 0xFF;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B450 (0x0037B450, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B450
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00459CC0();                                /* extern */
+
+s32 func_0037B450(void) {
+    return func_00459CC0() & 0xFF;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B470 (0x0037B470, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B470
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00459CD0();                                /* extern */
+
+s32 func_0037B470(void) {
+    return func_00459CD0() & 0xFF;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B490 (0x0037B490, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B490
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C6380();                            /* extern */
+
+void func_0037B490(void) {
+    func_003C6380();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B4A0 (0x0037B4A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B4A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C6410();                            /* extern */
+
+void func_0037B4A0(void) {
+    func_003C6410();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B550 (0x0037B550, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B550
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C61C0();                            /* extern */
+
+void func_0037B550(void) {
+    func_003C61C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B5C0 (0x0037B5C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B5C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00421A30();                            /* extern */
+
+void func_0037B5C0(void) {
+    func_00421A30();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B8D0 (0x0037B8D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B8D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00421AC0();                            /* extern */
+
+void func_0037B8D0(void) {
+    func_00421AC0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037B8E0 (0x0037B8E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037B8E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00421AF0();                            /* extern */
+
+void func_0037B8E0(void) {
+    func_00421AF0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037BBA0 (0x0037BBA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037BBA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041F940();                            /* extern */
+
+void func_0037BBA0(void) {
+    func_0041F940();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037BBB0 (0x0037BBB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037BBB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041F7F0();                            /* extern */
+
+void func_0037BBB0(void) {
+    func_0041F7F0();
 }
 
 // ============================================================================
@@ -404,6 +900,27 @@ public:
 unsigned char Object::Get()
 {
     return m_Field10;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037CF10 (0x0037CF10, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037CF10
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+struct Unk_0037CF10 {
+    char pad_00[0x1E]; /* off 0x0 */
+    u8 unk1E;          /* off 0x1E */
+};
+
+u64 func_0037CF10(struct Unk_0037CF10 *arg0) {
+    return (u64)((s64)arg0->unk1E << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -572,6 +1089,36 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0037D340 (0x0037D340, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037D340
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 *func_0037D340(s32 *arg0, s32 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0037D580 (0x0037D580, 20 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -665,6 +1212,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0037D640 (0x0037D640, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037D640
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00396350();                            /* extern */
+
+void func_0037D640(void) {
+    func_00396350();
+}
+
+// ============================================================================
 // [VERIFIED] func_0037D8B0 (0x0037D8B0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -683,6 +1261,38 @@ void Object::Set(char value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0037D900 (0x0037D900, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037D900
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_0043ED10();                                /* extern */
+extern "C" s32 func_0043F470(s32);                             /* extern */
+
+s32 func_0037D900(void) {
+    return func_0043F470(func_0043ED10()) & 0xFF;
+}
+
+// ============================================================================
 // [VERIFIED] func_0037D950 (0x0037D950, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -693,6 +1303,99 @@ void Object::Set(char value)
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0037D950() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0037D9B0 (0x0037D9B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037D9B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003A1370();                            /* extern */
+
+void func_0037D9B0(void) {
+    func_003A1370();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037DAD0 (0x0037DAD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037DAD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00398FD0();                            /* extern */
+
+void func_0037DAD0(void) {
+    func_00398FD0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037DAE0 (0x0037DAE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037DAE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039C5E0();                            /* extern */
+
+void func_0037DAE0(void) {
+    func_0039C5E0();
 }
 
 // ============================================================================
@@ -750,6 +1453,99 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0037DB90 (0x0037DB90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037DB90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00399F50();                            /* extern */
+
+void func_0037DB90(void) {
+    func_00399F50();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037DC50 (0x0037DC50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037DC50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039AB20();                            /* extern */
+
+void func_0037DC50(void) {
+    func_0039AB20();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037DD70 (0x0037DD70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037DD70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003996E0();                            /* extern */
+
+void func_0037DD70(void) {
+    func_003996E0();
+}
+
+// ============================================================================
 // [VERIFIED] func_0037E020 (0x0037E020, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -765,6 +1561,254 @@ public:
 int Object::Get()
 {
     return m_FieldD0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E110 (0x0037E110, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E110
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039C8F0();                            /* extern */
+
+void func_0037E110(void) {
+    func_0039C8F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E120 (0x0037E120, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E120
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_0039ABE0();                                /* extern */
+
+s32 func_0037E120(void) {
+    return func_0039ABE0() & 0xFF;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E5C0 (0x0037E5C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E5C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039B900();                            /* extern */
+
+void func_0037E5C0(void) {
+    func_0039B900();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E5D0 (0x0037E5D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E5D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039B950();                            /* extern */
+
+void func_0037E5D0(void) {
+    func_0039B950();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E670 (0x0037E670, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E670
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0049CCB0();                            /* extern */
+
+void func_0037E670(void) {
+    func_0049CCB0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E700 (0x0037E700, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E700
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00399080();                            /* extern */
+
+void func_0037E700(void) {
+    func_00399080();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E710 (0x0037E710, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E710
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00399150();                            /* extern */
+
+void func_0037E710(void) {
+    func_00399150();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E720 (0x0037E720, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E720
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00399090();                            /* extern */
+
+void func_0037E720(void) {
+    func_00399090();
 }
 
 // ============================================================================
@@ -801,6 +1845,184 @@ public:
 int Object::Get()
 {
     return m_Field1B4;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E790 (0x0037E790, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E790
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00398ED0();                            /* extern */
+
+void func_0037E790(void) {
+    func_00398ED0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037E8A0 (0x0037E8A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037E8A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0039BE50();                            /* extern */
+
+void func_0037E8A0(void) {
+    func_0039BE50();
+}
+
+// ============================================================================
+// [VERIFIED] func_0037EDE0 (0x0037EDE0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037EDE0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00444300(s32);                         /* extern */
+
+s32 func_0037EDE0(s32 arg0) {
+    func_00444300(arg0 + 0x310);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037EE00 (0x0037EE00, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037EE00
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00444310(s32);                         /* extern */
+
+s32 func_0037EE00(s32 arg0) {
+    func_00444310(arg0 + 0x310);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037EE60 (0x0037EE60, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037EE60
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00445180(s32);                         /* extern */
+
+s32 func_0037EE60(s32 arg0) {
+    func_00445180(arg0 + 0x310);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0037EEB0 (0x0037EEB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037EEB0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0037EEB0 {
+    char pad_00[0x1B4]; /* off 0x0 */
+    s32 unk1B4;         /* off 0x1B4 */
+};
+
+void func_0037EEB0(void *arg0) {
+    struct Unk_0037EEB0 *ptr = (struct Unk_0037EEB0 *)arg0;
+    ptr->unk1B4 = 0;
 }
 
 // ============================================================================
@@ -854,6 +2076,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0037FA60 (0x0037FA60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0037FA60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00740F30();                            /* extern */
+
+void func_0037FA60(void) {
+    func_00740F30();
+}
+
+// ============================================================================
 // [VERIFIED] func_00380090 (0x00380090, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -873,6 +2126,37 @@ char* Get()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003800B0 (0x003800B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003800B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003B6DC0();                            /* extern */
+
+void func_003800B0(void) {
+    func_003B6DC0();
 }
 
 // ============================================================================
@@ -896,6 +2180,28 @@ extern "C" void func_003800C0() {
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00380110 (0x00380110, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00380110
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+struct Unk_00380110 {
+    char pad_00[0x1E]; /* off 0x0 */
+    u8 unk1E;          /* off 0x1E */
+};
+
+u64 func_00380110(void *arg0) {
+    struct Unk_00380110 *ptr = (struct Unk_00380110 *)arg0;
+    return (u64)((s64)ptr->unk1E << 0x3C) >> 0x3F;
 }
 
 // ============================================================================
@@ -1020,6 +2326,90 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_003802A0 (0x003802A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003802A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003B72D0();                            /* extern */
+
+void func_003802A0(void) {
+    func_003B72D0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003803C0 (0x003803C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003803C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003B8CE0();                            /* extern */
+
+void func_003803C0(void) {
+    func_003B8CE0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003809A0 (0x003809A0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003809A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_003809A0 {
+    char pad_00[0x604]; /* off 0x0 */
+    s32 unk604;         /* off 0x604 */
+};
+
+extern "C" void *func_003BD0B0(); /* extern */
+
+s32 func_003809A0(void) {
+    struct Unk_003809A0 *obj = (struct Unk_003809A0 *)func_003BD0B0();
+    return obj->unk604 == 3;
+}
+
+// ============================================================================
 // [VERIFIED] func_00380B80 (0x00380B80, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -1062,6 +2452,461 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00382610 (0x00382610, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00382610
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C83C0();                            /* extern */
+
+void func_00382610(void) {
+    func_003C83C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00382620 (0x00382620, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00382620
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F2490();                            /* extern */
+
+void func_00382620(void) {
+    func_004F2490();
+}
+
+// ============================================================================
+// [VERIFIED] func_00382630 (0x00382630, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00382630
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C8570();                            /* extern */
+
+void func_00382630(void) {
+    func_003C8570();
+}
+
+// ============================================================================
+// [VERIFIED] func_00382870 (0x00382870, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00382870
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_00382870 {
+    char pad_00[0x83]; /* off 0x0 */
+    u8 unk83;          /* off 0x83 */
+};
+
+s32 func_00382870(void *arg0) {
+    struct Unk_00382870 *self = (struct Unk_00382870 *)arg0;
+    return self->unk83 & 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003832F0 (0x003832F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003832F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CAB30();                            /* extern */
+
+void func_003832F0(void) {
+    func_003CAB30();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383300 (0x00383300, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383300
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CABA0();                            /* extern */
+
+void func_00383300(void) {
+    func_003CABA0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003838F0 (0x003838F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003838F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CDE10();                            /* extern */
+
+void func_003838F0(void) {
+    func_003CDE10();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383970 (0x00383970, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383970
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CE510();                            /* extern */
+
+void func_00383970(void) {
+    func_003CE510();
+}
+
+// ============================================================================
+// [VERIFIED] func_003839C0 (0x003839C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003839C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CEA20();                            /* extern */
+
+void func_003839C0(void) {
+    func_003CEA20();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383A10 (0x00383A10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383A10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CE500();                            /* extern */
+
+void func_00383A10(void) {
+    func_003CE500();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383A60 (0x00383A60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383A60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CE930();                            /* extern */
+
+void func_00383A60(void) {
+    func_003CE930();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383BF0 (0x00383BF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383BF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D1330();                            /* extern */
+
+void func_00383BF0(void) {
+    func_003D1330();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383C00 (0x00383C00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383C00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D1030();                            /* extern */
+
+void func_00383C00(void) {
+    func_003D1030();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383C10 (0x00383C10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383C10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D1280();                            /* extern */
+
+void func_00383C10(void) {
+    func_003D1280();
+}
+
+// ============================================================================
+// [VERIFIED] func_00383C30 (0x00383C30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00383C30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D1280();                            /* extern */
+
+void func_00383C30(void) {
+    func_003D1280();
+}
+
+// ============================================================================
 // [VERIFIED] func_00383D70 (0x00383D70, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -1072,6 +2917,27 @@ char* Get()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_00383D70() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00384200 (0x00384200, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00384200
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned short u16;
+typedef signed int s32;
+
+struct Unk_00384200 {
+    char pad_00[0x30]; /* off 0x0 */
+    u16 unk30;         /* off 0x30 */
+};
+
+s32 func_00384200(void *arg0) {
+    struct Unk_00384200 *self = (struct Unk_00384200 *)arg0;
+    return self->unk30 & 0x1FF;
 }
 
 // ============================================================================
@@ -1102,6 +2968,48 @@ public:
 void Object::Set()
 {
     m_Field22 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00385F80 (0x00385F80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00385F80
+// tool: automatic pass: m2c machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+
+struct Unk_00385F80 {
+    char pad_00[0x22]; /* off 0x0 */
+    s8 unk22;          /* off 0x22 */
+};
+
+void func_00385F80(void *arg0) {
+    struct Unk_00385F80 *obj = (struct Unk_00385F80 *)arg0;
+    obj->unk22 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00385F90 (0x00385F90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00385F90
+// tool: automatic pass: m2c machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+struct Unk_00385F90 {
+    char pad_00[0x1E]; /* off 0x0 */
+    u8 unk1E;          /* off 0x1E */
+};
+
+u64 func_00385F90(void *arg0) {
+    struct Unk_00385F90 *obj = (struct Unk_00385F90 *)arg0;
+    return (u64)((s64)obj->unk1E << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -1268,6 +3176,398 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_00387C40 (0x00387C40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00387C40
+// tool: automatic pass: m2c machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00387C40 {
+    char pad_00[0x84]; /* off 0x0 */
+    s32 unk84;         /* off 0x84 */
+};
+
+void func_00387C40(void *arg0) {
+    struct Unk_00387C40 *obj = (struct Unk_00387C40 *)arg0;
+    obj->unk84 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00388400 (0x00388400, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00388400
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0042F1A0();                            /* extern */
+
+void func_00388400(void) {
+    func_0042F1A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00388EF0 (0x00388EF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00388EF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005E0F20();                            /* extern */
+
+void func_00388EF0(void) {
+    func_005E0F20();
+}
+
+// ============================================================================
+// [VERIFIED] func_00388F00 (0x00388F00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00388F00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005E1660();                            /* extern */
+
+void func_00388F00(void) {
+    func_005E1660();
+}
+
+// ============================================================================
+// [VERIFIED] func_00388F10 (0x00388F10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00388F10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005E17C0();                            /* extern */
+
+void func_00388F10(void) {
+    func_005E17C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00388F20 (0x00388F20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00388F20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005E1880();                            /* extern */
+
+void func_00388F20(void) {
+    func_005E1880();
+}
+
+// ============================================================================
+// [VERIFIED] func_00389350 (0x00389350, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00389350
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00431320();                            /* extern */
+
+void func_00389350(void) {
+    func_00431320();
+}
+
+// ============================================================================
+// [VERIFIED] func_00389360 (0x00389360, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00389360
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004312C0();                            /* extern */
+
+void func_00389360(void) {
+    func_004312C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038A230 (0x0038A230, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038A230
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043B5A0();                            /* extern */
+
+void func_0038A230(void) {
+    func_0043B5A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038A6E0 (0x0038A6E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038A6E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0049C310();                            /* extern */
+
+void func_0038A6E0(void) {
+    func_0049C310();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038A900 (0x0038A900, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038A900
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00442100();                            /* extern */
+
+void func_0038A900(void) {
+    func_00442100();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038ACA0 (0x0038ACA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038ACA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0044A710();                            /* extern */
+
+void func_0038ACA0(void) {
+    func_0044A710();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038ACB0 (0x0038ACB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038ACB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0044A770();                            /* extern */
+
+void func_0038ACB0(void) {
+    func_0044A770();
+}
+
+// ============================================================================
 // [VERIFIED] func_0038ADB0 (0x0038ADB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -1283,6 +3583,658 @@ public:
 short Object::Get()
 {
     return m_Field38;
+}
+
+// ============================================================================
+// [VERIFIED] func_0038B3D0 (0x0038B3D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038B3D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005F8AD0();                            /* extern */
+
+void func_0038B3D0(void) {
+    func_005F8AD0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038B3E0 (0x0038B3E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038B3E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005F8AE0();                            /* extern */
+
+void func_0038B3E0(void) {
+    func_005F8AE0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038BB60 (0x0038BB60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038BB60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK D_00846EB0();                            /* extern */
+
+void func_0038BB60(void) {
+    D_00846EB0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038BCA0 (0x0038BCA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038BCA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00454710();                            /* extern */
+
+void func_0038BCA0(void) {
+    func_00454710();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038BCB0 (0x0038BCB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038BCB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00454880();                            /* extern */
+
+void func_0038BCB0(void) {
+    func_00454880();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038C080 (0x0038C080, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038C080
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004603E0();                            /* extern */
+
+void func_0038C080(void) {
+    func_004603E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038CFB0 (0x0038CFB0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038CFB0
+// tool: automatic pass: m2c machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0038CFB0 {
+    char pad_00[0x4]; /* off 0x0 */
+    s32 unk04;        /* off 0x4 */
+};
+
+extern "C" void *func_006DE8B0(); /* extern */
+
+s32 func_0038CFB0(void) {
+    struct Unk_0038CFB0 *obj = (struct Unk_0038CFB0 *)func_006DE8B0();
+    return obj->unk04 == 0xAACD;
+}
+
+// ============================================================================
+// [VERIFIED] func_0038D5A0 (0x0038D5A0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038D5A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00473000(void);
+extern "C" void func_004729E0(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_0038D5A0(void) {
+    do {
+        func_004729E0(func_00473000());
+    } while (0);
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_0038D810 (0x0038D810, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038D810
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00473B60(void);
+extern "C" void func_0051D780(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_0038D810(void) {
+    do {
+        func_0051D780(func_00473B60());
+    } while (0);
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_0038DA30 (0x0038DA30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DA30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00474E50();                            /* extern */
+
+void func_0038DA30(void) {
+    func_00474E50();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DA80 (0x0038DA80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DA80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00474F10();                            /* extern */
+
+void func_0038DA80(void) {
+    func_00474F10();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DCA0 (0x0038DCA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DCA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477020();                            /* extern */
+
+void func_0038DCA0(void) {
+    func_00477020();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DE00 (0x0038DE00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DE00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00476010();                            /* extern */
+
+void func_0038DE00(void) {
+    func_00476010();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DF50 (0x0038DF50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DF50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477220();                            /* extern */
+
+void func_0038DF50(void) {
+    func_00477220();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DF90 (0x0038DF90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DF90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477250();                            /* extern */
+
+void func_0038DF90(void) {
+    func_00477250();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038DFD0 (0x0038DFD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038DFD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477470();                            /* extern */
+
+void func_0038DFD0(void) {
+    func_00477470();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038E010 (0x0038E010, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038E010
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477620();                            /* extern */
+
+void func_0038E010(void) {
+    func_00477620();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038E190 (0x0038E190, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038E190
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477D10();                            /* extern */
+
+void func_0038E190(void) {
+    func_00477D10();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038E1A0 (0x0038E1A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038E1A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477D50();                            /* extern */
+
+void func_0038E1A0(void) {
+    func_00477D50();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038E1B0 (0x0038E1B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038E1B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477E10();                            /* extern */
+
+void func_0038E1B0(void) {
+    func_00477E10();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038E1E0 (0x0038E1E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038E1E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00477800();                            /* extern */
+
+void func_0038E1E0(void) {
+    func_00477800();
 }
 
 // ============================================================================
@@ -1319,6 +4271,28 @@ public:
 void Object::Set(float value)
 {
     m_Field470 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_0038EA50 (0x0038EA50, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038EA50
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+struct Unk_0038EA50 {
+    char pad_00[0x64]; /* off 0x0 */
+    u8 unk64;          /* off 0x64 */
+};
+
+u64 func_0038EA50(struct Unk_0038EA50 *arg0) {
+    s64 shifted = (s64)arg0->unk64 << 0x3C;
+    return (u64)shifted >> 0x3F;
 }
 
 // ============================================================================
@@ -1407,6 +4381,68 @@ void Forward()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0038F4A0 (0x0038F4A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038F4A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F4C0();                            /* extern */
+
+void func_0038F4A0(void) {
+    func_0038F4C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0038F4B0 (0x0038F4B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0038F4B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F4C0();                            /* extern */
+
+void func_0038F4B0(void) {
+    func_0038F4C0();
 }
 
 // ============================================================================
@@ -1756,6 +4792,77 @@ extern "C" void func_0038FFA0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_003900F0 (0x003900F0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003900F0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+extern "C" s32 func_00390150(void);
+extern "C" void func_00454150(s32);
+
+void func_003900F0(void) {
+    for (;;) {
+        func_00454150(func_00390150());
+        break;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_00390120 (0x00390120, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00390120
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+extern "C" s32 func_00390150(void);
+extern "C" void func_00454210(s32);
+
+void func_00390120(void) {
+    for (;;) {
+        func_00454210(func_00390150());
+        break;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_003902F0 (0x003902F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003902F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F970();                            /* extern */
+
+void func_003902F0(void) {
+    func_0038F970();
+}
+
+// ============================================================================
 // [VERIFIED] func_00390320 (0x00390320, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -2009,6 +5116,57 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003910C0 (0x003910C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003910C0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_003910C0 {
+    char pad_00[0x74]; /* off 0x0 */
+    s32 unk74;         /* off 0x74 */
+};
+
+void func_003910C0(s32 arg0, struct Unk_003910C0 *arg1) {
+    arg1->unk74 = arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003910D0 (0x003910D0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003910D0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041BF90(M2C_UNK);                     /* extern */
+
+s32 func_003910D0(void) {
+    func_0041BF90(3);
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_003918F0 (0x003918F0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -2018,6 +5176,26 @@ extern int D_0080899C;
 int Get()
 {
     return D_0080899C;
+}
+
+// ============================================================================
+// [VERIFIED] func_00391900 (0x00391900, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00391900
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+extern "C" s32 func_003918F0(void);
+extern "C" void func_00391870(s32);
+
+void func_00391900(void) {
+    for (;;) {
+        func_00391870(func_003918F0());
+        break;
+    }
 }
 
 // ============================================================================
@@ -2074,6 +5252,37 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00392290 (0x00392290, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00392290
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0040CE30();                            /* extern */
+
+void func_00392290(void) {
+    func_0040CE30();
 }
 
 // ============================================================================
@@ -2563,6 +5772,40 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_00393830 (0x00393830, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00393830
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_00393830 {
+    char pad_00[0x8]; /* off 0x0 */
+    void *unk08;      /* off 0x8 */
+};
+
+struct Unk_00393830_2 {
+    char pad_00[0x18]; /* off 0x0 */
+    s32 unk18;         /* off 0x18 */
+};
+
+s32 func_00393830(void *arg0) {
+    struct Unk_00393830 *obj = (struct Unk_00393830 *)arg0;
+    void *ptr;
+    s32 result;
+
+    ptr = obj->unk08;
+    result = 0;
+    if (ptr != NULL) {
+        result = ((struct Unk_00393830_2 *)ptr)->unk18;
+    }
+    return result;
+}
+
+// ============================================================================
 // [VERIFIED] func_00393C50 (0x00393C50, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -2678,6 +5921,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_00395E40 (0x00395E40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00395E40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006C6110();                            /* extern */
+
+void func_00395E40(void) {
+    func_006C6110();
+}
+
+// ============================================================================
 // [VERIFIED] func_00395F90 (0x00395F90, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -2707,6 +5981,38 @@ int Number()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003961B0 (0x003961B0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003961B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003961B0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0xB1) << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -2766,6 +6072,43 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_003965F0 (0x003965F0, 44 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003965F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00398600(void);
+extern "C" void func_00137AC8(s32);
+
+extern "C" s32 func_004E3480(s32);
+extern "C" void func_003A3E60(s32);
+
+/* single pass; the loop keeps the original block layout */
+void func_003965F0(void) {
+    while (1) {
+        func_003A3E60(func_004E3480(func_00398600()));
+        break;
+    }
+}
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
 // [VERIFIED] func_00396930 (0x00396930, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -2820,6 +6163,135 @@ void Object::Set(char first, char second)
     m_Field43C = first;
     m_Field43D = second;
 }
+
+// ============================================================================
+// [VERIFIED] func_003969E0 (0x003969E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003969E0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003969E0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x453) << 0x3A) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_00396A10 (0x00396A10, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00396A10
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00396A10(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x453) << 0x3B) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_00396C80 (0x00396C80, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00396C80
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00396C80(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x453) << 0x3C) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_00396C90 (0x00396C90, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00396C90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00397430(void);
+extern "C" void func_004ACAC0(s32);
+
+void func_00396C90(void) {
+    func_004ACAC0(func_00397430());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
 
 // ============================================================================
 // [VERIFIED] func_00396E20 (0x00396E20, 8 B)
@@ -2981,6 +6453,69 @@ public:
 int Object::Get()
 {
     return m_Field1D0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00397440 (0x00397440, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00397440
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00398650();                            /* extern */
+
+void func_00397440(void) {
+    func_00398650();
+}
+
+// ============================================================================
+// [VERIFIED] func_00397450 (0x00397450, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00397450
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00397450(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x28D) << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -3378,6 +6913,36 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_00399330 (0x00399330, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00399330
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00399330(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x454) & 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_003993D0 (0x003993D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -3450,6 +7015,35 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_003995B0 (0x003995B0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003995B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003995B0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x458) != 0xE4;
+}
+
+// ============================================================================
 // [VERIFIED] func_00399850 (0x00399850, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -3501,6 +7095,35 @@ public:
 int Object::Get()
 {
     return m_Field180;
+}
+
+// ============================================================================
+// [VERIFIED] func_0039A870 (0x0039A870, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0039A870
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0039A870(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x2C8) == 2;
 }
 
 // ============================================================================
@@ -3711,6 +7334,97 @@ extern "C" void func_003A02B0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_003A02C0 (0x003A02C0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A02C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003A02C0(void *arg0, s32 arg1) {
+    return M2C_FIELD(arg0, s32 *, 0x1A0) == arg1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003A0D60 (0x003A0D60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A0D60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003A0D70();                            /* extern */
+
+void func_003A0D60(void) {
+    func_003A0D70();
+}
+
+// ============================================================================
+// [VERIFIED] func_003A0DF0 (0x003A0DF0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A0DF0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_003A0DF0(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x438)) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A0E10 (0x003A0E10, 20 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -3789,6 +7503,37 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003A20F0 (0x003A20F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A20F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003A2100();                            /* extern */
+
+void func_003A20F0(void) {
+    func_003A2100();
+}
+
+// ============================================================================
 // [VERIFIED] func_003A2100 (0x003A2100, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -3826,6 +7571,38 @@ extern "C" void func_003A23D0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_003A2560 (0x003A2560, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A2560
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003A2560(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0xB1) << 0x3E) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A2710 (0x003A2710, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -3836,6 +7613,38 @@ extern "C" void func_003A23D0() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_003A2710() {
+}
+
+// ============================================================================
+// [VERIFIED] func_003A27C0 (0x003A27C0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A27C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003A27C0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0xB1) << 0x3E) >> 0x3F;
 }
 
 // ============================================================================
@@ -3994,6 +7803,35 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003A3E40 (0x003A3E40, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A3E40
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_003A3E40 {
+    char pad_00[0x70]; /* off 0x0 */
+    f32 unk70;         /* off 0x70 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+};
+
+struct Unk_003A3E40_2 {
+    f32 unk0; /* off 0x0 */
+    f32 unk4; /* off 0x4 */
+    f32 unk8; /* off 0x8 */
+};
+
+void func_003A3E40(struct Unk_003A3E40 *arg0, struct Unk_003A3E40_2 *arg1) {
+    arg0->unk70 = arg1->unk0;
+    arg0->unk74 = arg1->unk4;
+    arg0->unk78 = arg1->unk8;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A3E60 (0x003A3E60, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -4060,6 +7898,35 @@ void Object::Set()
 }
 
 // ============================================================================
+// [VERIFIED] func_003A4530 (0x003A4530, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A4530
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_003A4530 {
+    char pad_00[0x74]; /* off 0x0 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+    f32 unk7C;         /* off 0x7C */
+};
+
+struct Unk_003A4530_2 {
+    f32 unk0; /* off 0x0 */
+    f32 unk4; /* off 0x4 */
+    f32 unk8; /* off 0x8 */
+};
+
+void func_003A4530(struct Unk_003A4530 *arg0, struct Unk_003A4530_2 *arg1) {
+    arg0->unk74 = arg1->unk0;
+    arg0->unk78 = arg1->unk4;
+    arg0->unk7C = arg1->unk8;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A45E0 (0x003A45E0, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -4098,6 +7965,35 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_003A4610 (0x003A4610, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A4610
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_003A4610(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 4) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A4920 (0x003A4920, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -4124,6 +8020,68 @@ extern char D_0080BA70[];
 char* Get()
 {
     return D_0080BA70;
+}
+
+// ============================================================================
+// [VERIFIED] func_003A5320 (0x003A5320, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A5320
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003A5320(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_003A5530 (0x003A5530, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A5530
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003A5530(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -4237,6 +8195,68 @@ void Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_003A62A0 (0x003A62A0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A62A0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003A6290();                            /* extern */
+
+s32 func_003A62A0(s32 arg0) {
+    func_003A6290();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003A6630 (0x003A6630, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A6630
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef unsigned short u16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003A6630(void *arg0) {
+    return M2C_FIELD(arg0, u16 *, 6) & 0x1FFF;
+}
+
+// ============================================================================
 // [VERIFIED] func_003A66B0 (0x003A66B0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -4267,6 +8287,31 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_003A6830 (0x003A6830, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003A6830
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_003A6830 {
+    s16 unk00;        /* off 0x0 */
+    char pad_02[0x2]; /* off 0x2 */
+    s32 unk04;        /* off 0x4 */
+};
+
+void *func_003A6830(void *arg0, s32 arg1, s16 arg2) {
+    struct Unk_003A6830 *obj = (struct Unk_003A6830 *)arg0;
+
+    obj->unk00 = arg2;
+    obj->unk04 = arg1;
+    return arg0;
 }
 
 // ============================================================================
@@ -4302,6 +8347,60 @@ public:
 void Object::Set()
 {
     m_Field14 = 2;
+}
+
+// ============================================================================
+// [VERIFIED] func_003AC260 (0x003AC260, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003AC260
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_003AC260 {
+    char pad_00[0xC]; /* off 0x0 */
+    s32 unk0C;        /* off 0xC */
+    s16 unk10;        /* off 0x10 */
+};
+
+void *func_003AC260(void *arg0) {
+    struct Unk_003AC260 *obj = (struct Unk_003AC260 *)arg0;
+
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003AC5E0 (0x003AC5E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003AC5E0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003AC5E0(void *arg0) {
+    return M2C_FIELD(arg0, s8 *, 0x14) == 1;
 }
 
 // ============================================================================
@@ -4421,6 +8520,34 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_003B3980 (0x003B3980, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003B3980
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned short u16;
+typedef signed int s32;
+
+struct Unk_003B3980 {
+    s32 unk00;        /* off 0x0 */
+    char pad_04[0xC]; /* off 0x4 */
+    u16 unk10;        /* off 0x10 */
+};
+
+s32 func_003B3980(void *arg0) {
+    struct Unk_003B3980 *obj = (struct Unk_003B3980 *)arg0;
+    s32 result;
+
+    result = obj->unk00 != 0;
+    if (result != 0) {
+        result = obj->unk10 != 0xFFFF;
+    }
+    return result;
 }
 
 // ============================================================================
@@ -4731,6 +8858,38 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_003B7B20 (0x003B7B20, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003B7B20
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003B7B20(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x13E) << 0x39) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_003B86A0 (0x003B86A0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -4760,6 +8919,89 @@ extern "C" void func_0051DF50(int*, int);
 void Forward()
 {
     func_0051DF50(&D_0080A658, D_0080A65C);
+}
+
+// ============================================================================
+// [VERIFIED] func_003B87D0 (0x003B87D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003B87D0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003B87D0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xC4) != 0xE4;
+}
+
+// ============================================================================
+// [VERIFIED] func_003B8A60 (0x003B8A60, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003B8A60
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+struct Unk_003B8A60 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_003B8A60_2 {
+    char pad_00[0x128]; /* off 0x0 */
+    float unk128;       /* off 0x128 */
+    float unk12C;       /* off 0x12C */
+    float unk130;       /* off 0x130 */
+};
+
+void func_003B8A60(struct Unk_003B8A60_2 *arg0, struct Unk_003B8A60 *arg1) {
+    arg1->unk00 = arg0->unk128;
+    arg1->unk04 = arg0->unk12C;
+    arg1->unk08 = arg0->unk130;
+}
+
+// ============================================================================
+// [VERIFIED] func_003B8A80 (0x003B8A80, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003B8A80
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+struct Unk_003B8A80 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_003B8A80_2 {
+    char pad_00[0x128]; /* off 0x0 */
+    float unk128;       /* off 0x128 */
+    float unk12C;       /* off 0x12C */
+    float unk130;       /* off 0x130 */
+};
+
+void func_003B8A80(struct Unk_003B8A80_2 *arg0, struct Unk_003B8A80 *arg1) {
+    arg0->unk128 = arg1->unk00;
+    arg0->unk12C = arg1->unk04;
+    arg0->unk130 = arg1->unk08;
 }
 
 // ============================================================================
@@ -4809,6 +9051,38 @@ public:
 short Object::Get()
 {
     return m_Field38;
+}
+
+// ============================================================================
+// [VERIFIED] func_003BAA40 (0x003BAA40, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003BAA40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003BAA40(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x13D) << 0x39) >> 0x3F;
 }
 
 // ============================================================================
@@ -4885,6 +9159,100 @@ int Zero()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003BB8D0 (0x003BB8D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003BB8D0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003BB8D0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x101) << 0x39) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_003BB900 (0x003BB900, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003BB900
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003BB900(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x101) << 0x3A) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_003BC180 (0x003BC180, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003BC180
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003BC180(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x101) & 1;
 }
 
 // ============================================================================
@@ -5174,6 +9542,64 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003C1EC0 (0x003C1EC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C1EC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003C1EC0(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_003C2D10 (0x003C2D10, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C2D10
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+
+struct Unk_003C2D10 {
+    s8 unk00; /* off 0x0 */
+    s8 unk01; /* off 0x1 */
+    s8 unk02; /* off 0x2 */
+    s8 unk03; /* off 0x3 */
+};
+
+void *func_003C2D10(void *arg0) {
+    struct Unk_003C2D10 *obj = (struct Unk_003C2D10 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk01 = 0;
+    obj->unk02 = 0;
+    obj->unk03 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003C2D40 (0x003C2D40, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -5341,6 +9767,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_003C6A70 (0x003C6A70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C6A70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E5CE0();                            /* extern */
+
+void func_003C6A70(void) {
+    func_004E5CE0();
+}
+
+// ============================================================================
 // [VERIFIED] func_003C6F50 (0x003C6F50, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -5428,6 +9885,35 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003C7EB0 (0x003C7EB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C7EB0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_003C7EB0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003C7EC0 (0x003C7EC0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -5443,6 +9929,37 @@ public:
 void Object::Set()
 {
     m_Field22 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003C7ED0 (0x003C7ED0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C7ED0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003C7ED0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -5508,6 +10025,37 @@ unsigned char Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003C95C0 (0x003C95C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C95C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D1ED0();                            /* extern */
+
+void func_003C95C0(void) {
+    func_003D1ED0();
+}
+
+// ============================================================================
 // [VERIFIED] func_003C9610 (0x003C9610, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -5517,6 +10065,68 @@ extern char D_0080C500[];
 char* Get()
 {
     return D_0080C500;
+}
+
+// ============================================================================
+// [VERIFIED] func_003C9690 (0x003C9690, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C9690
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004ED680();                            /* extern */
+
+void func_003C9690(void) {
+    func_004ED680();
+}
+
+// ============================================================================
+// [VERIFIED] func_003C96A0 (0x003C96A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C96A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004ED6D0();                            /* extern */
+
+void func_003C96A0(void) {
+    func_004ED6D0();
 }
 
 // ============================================================================
@@ -5640,6 +10250,33 @@ void Object::Set(float value)
 }
 
 // ============================================================================
+// [VERIFIED] func_003C9ED0 (0x003C9ED0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C9ED0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+struct Unk_003C9ED0 {
+    char pad_00[0xD8]; /* off 0x0 */
+    float unkD8;       /* off 0xD8 */
+    float unkDC;       /* off 0xDC */
+    float unkE0;       /* off 0xE0 */
+};
+
+struct Unk_003C9ED0_2 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+void func_003C9ED0(struct Unk_003C9ED0 *arg0, struct Unk_003C9ED0_2 *arg1) {
+    arg0->unkD8 = arg1->unk00;
+    arg0->unkDC = arg1->unk04;
+    arg0->unkE0 = arg1->unk08;
+}
+
+// ============================================================================
 // [VERIFIED] func_003CAD40 (0x003CAD40, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -5667,6 +10304,66 @@ extern char D_0080C580[];
 char* Get()
 {
     return D_0080C580;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CAD60 (0x003CAD60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CAD60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_003CAD60(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CADB0 (0x003CADB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CADB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003CADB0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -5856,6 +10553,37 @@ public:
 void Object::Set(char value)
 {
     m_Field1B0 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CD260 (0x003CD260, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CD260
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CEB00();                            /* extern */
+
+void func_003CD260(void) {
+    func_003CEB00();
 }
 
 // ============================================================================
@@ -6105,6 +10833,173 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003CE870 (0x003CE870, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CE870
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_003CE870 {
+    char pad_00[0x174]; /* off 0x0 */
+    void *unk174;       /* off 0x174 */
+};
+
+struct Unk_003CE870_2 {
+    char pad_00[0x24]; /* off 0x0 */
+    s32 unk24;         /* off 0x24 */
+};
+
+s32 func_003CE870(void *arg0) {
+    struct Unk_003CE870 *obj = (struct Unk_003CE870 *)arg0;
+    struct Unk_003CE870_2 *ptr;
+    s32 result;
+
+    ptr = (struct Unk_003CE870_2 *)obj->unk174;
+    result = 0;
+    if (ptr != NULL) {
+        result = ptr->unk24;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CE890 (0x003CE890, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CE890
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_003CE890 {
+    char pad_00[0x174]; /* off 0x0 */
+    void *unk174;       /* off 0x174 */
+};
+
+struct Unk_003CE890_2 {
+    char pad_00[0x70]; /* off 0x0 */
+    s32 unk70;         /* off 0x70 */
+};
+
+s32 func_003CE890(void *arg0) {
+    struct Unk_003CE890 *obj = (struct Unk_003CE890 *)arg0;
+    struct Unk_003CE890_2 *ptr;
+    s32 result;
+
+    ptr = (struct Unk_003CE890_2 *)obj->unk174;
+    result = 0;
+    if (ptr != NULL) {
+        result = ptr->unk70;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CE8B0 (0x003CE8B0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CE8B0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_003CE8B0 {
+    char pad_00[0x174]; /* off 0x0 */
+    void *unk174;       /* off 0x174 */
+};
+
+struct Unk_003CE8B0_2 {
+    char pad_00[0x68]; /* off 0x0 */
+    s32 unk68;         /* off 0x68 */
+};
+
+s32 func_003CE8B0(void *arg0) {
+    struct Unk_003CE8B0 *obj = (struct Unk_003CE8B0 *)arg0;
+    struct Unk_003CE8B0_2 *ptr;
+    s32 result;
+
+    ptr = (struct Unk_003CE8B0_2 *)obj->unk174;
+    result = 0;
+    if (ptr != NULL) {
+        result = ptr->unk68;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CEA80 (0x003CEA80, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CEA80
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_003CEA80 {
+    char pad_00[0x174]; /* off 0x0 */
+    void *unk174;       /* off 0x174 */
+};
+
+struct Unk_003CEA80_2 {
+    char pad_00[0x8C]; /* off 0x0 */
+    s32 unk8C;         /* off 0x8C */
+};
+
+s32 func_003CEA80(void *arg0) {
+    struct Unk_003CEA80 *obj = (struct Unk_003CEA80 *)arg0;
+    struct Unk_003CEA80_2 *ptr;
+    s32 result;
+
+    ptr = (struct Unk_003CEA80_2 *)obj->unk174;
+    result = 0;
+    if (ptr != NULL) {
+        result = ptr->unk8C;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_003CEB00 (0x003CEB00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003CEB00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003B8C60();                            /* extern */
+
+void func_003CEB00(void) {
+    func_003B8C60();
+}
+
+// ============================================================================
 // [VERIFIED] func_003CF000 (0x003CF000, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -6120,6 +11015,35 @@ public:
 int Object::Get()
 {
     return m_Field40;
+}
+
+// ============================================================================
+// [VERIFIED] func_003D0280 (0x003D0280, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D0280
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_003D0280(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x164) = 0;
 }
 
 // ============================================================================
@@ -6291,6 +11215,37 @@ void Forward()
 }
 
 // ============================================================================
+// [VERIFIED] func_003D4AE0 (0x003D4AE0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D4AE0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_003D4AE0(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0xE0)) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003D4CD0 (0x003D4CD0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -6310,6 +11265,62 @@ char* Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003D6F90 (0x003D6F90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D6F90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D6D00();                            /* extern */
+
+void func_003D6F90(void) {
+    func_003D6D00();
+}
+
+// ============================================================================
+// [VERIFIED] func_003D7590 (0x003D7590, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D7590
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+typedef struct Unk_003D7590 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_003D7590;
+
+void *func_003D7590(void *arg0) {
+    Unk_003D7590 *obj = (Unk_003D7590 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -6414,6 +11425,35 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003D8F50 (0x003D8F50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D8F50
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_003D8F50(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003D8F60 (0x003D8F60, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -6429,6 +11469,37 @@ public:
 void Object::Set()
 {
     m_Field22 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003D8F70 (0x003D8F70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003D8F70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003D8F70(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -6675,6 +11746,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003DADD0 (0x003DADD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DADD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003DADD0(void) {
+    func_004E3620();
+}
+
+// ============================================================================
 // [VERIFIED] func_003DB3F0 (0x003DB3F0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -6685,6 +11787,37 @@ char* Get()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_003DB3F0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_003DB400 (0x003DB400, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DB400
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003DB400(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -6827,6 +11960,55 @@ char* Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003DC4D0 (0x003DC4D0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DC4D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_003DC4D0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_003DC4D0(void *arg0) {
+    struct Unk_003DC4D0 *obj = (struct Unk_003DC4D0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003DD1E0 (0x003DD1E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DD1E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_003DD1E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_003DD1E0(void *arg0) {
+    struct Unk_003DD1E0 *ptr = (struct Unk_003DD1E0 *)arg0;
+    ptr->unk00 = 0;
+    ptr->unk04 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -7185,6 +12367,85 @@ extern char D_0080D250[];
 char* Get()
 {
     return D_0080D250;
+}
+
+// ============================================================================
+// [VERIFIED] func_003DF720 (0x003DF720, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DF720
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_003DF720(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_003DFBC0 (0x003DFBC0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003DFBC0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Two zeroed 32-bit words at offsets 0 and 4; returns the object pointer. */
+struct Unk_003DFBC0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_003DFBC0(void *arg0) {
+    struct Unk_003DFBC0 *obj = (struct Unk_003DFBC0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003E00F0 (0x003E00F0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E00F0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Two zeroed 32-bit words at offsets 0 and 4; returns the object pointer. */
+struct Unk_003E00F0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_003E00F0(void *arg0) {
+    struct Unk_003E00F0 *obj = (struct Unk_003E00F0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -7639,6 +12900,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_003E6730 (0x003E6730, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E6730
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E6640();                            /* extern */
+
+void func_003E6730(void) {
+    func_003E6640();
+}
+
+// ============================================================================
 // [VERIFIED] func_003E6740 (0x003E6740, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -7649,6 +12941,37 @@ int Number()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_003E6740() {
+}
+
+// ============================================================================
+// [VERIFIED] func_003E6750 (0x003E6750, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E6750
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E6640();                            /* extern */
+
+void func_003E6750(void) {
+    func_003E6640();
 }
 
 // ============================================================================
@@ -7729,6 +13052,378 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_003E8730 (0x003E8730, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8730
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8590();                            /* extern */
+
+void func_003E8730(void) {
+    func_003E8590();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8740 (0x003E8740, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8740
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8590();                            /* extern */
+
+void func_003E8740(void) {
+    func_003E8590();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8980 (0x003E8980, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8980
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8890();                            /* extern */
+
+void func_003E8980(void) {
+    func_003E8890();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8990 (0x003E8990, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8990
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8890();                            /* extern */
+
+void func_003E8990(void) {
+    func_003E8890();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8B60 (0x003E8B60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8B60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8A90();                            /* extern */
+
+void func_003E8B60(void) {
+    func_003E8A90();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8B70 (0x003E8B70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8B70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8A90();                            /* extern */
+
+void func_003E8B70(void) {
+    func_003E8A90();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8DF0 (0x003E8DF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8DF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8C70();                            /* extern */
+
+void func_003E8DF0(void) {
+    func_003E8C70();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E8E00 (0x003E8E00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E8E00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8C70();                            /* extern */
+
+void func_003E8E00(void) {
+    func_003E8C70();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E90C0 (0x003E90C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E90C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8F00();                            /* extern */
+
+void func_003E90C0(void) {
+    func_003E8F00();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E90D0 (0x003E90D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E90D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E8F00();                            /* extern */
+
+void func_003E90D0(void) {
+    func_003E8F00();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9820 (0x003E9820, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9820
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E91D0();                            /* extern */
+
+void func_003E9820(void) {
+    func_003E91D0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9830 (0x003E9830, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9830
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E91D0();                            /* extern */
+
+void func_003E9830(void) {
+    func_003E91D0();
+}
+
+// ============================================================================
 // [VERIFIED] func_003E9B70 (0x003E9B70, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -7738,6 +13433,192 @@ extern unsigned char D_008099C4;
 unsigned char Get()
 {
     return D_008099C4;
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9B80 (0x003E9B80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9B80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9930();                            /* extern */
+
+void func_003E9B80(void) {
+    func_003E9930();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9B90 (0x003E9B90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9B90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9930();                            /* extern */
+
+void func_003E9B90(void) {
+    func_003E9930();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9D70 (0x003E9D70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9D70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9CA0();                            /* extern */
+
+void func_003E9D70(void) {
+    func_003E9CA0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003E9D80 (0x003E9D80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003E9D80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9CA0();                            /* extern */
+
+void func_003E9D80(void) {
+    func_003E9CA0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003EA1A0 (0x003EA1A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EA1A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9E80();                            /* extern */
+
+void func_003EA1A0(void) {
+    func_003E9E80();
+}
+
+// ============================================================================
+// [VERIFIED] func_003EA1B0 (0x003EA1B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EA1B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003E9E80();                            /* extern */
+
+void func_003EA1B0(void) {
+    func_003E9E80();
 }
 
 // ============================================================================
@@ -7984,6 +13865,111 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_003EB4B0 (0x003EB4B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EB4B0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003E75B0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_003EB4B0(s32 arg0) {
+    func_003E75B0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_003EB4C0 (0x003EB4C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EB4C0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003E7760(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_003EB4C0(s32 arg0) {
+    func_003E7760((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_003EB4D0 (0x003EB4D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EB4D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003E6A90(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_003EB4D0(s32 arg0) {
+    func_003E6A90((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_003EB4E0 (0x003EB4E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EB4E0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003E6B80(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_003EB4E0(s32 arg0) {
+    func_003E6B80((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_003EB4F0 (0x003EB4F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003EB4F0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003E51F0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_003EB4F0(s32 arg0) {
+    func_003E51F0((void *)(arg0 - 8));
 }
 
 // ============================================================================
@@ -8274,6 +14260,38 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003ECAE0 (0x003ECAE0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003ECAE0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003EA2B0(s32);                         /* extern */
+
+s32 func_003ECAE0(s32 arg0) {
+    func_003EA2B0(arg0 + 0x14);
+    return 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003ECBE0 (0x003ECBE0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -8303,6 +14321,38 @@ public:
 int* Object::Get()
 {
     return &m_Field14;
+}
+
+// ============================================================================
+// [VERIFIED] func_003ECCD0 (0x003ECCD0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003ECCD0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003EA2B0(s32);                         /* extern */
+
+s32 func_003ECCD0(s32 arg0) {
+    func_003EA2B0(arg0 + 0x14);
+    return 0;
 }
 
 // ============================================================================
@@ -9505,6 +15555,38 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_003F5CF0 (0x003F5CF0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003F5CF0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_003F5CF0(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_003F6010 (0x003F6010, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -9670,6 +15752,37 @@ extern char D_00831BE0[];
 char* Get()
 {
     return D_00831BE0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003F8150 (0x003F8150, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003F8150
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E30B0();                            /* extern */
+
+void func_003F8150(void) {
+    func_004E30B0();
 }
 
 // ============================================================================
@@ -9867,6 +15980,33 @@ extern "C" void func_003F8EF0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_003F91E0 (0x003F91E0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003F91E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_003F91E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_003F91E0(void *arg0) {
+    struct Unk_003F91E0 *obj = (struct Unk_003F91E0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003F94C0 (0x003F94C0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -9953,6 +16093,55 @@ extern "C" void func_003F9EA0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_003FC080 (0x003FC080, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FC080
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+typedef struct Unk_003FC080 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_003FC080;
+
+void *func_003FC080(void *arg0) {
+    Unk_003FC080 *obj = (Unk_003FC080 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_003FC4B0 (0x003FC4B0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FC4B0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Two zeroed 32-bit words at offsets 0 and 4; returns the object pointer. */
+struct Unk_003FC4B0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_003FC4B0(void *arg0) {
+    struct Unk_003FC4B0 *obj = (struct Unk_003FC4B0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_003FC4C0 (0x003FC4C0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -9981,6 +16170,68 @@ public:
 int Object::Get()
 {
     return m_Field24;
+}
+
+// ============================================================================
+// [VERIFIED] func_003FDF40 (0x003FDF40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FDF40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003FE7A0();                            /* extern */
+
+void func_003FDF40(void) {
+    func_003FE7A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_003FDF50 (0x003FDF50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FDF50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003FD810();                            /* extern */
+
+void func_003FDF50(void) {
+    func_003FD810();
 }
 
 // ============================================================================
@@ -10020,6 +16271,70 @@ float Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_003FF3B0 (0x003FF3B0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FF3B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003FF3B0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x15C) << 0x3B) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_003FF3C0 (0x003FF3C0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FF3C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_003FF3C0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x15C) << 0x3C) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_003FF3D0 (0x003FF3D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10038,6 +16353,37 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_003FF440 (0x003FF440, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FF440
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003FD920();                            /* extern */
+
+void func_003FF440(void) {
+    func_003FD920();
+}
+
+// ============================================================================
 // [VERIFIED] func_003FF4A0 (0x003FF4A0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10047,6 +16393,88 @@ extern int D_00807018;
 int Get()
 {
     return D_00807018;
+}
+
+// ============================================================================
+// [VERIFIED] func_003FFD50 (0x003FFD50, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FFD50
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_003FFD50(void *arg0) {
+    s32 var_2;
+
+    var_2 = -1;
+    if (arg0 != NULL) {
+        var_2 = M2C_FIELD(arg0, s32 *, 0x3C);
+    }
+    return var_2;
+}
+
+// ============================================================================
+// [VERIFIED] func_003FFFB0 (0x003FFFB0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003FFFB0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+typedef struct Unk_003FFFB0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_003FFFB0;
+
+void *func_003FFFB0(void *arg0) {
+    Unk_003FFFB0 *obj = (Unk_003FFFB0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004000D0 (0x004000D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004000D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_003FDF60(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_004000D0(s32 arg0) {
+    func_003FDF60((void *)(arg0 - 8));
 }
 
 // ============================================================================
@@ -10063,6 +16491,37 @@ extern "C" void func_00400270() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00400380 (0x00400380, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00400380
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00400280();                            /* extern */
+
+void func_00400380(void) {
+    func_00400280();
+}
+
+// ============================================================================
 // [VERIFIED] func_004003D0 (0x004003D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10073,6 +16532,37 @@ extern "C" void func_00400270() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_004003D0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_004003E0 (0x004003E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004003E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00400280();                            /* extern */
+
+void func_004003E0(void) {
+    func_00400280();
 }
 
 // ============================================================================
@@ -10094,6 +16584,32 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_004007A0 (0x004007A0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004007A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+/* Zeroes the s32 at offset 0x10 and the s8 at offset 0x14; returns the object pointer. */
+struct Unk_004007A0 {
+    char pad_00[0x10]; /* off 0x0 */
+    s32 unk10;         /* off 0x10 */
+    s8 unk14;          /* off 0x14 */
+};
+
+void *func_004007A0(void *arg0) {
+    struct Unk_004007A0 *obj = (struct Unk_004007A0 *)arg0;
+
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00400C40 (0x00400C40, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10103,6 +16619,35 @@ extern char D_0080DCA0[];
 char* Get()
 {
     return D_0080DCA0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00400C50 (0x00400C50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00400C50
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00400C50(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
 }
 
 // ============================================================================
@@ -10121,6 +16666,37 @@ public:
 void Object::Set()
 {
     m_Field22 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00400C70 (0x00400C70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00400C70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_00400C70(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -10145,6 +16721,35 @@ extern char D_0080DD20[];
 char* Get()
 {
     return D_0080DD20;
+}
+
+// ============================================================================
+// [VERIFIED] func_004010D0 (0x004010D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004010D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_004010D0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
 }
 
 // ============================================================================
@@ -10229,6 +16834,99 @@ public:
 int Object::Get()
 {
     return m_Field4;
+}
+
+// ============================================================================
+// [VERIFIED] func_004050F0 (0x004050F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004050F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00744618();                            /* extern */
+
+void func_004050F0(void) {
+    func_00744618();
+}
+
+// ============================================================================
+// [VERIFIED] func_00405100 (0x00405100, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00405100
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00747A38();                            /* extern */
+
+void func_00405100(void) {
+    func_00747A38();
+}
+
+// ============================================================================
+// [VERIFIED] func_00405190 (0x00405190, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00405190
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00747BD0();                            /* extern */
+
+void func_00405190(void) {
+    func_00747BD0();
 }
 
 // ============================================================================
@@ -10589,6 +17287,45 @@ void Object::Step()
 }
 
 // ============================================================================
+// [VERIFIED] func_0040B7B0 (0x0040B7B0, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0040B7B0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0040B7B0 {
+    s32 unk00;        /* off 0x0 */
+    s32 unk04;        /* off 0x4 */
+    s32 unk08;        /* off 0x8 */
+    s32 unk0C;        /* off 0xC */
+    s32 unk10;        /* off 0x10 */
+    char pad_14[0x4]; /* off 0x14 */
+    s32 unk18;        /* off 0x18 */
+    s32 unk1C;        /* off 0x1C */
+    char pad_20[0x4]; /* off 0x20 */
+    s32 unk24;        /* off 0x24 */
+    s32 unk28;        /* off 0x28 */
+    s32 unk2C;        /* off 0x2C */
+};
+
+void *func_0040B7B0(struct Unk_0040B7B0 *arg0) {
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    arg0->unk0C = 0;
+    arg0->unk10 = 0;
+    arg0->unk24 = 0;
+    arg0->unk2C = 0;
+    arg0->unk28 = 0;
+    arg0->unk1C = 0;
+    arg0->unk18 = 0;
+    arg0->unk00 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0040B820 (0x0040B820, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10641,6 +17378,66 @@ extern "C" void func_0051DFC0(int*, void*);
 void Forward(void* p0)
 {
     func_0051DFC0(&D_00808FF4, p0);
+}
+
+// ============================================================================
+// [VERIFIED] func_0040BB50 (0x0040BB50, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0040BB50
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_0040B7E0();                                /* extern */
+
+s32 func_0040BB50(void) {
+    return func_0040B7E0() != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0040CD50 (0x0040CD50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0040CD50
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0040CD50(s32 arg0) {
+    return arg0 + 3;
 }
 
 // ============================================================================
@@ -10727,6 +17524,67 @@ extern "C" void func_0040CF90() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0040E4F0 (0x0040E4F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0040E4F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0040E500();                            /* extern */
+
+void func_0040E4F0(void) {
+    func_0040E500();
+}
+
+// ============================================================================
+// [VERIFIED] func_0040ED90 (0x0040ED90, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0040ED90
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u32 func_0040ED90(s32 arg0, s32 arg1) {
+    return (u32) (arg0 ^ arg1) >> 2;
+}
+
+// ============================================================================
 // [VERIFIED] func_0040EDB0 (0x0040EDB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10739,6 +17597,36 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00410440 (0x00410440, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00410440
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u32 func_00410440(u32 arg0) {
+    return arg0 >> 2;
+}
+
+// ============================================================================
 // [VERIFIED] func_00410450 (0x00410450, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10748,6 +17636,67 @@ extern int D_00807034;
 int Get()
 {
     return D_00807034;
+}
+
+// ============================================================================
+// [VERIFIED] func_00410460 (0x00410460, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00410460
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s64 *func_00410460(s64 *arg0, s64 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00410470 (0x00410470, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00410470
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00410470(s64 *arg0) {
+    *arg0 = 0;
 }
 
 // ============================================================================
@@ -10800,6 +17749,35 @@ public:
 int Object::Get()
 {
     return m_Field0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004135E0 (0x004135E0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004135E0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004135E0(void *arg0) {
+    return M2C_FIELD(arg0, s8 *, 4) != 0;
 }
 
 // ============================================================================
@@ -10903,6 +17881,28 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004155E0 (0x004155E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004155E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_004155E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_004155E0(void *arg0, s32 arg1) {
+    struct Unk_004155E0 *self = (struct Unk_004155E0 *)arg0;
+    self->unk04 = arg1;
+    self->unk00 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_004155F0 (0x004155F0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -10912,6 +17912,37 @@ extern char D_0080DDB0[];
 char* Get()
 {
     return D_0080DDB0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004167E0 (0x004167E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004167E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E72C0();                            /* extern */
+
+void func_004167E0(void) {
+    func_004E72C0();
 }
 
 // ============================================================================
@@ -10958,6 +17989,40 @@ public:
 int* Object::Get()
 {
     return &m_FieldC;
+}
+
+// ============================================================================
+// [VERIFIED] func_00416DB0 (0x00416DB0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00416DB0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00416DB0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s8 unk18;  /* off 0x18 */
+};
+
+void *func_00416DB0(void *arg0) {
+    struct Unk_00416DB0 *obj = (struct Unk_00416DB0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -11227,6 +18292,194 @@ unsigned char Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0041A530 (0x0041A530, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A530
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041C500();                            /* extern */
+
+void func_0041A530(void) {
+    func_0041C500();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041A540 (0x0041A540, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A540
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00423E20(void *);
+void func_0041A540(void *arg0) {
+    func_00423E20(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_0041A5A0 (0x0041A5A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A5A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00423E50(void *);
+void func_0041A5A0(void *arg0) {
+    func_00423E50(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_0041A5B0 (0x0041A5B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A5B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00423F30(void *);
+void func_0041A5B0(void *arg0) {
+    func_00423F30(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_0041A5C0 (0x0041A5C0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A5C0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+typedef signed long long s64;
+
+struct Unk_0041A5C0 {
+    char pad_00[0x4]; /* off 0x0 */
+    void *unk04;      /* off 0x4 */
+};
+
+struct Unk_0041A5C0_2 {
+    char pad_00[0x2C]; /* off 0x0 */
+    s8 unk2C;          /* off 0x2C */
+};
+
+s32 func_0041A5C0(void *arg0) {
+    struct Unk_0041A5C0 *obj;
+    struct Unk_0041A5C0_2 *sub;
+    s64 value;
+    s64 shifted;
+
+    if (arg0) {
+        obj = (struct Unk_0041A5C0 *)arg0;
+        sub = (struct Unk_0041A5C0_2 *)obj->unk04;
+        value = (s64)sub->unk2C;
+    } else {
+        obj = (struct Unk_0041A5C0 *)arg0;
+        sub = (struct Unk_0041A5C0_2 *)obj->unk04;
+        value = (s64)sub->unk2C;
+    }
+    shifted = (value << 31) << 29;
+    return (((s64)shifted) >> 60) == 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0041A5E0 (0x0041A5E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A5E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00424920(void *);
+void func_0041A5E0(void *arg0) {
+    func_00424920(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_0041A5F0 (0x0041A5F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041A5F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00424960(void *);
+void func_0041A5F0(void *arg0) {
+    func_00424960(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_0041AA80 (0x0041AA80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041AA80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00423B70();                            /* extern */
+
+void func_0041AA80(void) {
+    func_00423B70();
+}
+
+// ============================================================================
 // [VERIFIED] func_0041B4C0 (0x0041B4C0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -11242,6 +18495,117 @@ extern Inner* D_00809184;
 unsigned char Get()
 {
     return D_00809184->m_Field128;
+}
+
+// ============================================================================
+// [VERIFIED] func_0041B910 (0x0041B910, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041B910
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_00703EB0(s64 a);
+
+void func_0041B910(s64 a0, s64 a1) {
+    func_00703EB0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
+// [VERIFIED] func_0041B990 (0x0041B990, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041B990
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041C3E0();                            /* extern */
+
+void func_0041B990(void) {
+    func_0041C3E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041BD10 (0x0041BD10, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041BD10
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_0041BD10(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, s32 *, 0x24) << 0x24) >> 0x24;
+}
+
+// ============================================================================
+// [VERIFIED] func_0041BE50 (0x0041BE50, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041BE50
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u32 func_0041BE50(void *arg0) {
+    return (u32) M2C_FIELD(arg0, u32 *, 0x24) >> 0x1C;
 }
 
 // ============================================================================
@@ -11270,6 +18634,254 @@ extern "C" void func_0041C0E0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0041C0F0 (0x0041C0F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C0F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F4310();                            /* extern */
+
+void func_0041C0F0(void) {
+    func_006F4310();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C140 (0x0041C140, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C140
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F4400();                            /* extern */
+
+void func_0041C140(void) {
+    func_006F4400();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C150 (0x0041C150, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C150
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F43D0();                            /* extern */
+
+void func_0041C150(void) {
+    func_006F43D0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C160 (0x0041C160, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C160
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F4410();                            /* extern */
+
+void func_0041C160(void) {
+    func_006F4410();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C170 (0x0041C170, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C170
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F9B40();                            /* extern */
+
+void func_0041C170(void) {
+    func_006F9B40();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C180 (0x0041C180, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C180
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F9B50();                            /* extern */
+
+void func_0041C180(void) {
+    func_006F9B50();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C190 (0x0041C190, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C190
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041DFE0();                            /* extern */
+
+void func_0041C190(void) {
+    func_0041DFE0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C1A0 (0x0041C1A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C1A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041DFF0();                            /* extern */
+
+void func_0041C1A0(void) {
+    func_0041DFF0();
+}
+
+// ============================================================================
 // [VERIFIED] func_0041C1B0 (0x0041C1B0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -11285,6 +18897,37 @@ extern Inner* D_00809184;
 int Get()
 {
     return D_00809184->m_FieldF58;
+}
+
+// ============================================================================
+// [VERIFIED] func_0041C1C0 (0x0041C1C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C1C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F25E0();                            /* extern */
+
+void func_0041C1C0(void) {
+    func_006F25E0();
 }
 
 // ============================================================================
@@ -11353,6 +18996,203 @@ extern "C" void func_0041C810() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0041C920 (0x0041C920, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041C920
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041C920(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CA30 (0x0041CA30, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CA30
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041CA30(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CA80 (0x0041CA80, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CA80
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041CA80(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CAD0 (0x0041CAD0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CAD0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041CAD0(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CD40 (0x0041CD40, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CD40
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef signed short s16;
+typedef unsigned short u16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0041CD40(u16 *arg0, u16 *arg1) {
+    if (arg0 != NULL) {
+        *arg0 = *arg1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CD60 (0x0041CD60, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CD60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+s32 func_0041CD60(s32 *arg0, s32 arg1) {
+    short val;
+    if (val || arg1) {
+        val = 1;
+    } else {
+        val = 1;
+    }
+    if (val) {
+    }
+    val = 2;
+    return (*arg0) + (arg1 * val);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041CD70 (0x0041CD70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041CD70
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_0038F570(s64 a);
+
+void func_0041CD70(s64 a0, s64 a1) {
+    func_0038F570(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
 // [VERIFIED] func_0041D090 (0x0041D090, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -11363,6 +19203,87 @@ extern "C" void func_0041C810() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0041D090() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0041D550 (0x0041D550, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041D550
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+s32 func_0041D550(s32 *arg0, s32 arg1) {
+    short val;
+    if (val || arg1) {
+        val = 1;
+    } else {
+        val = 1;
+    }
+    if (val) {
+    }
+    val = 8;
+    return (*arg0) + (arg1 * val);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041DDB0 (0x0041DDB0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041DDB0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041DDB0(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
+}
+
+// ============================================================================
+// [VERIFIED] func_0041DDC0 (0x0041DDC0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041DDC0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0041DDC0(void *arg0, s32 arg1) {
+    return arg1 + M2C_FIELD(arg0, s32 *, 0x14);
 }
 
 // ============================================================================
@@ -11396,6 +19317,68 @@ unsigned char Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0041E040 (0x0041E040, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041E040
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041E950();                            /* extern */
+
+void func_0041E040(void) {
+    func_0041E950();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041E050 (0x0041E050, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041E050
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041EAE0();                            /* extern */
+
+void func_0041E050(void) {
+    func_0041EAE0();
+}
+
+// ============================================================================
 // [VERIFIED] func_0041E060 (0x0041E060, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -11426,6 +19409,228 @@ void Forward(void* p0)
 }
 
 // ============================================================================
+// [VERIFIED] func_0041F7C0 (0x0041F7C0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041F7C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00420A50(void);
+extern "C" void func_004204D0(s32);
+
+void func_0041F7C0(void) {
+    func_004204D0(func_00420A50());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_0041F970 (0x0041F970, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041F970
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00425C70();                            /* extern */
+
+void func_0041F970(void) {
+    func_00425C70();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041FAA0 (0x0041FAA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041FAA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0041FFC0();                            /* extern */
+
+void func_0041FAA0(void) {
+    func_0041FFC0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041FAB0 (0x0041FAB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041FAB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00420000();                            /* extern */
+
+void func_0041FAB0(void) {
+    func_00420000();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041FAC0 (0x0041FAC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041FAC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00420030();                            /* extern */
+
+void func_0041FAC0(void) {
+    func_00420030();
+}
+
+// ============================================================================
+// [VERIFIED] func_0041FAD0 (0x0041FAD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0041FAD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00420070();                            /* extern */
+
+void func_0041FAD0(void) {
+    func_00420070();
+}
+
+// ============================================================================
+// [VERIFIED] func_00420000 (0x00420000, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00420000
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00420A50(void);
+extern "C" void func_00420440(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_00420000(void) {
+    func_00420440(func_00420A50());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
 // [VERIFIED] func_00420CD0 (0x00420CD0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -11436,6 +19641,37 @@ extern "C" void func_007014F0(int*, void*);
 void Forward(void* p0)
 {
     func_007014F0(&D_00809220, p0);
+}
+
+// ============================================================================
+// [VERIFIED] func_00420CF0 (0x00420CF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00420CF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00420D50();                            /* extern */
+
+void func_00420CF0(void) {
+    func_00420D50();
 }
 
 // ============================================================================
@@ -11491,6 +19727,37 @@ void Forward(void* p0)
 }
 
 // ============================================================================
+// [VERIFIED] func_00424F80 (0x00424F80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00424F80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00425170();                            /* extern */
+
+void func_00424F80(void) {
+    func_00425170();
+}
+
+// ============================================================================
 // [VERIFIED] func_00424F90 (0x00424F90, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -11506,6 +19773,37 @@ public:
 bool Object::IsSet()
 {
     return m_Field14 != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00424FA0 (0x00424FA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00424FA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00425200();                            /* extern */
+
+void func_00424FA0(void) {
+    func_00425200();
 }
 
 // ============================================================================
@@ -11570,6 +19868,25 @@ void Object::Set(char value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00427C20 (0x00427C20, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00427C20
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+struct Unk_00427C20 {
+    char pad_00[0x10]; /* off 0x0 */
+    void *unk10;       /* off 0x10 */
+};
+
+u32 func_00427C20(struct Unk_00427C20 *arg0, int arg1) {
+    return ((u32 *)arg0->unk10)[arg1];
+}
+
+// ============================================================================
 // [VERIFIED] func_00427E20 (0x00427E20, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -11585,6 +19902,37 @@ public:
 void Object::Set(int value)
 {
     m_Field98 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00428F10 (0x00428F10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00428F10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00428F20();                            /* extern */
+
+void func_00428F10(void) {
+    func_00428F20();
 }
 
 // ============================================================================
@@ -12476,6 +20824,99 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00429DB0 (0x00429DB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00429DB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0042BCD0();                            /* extern */
+
+void func_00429DB0(void) {
+    func_0042BCD0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00429DC0 (0x00429DC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00429DC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0042BD50();                            /* extern */
+
+void func_00429DC0(void) {
+    func_0042BD50();
+}
+
+// ============================================================================
+// [VERIFIED] func_00429DD0 (0x00429DD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00429DD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0042BF60();                            /* extern */
+
+void func_00429DD0(void) {
+    func_0042BF60();
+}
+
+// ============================================================================
 // [VERIFIED] func_00429E90 (0x00429E90, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12582,6 +21023,40 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_0042D6A0 (0x0042D6A0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0042D6A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_0042D6A0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s8 unk18;  /* off 0x18 */
+};
+
+void *func_0042D6A0(void *arg0) {
+    struct Unk_0042D6A0 *obj = (struct Unk_0042D6A0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0042D6D0 (0x0042D6D0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -12685,6 +21160,35 @@ void Forward()
 }
 
 // ============================================================================
+// [VERIFIED] func_0042E230 (0x0042E230, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0042E230
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0042E230(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x34) == 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_0042E400 (0x0042E400, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12729,6 +21233,98 @@ void Forward()
 }
 
 // ============================================================================
+// [VERIFIED] func_0042EE60 (0x0042EE60, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0042EE60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_0042E880(void);
+extern "C" void func_0042EDC0(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_0042EE60(void) {
+    func_0042EDC0(func_0042E880());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_0042F110 (0x0042F110, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0042F110
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0042F110(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x30) == 4;
+}
+
+// ============================================================================
+// [VERIFIED] func_0042F120 (0x0042F120, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0042F120
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0042F120(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x30) == 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_0042F130 (0x0042F130, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12744,6 +21340,63 @@ public:
 bool Object::IsSet()
 {
     return m_Field30 != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00430770 (0x00430770, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00430770
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0042FB00();                            /* extern */
+
+s32 func_00430770(s32 arg0) {
+    func_0042FB00();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00430B90 (0x00430B90, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00430B90
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+typedef struct Unk_00430B90 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_00430B90;
+
+void *func_00430B90(void *arg0, s32 arg1) {
+    Unk_00430B90 *obj = (Unk_00430B90 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -12788,6 +21441,68 @@ extern char D_0080E140[];
 char* Get()
 {
     return D_0080E140;
+}
+
+// ============================================================================
+// [VERIFIED] func_00431050 (0x00431050, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00431050
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_00431050(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_004311A0 (0x004311A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004311A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_004311A0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -12859,6 +21574,68 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_00431A00 (0x00431A00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00431A00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D01C0();                            /* extern */
+
+void func_00431A00(void) {
+    func_003D01C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00431A60 (0x00431A60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00431A60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00431D20();                            /* extern */
+
+void func_00431A60(void) {
+    func_00431D20();
+}
+
+// ============================================================================
 // [VERIFIED] func_00431E40 (0x00431E40, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12925,6 +21702,145 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00434B30 (0x00434B30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00434B30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_004E3480(void *);
+void func_00434B30(void *arg0) {
+    func_004E3480(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00435CF0 (0x00435CF0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00435CF0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00435CF0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xC) == 4;
+}
+
+// ============================================================================
+// [VERIFIED] func_00436D70 (0x00436D70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00436D70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00436FB0();                            /* extern */
+
+void func_00436D70(void) {
+    func_00436FB0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00436D80 (0x00436D80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00436D80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00437030();                            /* extern */
+
+void func_00436D80(void) {
+    func_00437030();
+}
+
+// ============================================================================
+// [VERIFIED] func_00436D90 (0x00436D90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00436D90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00437080();                            /* extern */
+
+void func_00436D90(void) {
+    func_00437080();
+}
+
+// ============================================================================
 // [VERIFIED] func_00437080 (0x00437080, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12956,6 +21872,30 @@ void Forward(void* p0)
 }
 
 // ============================================================================
+// [VERIFIED] func_00437B90 (0x00437B90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00437B90
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00437B90 {
+    s32 unk00; /* off 0x0 */
+    s8 unk04;  /* off 0x4 */
+};
+
+void *func_00437B90(void *arg0, s32 arg1) {
+    struct Unk_00437B90 *obj = (struct Unk_00437B90 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00437BA0 (0x00437BA0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -12965,6 +21905,37 @@ extern char D_0080E290[];
 char* Get()
 {
     return D_0080E290;
+}
+
+// ============================================================================
+// [VERIFIED] func_00437BB0 (0x00437BB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00437BB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003DB0F0();                            /* extern */
+
+void func_00437BB0(void) {
+    func_003DB0F0();
 }
 
 // ============================================================================
@@ -13044,6 +22015,38 @@ Object* Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_00439800 (0x00439800, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00439800
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00439800(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x58) << 0x3E) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_00439980 (0x00439980, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13051,6 +22054,37 @@ Object* Object::Clear()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00439AE0 (0x00439AE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00439AE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CEDA0();                            /* extern */
+
+void func_00439AE0(void) {
+    func_003CEDA0();
 }
 
 // ============================================================================
@@ -13078,6 +22112,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0043AEF0 (0x0043AEF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043AEF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043AF00();                            /* extern */
+
+void func_0043AEF0(void) {
+    func_0043AF00();
+}
+
+// ============================================================================
 // [VERIFIED] func_0043B610 (0x0043B610, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13099,6 +22164,53 @@ extern char D_0080E500[];
 char* Get()
 {
     return D_0080E500;
+}
+
+// ============================================================================
+// [VERIFIED] func_0043BA40 (0x0043BA40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043BA40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_0043BA40(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_0043BB90 (0x0043BB90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043BB90
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_004E3480(s32);
+
+void func_0043BB90(void *arg0) {
+    func_004E3480(((s32 *)arg0)[5]);
 }
 
 // ============================================================================
@@ -13129,6 +22241,68 @@ extern char D_0080E550[];
 char* Get()
 {
     return D_0080E550;
+}
+
+// ============================================================================
+// [VERIFIED] func_0043C4A0 (0x0043C4A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043C4A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043CB20();                            /* extern */
+
+void func_0043C4A0(void) {
+    func_0043CB20();
+}
+
+// ============================================================================
+// [VERIFIED] func_0043C4B0 (0x0043C4B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043C4B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043CBA0();                            /* extern */
+
+void func_0043C4B0(void) {
+    func_0043CBA0();
 }
 
 // ============================================================================
@@ -13214,6 +22388,36 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0043E560 (0x0043E560, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043E560
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_0043E560 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s8 unk08;  /* off 0x8 */
+    s8 unk09;  /* off 0x9 */
+    s8 unk0A;  /* off 0xA */
+};
+
+void *func_0043E560(void *arg0, s32 arg1) {
+    struct Unk_0043E560 *obj = (struct Unk_0043E560 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk09 = 0;
+    obj->unk0A = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0043E710 (0x0043E710, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -13276,6 +22480,33 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0043E9B0 (0x0043E9B0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043E9B0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+struct Unk_0043E9B0 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_0043E9B0_2 {
+    char pad_00[0xB4]; /* off 0x0 */
+    float unkB4;       /* off 0xB4 */
+    float unkB8;       /* off 0xB8 */
+    float unkBC;       /* off 0xBC */
+};
+
+void func_0043E9B0(struct Unk_0043E9B0 *arg0, struct Unk_0043E9B0_2 *arg1) {
+    arg0->unk00 = arg1->unkB4;
+    arg0->unk04 = arg1->unkB8;
+    arg0->unk08 = arg1->unkBC;
+}
+
+// ============================================================================
 // [VERIFIED] func_0043ED10 (0x0043ED10, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -13287,6 +22518,95 @@ extern "C" void func_0051DF50(int*, int);
 void Forward()
 {
     func_0051DF50(&D_00809568, D_0080956C);
+}
+
+// ============================================================================
+// [VERIFIED] func_0043EDB0 (0x0043EDB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043EDB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043ED20();                            /* extern */
+
+void func_0043EDB0(void) {
+    func_0043ED20();
+}
+
+// ============================================================================
+// [VERIFIED] func_0043EEB0 (0x0043EEB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043EEB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0043EDC0();                            /* extern */
+
+void func_0043EEB0(void) {
+    func_0043EDC0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0043F060 (0x0043F060, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0043F060
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+struct Unk_0043F060 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_0043F060_2 {
+    char pad_00[0x7C]; /* off 0x0 */
+    float unk7C;       /* off 0x7C */
+    float unk80;       /* off 0x80 */
+    float unk84;       /* off 0x84 */
+};
+
+void func_0043F060(struct Unk_0043F060 *arg0, struct Unk_0043F060_2 *arg1) {
+    arg0->unk00 = arg1->unk7C;
+    arg0->unk04 = arg1->unk80;
+    arg0->unk08 = arg1->unk84;
 }
 
 // ============================================================================
@@ -13341,6 +22661,35 @@ public:
 unsigned char Object::Get()
 {
     return m_FieldE6;
+}
+
+// ============================================================================
+// [VERIFIED] func_004409A0 (0x004409A0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004409A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004409A0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x30) == 2;
 }
 
 // ============================================================================
@@ -13409,6 +22758,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004429A0 (0x004429A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004429A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_004429A0(void) {
+    func_004E3620();
+}
+
+// ============================================================================
 // [VERIFIED] func_00442AD0 (0x00442AD0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13424,6 +22804,37 @@ public:
 unsigned char Object::Get()
 {
     return m_Field93;
+}
+
+// ============================================================================
+// [VERIFIED] func_00442C00 (0x00442C00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00442C00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00443E20();                            /* extern */
+
+void func_00442C00(void) {
+    func_00443E20();
 }
 
 // ============================================================================
@@ -13511,6 +22922,65 @@ short Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00445EC0 (0x00445EC0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00445EC0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00445EC0(s32 *arg0) {
+    return (u32) (*arg0 - 2) < 4U;
+}
+
+// ============================================================================
+// [VERIFIED] func_00445ED0 (0x00445ED0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00445ED0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00445ED0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 4) == 7;
+}
+
+// ============================================================================
 // [VERIFIED] func_00448B80 (0x00448B80, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13524,6 +22994,37 @@ extern "C" void func_00448B80() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00449250 (0x00449250, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00449250
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00449170();                                /* extern */
+
+s32 func_00449250(void) {
+    return func_00449170() != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00449DE0 (0x00449DE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13534,6 +23035,35 @@ extern "C" void func_00448B80() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_00449DE0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00449E20 (0x00449E20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00449E20
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00449E20(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x6C) = 0;
 }
 
 // ============================================================================
@@ -13594,6 +23124,37 @@ extern char D_0080E770[];
 char* Get()
 {
     return D_0080E770;
+}
+
+// ============================================================================
+// [VERIFIED] func_0044A7E0 (0x0044A7E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0044A7E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_0044A7E0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -13693,6 +23254,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0044B9A0 (0x0044B9A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0044B9A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_0044B9A0(void) {
+    func_004E3620();
+}
+
+// ============================================================================
 // [VERIFIED] func_0044BAE0 (0x0044BAE0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13767,6 +23359,116 @@ int Zero()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0044E0B0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_004522F0 (0x004522F0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004522F0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_004522F0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+};
+
+void *func_004522F0(void *arg0) {
+    struct Unk_004522F0 *obj = (struct Unk_004522F0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004523C0 (0x004523C0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004523C0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+typedef struct Unk_004523C0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s8 unk08;  /* off 0x8 */
+} Unk_004523C0;
+
+void *func_004523C0(void *arg0, s32 arg1, s32 arg2, s8 arg3) {
+    Unk_004523C0 *obj = (Unk_004523C0 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    obj->unk08 = arg3;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004523E0 (0x004523E0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004523E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_004523E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_004523E0(void *arg0) {
+    struct Unk_004523E0 *obj = (struct Unk_004523E0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk0C = 0;
+    obj->unk08 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00452400 (0x00452400, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00452400
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+typedef struct Unk_00452400 {
+    s32 unk00; /* off 0x0 */
+    s16 unk04; /* off 0x4 */
+    s16 unk06; /* off 0x6 */
+} Unk_00452400;
+
+void *func_00452400(void *arg0) {
+    Unk_00452400 *obj = (Unk_00452400 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk06 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -13879,6 +23581,35 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00453C20 (0x00453C20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00453C20
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00453C20(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 4) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00453C30 (0x00453C30, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -13893,6 +23624,37 @@ public:
 void Object::Set(int value)
 {
     m_Field0 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00453D30 (0x00453D30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00453D30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00453C80();                            /* extern */
+
+void func_00453D30(void) {
+    func_00453C80();
 }
 
 // ============================================================================
@@ -13959,6 +23721,30 @@ public:
 void Object::Forward()
 {
     Method4();
+}
+
+// ============================================================================
+// [VERIFIED] func_00454210 (0x00454210, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00454210
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00454210 {
+    char pad_00[0x24]; /* off 0x0 */
+    s32 unk24;         /* off 0x24 */
+    s8 unk28;          /* off 0x28 */
+};
+
+s32 func_00454210(void *arg0) {
+    struct Unk_00454210 *obj = (struct Unk_00454210 *)arg0;
+
+    obj->unk28 = 1;
+    return obj->unk24;
 }
 
 // ============================================================================
@@ -14036,6 +23822,77 @@ extern "C" void func_00455D60() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00456160 (0x00456160, 56 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00456160
+// tool: decomp-permuter search; readability pass by Gemini 4 Hydrogen (same bytes)
+
+typedef float f32;
+
+struct Unk_00456160 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+    f32 unk0C; /* off 0xC */
+    f32 unk10; /* off 0x10 */
+    f32 unk14; /* off 0x14 */
+};
+
+struct Unk_00456160_2 {
+    char pad_00[0x60]; /* off 0x0 */
+    f32 unk60;         /* off 0x60 */
+    f32 unk64;         /* off 0x64 */
+    f32 unk68;         /* off 0x68 */
+    char pad_6C[0x4];  /* off 0x6C */
+    f32 unk70;         /* off 0x70 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+};
+
+void *func_00456160(void *arg0, void *arg1) {
+    struct Unk_00456160 *ptr0 = (struct Unk_00456160 *)arg0;
+    struct Unk_00456160_2 *ptr1 = (struct Unk_00456160_2 *)arg1;
+    ptr0->unk00 = ptr1->unk70;
+    ptr0->unk04 = ptr1->unk74;
+    ptr0->unk08 = ptr1->unk78;
+    ptr0->unk0C = ptr1->unk60;
+    ptr0->unk10 = ptr1->unk64;
+    ptr0->unk14 = ptr1->unk68;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004561A0 (0x004561A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004561A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_004561A0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 4) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00456200 (0x00456200, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14051,6 +23908,59 @@ public:
 unsigned char Object::Get()
 {
     return m_Field4;
+}
+
+// ============================================================================
+// [VERIFIED] func_00456210 (0x00456210, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00456210
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00456210 {
+    s32 unk00; /* off 0x0 */
+    s8 unk04;  /* off 0x4 */
+};
+
+void *func_00456210(void *arg0) {
+    struct Unk_00456210 *obj = (struct Unk_00456210 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00456240 (0x00456240, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00456240
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00456240(s32 *arg0) {
+    *arg0 = 0;
 }
 
 // ============================================================================
@@ -14072,6 +23982,37 @@ Object* Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_00456320 (0x00456320, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00456320
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00456340();                                /* extern */
+
+s32 func_00456320(void) {
+    return func_00456340() != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_004575B0 (0x004575B0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14087,6 +24028,121 @@ Object* Object::Clear()
 {
     m_Field0 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00457600 (0x00457600, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00457600
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00457600 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00457600(struct Unk_00457600 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00457610 (0x00457610, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00457610
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00457610 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+};
+
+void *func_00457610(void *arg0) {
+    struct Unk_00457610 *obj = (struct Unk_00457610 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00457770 (0x00457770, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00457770
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004578E0();                            /* extern */
+
+void func_00457770(void) {
+    func_004578E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00457780 (0x00457780, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00457780
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00457900();                            /* extern */
+
+s32 func_00457780(s32 arg0) {
+    func_00457900();
+    return arg0;
 }
 
 // ============================================================================
@@ -14188,6 +24244,23 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00458410 (0x00458410, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00458410
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_004E3480(void *);
+void func_00458410(void *arg0) {
+    func_004E3480(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00458850 (0x00458850, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14204,6 +24277,35 @@ void Object::Set(int first, char second)
 {
     m_Field0 = first;
     m_Field4 = second;
+}
+
+// ============================================================================
+// [VERIFIED] func_00458890 (0x00458890, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00458890
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00458890(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 4) = 0;
 }
 
 // ============================================================================
@@ -14285,6 +24387,68 @@ extern char D_0080EA20[];
 char* Get()
 {
     return D_0080EA20;
+}
+
+// ============================================================================
+// [VERIFIED] func_004594B0 (0x004594B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004594B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00459620();                            /* extern */
+
+void func_004594B0(void) {
+    func_00459620();
+}
+
+// ============================================================================
+// [VERIFIED] func_00459610 (0x00459610, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00459610
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004595A0();                            /* extern */
+
+void func_00459610(void) {
+    func_004595A0();
 }
 
 // ============================================================================
@@ -14402,6 +24566,30 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0045FA00 (0x0045FA00, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0045FA00
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+
+struct Unk_0045FA00 {
+    char pad_00[0x24]; /* off 0x0 */
+    u8 unk24;          /* off 0x24 */
+    u8 unk25;          /* off 0x25 */
+};
+
+void func_0045FA00(int arg0, u8 *arg1, u8 *arg2) {
+    struct Unk_0045FA00 *obj = (struct Unk_0045FA00 *)arg0;
+
+    *arg1 = obj->unk24;
+    *arg2 = obj->unk25;
+    return;
+}
+
+// ============================================================================
 // [VERIFIED] func_004603C0 (0x004603C0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14443,6 +24631,33 @@ extern "C" void func_00461100() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00461110 (0x00461110, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00461110
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_00461110 {
+    char pad_00[0x158]; /* off 0x0 */
+    u8 unk158;          /* off 0x158 */
+    u8 unk159;          /* off 0x159 */
+};
+
+s32 func_00461110(struct Unk_00461110 *arg0) {
+    s32 result;
+
+    result = arg0->unk158 != 0;
+    if (result == 0) {
+        result = arg0->unk159 != 0;
+    }
+    return result;
+}
+
+// ============================================================================
 // [VERIFIED] func_00461C90 (0x00461C90, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14473,6 +24688,35 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00462500 (0x00462500, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00462500
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00462500(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xAC) + 0x10;
+}
+
+// ============================================================================
 // [VERIFIED] func_00463440 (0x00463440, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14488,6 +24732,36 @@ public:
 void Object::Set(int value)
 {
     m_FieldA0 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00463A70 (0x00463A70, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00463A70
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00463A70(void *arg0) {
+    return M2C_FIELD(arg0, s64 *, 0x90) != 0;
 }
 
 // ============================================================================
@@ -14657,6 +24931,27 @@ void Object::Set()
 }
 
 // ============================================================================
+// [VERIFIED] func_00468F90 (0x00468F90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00468F90
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00468F90 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00468F90(struct Unk_00468F90 *arg0, s32 arg1, s32 arg2) {
+    arg0->unk00 = arg1;
+    arg0->unk04 = arg2;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0046A2F0 (0x0046A2F0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14667,6 +24962,106 @@ char* Get()
 {
     return D_0080EC10;
 }
+
+// ============================================================================
+// [VERIFIED] func_0046A3D0 (0x0046A3D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0046A3D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F24A0();                            /* extern */
+
+void func_0046A3D0(void) {
+    func_004F24A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0046A3E0 (0x0046A3E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0046A3E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F2490();                            /* extern */
+
+void func_0046A3E0(void) {
+    func_004F2490();
+}
+
+// ============================================================================
+// [VERIFIED] func_0046A460 (0x0046A460, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0046A460
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_004F2590(s64 a);
+
+void func_0046A460(s64 a0, s64 a1) {
+    func_004F2590(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
+// [VERIFIED] func_0046A470 (0x0046A470, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0046A470
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_004F24B0(s64 a);
+
+void func_0046A470(s64 a0, s64 a1) {
+    func_004F24B0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_0046A760 (0x0046A760, 8 B)
@@ -14770,6 +25165,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0046FC60 (0x0046FC60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0046FC60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003F88F0();                            /* extern */
+
+void func_0046FC60(void) {
+    func_003F88F0();
+}
+
+// ============================================================================
 // [VERIFIED] func_004706B0 (0x004706B0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14824,6 +25250,37 @@ float Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_00471070 (0x00471070, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00471070
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003F88F0();                            /* extern */
+
+void func_00471070(void) {
+    func_003F88F0();
+}
+
+// ============================================================================
 // [VERIFIED] func_00471250 (0x00471250, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14853,6 +25310,37 @@ int Number()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00472090 (0x00472090, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00472090
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003F88F0();                            /* extern */
+
+void func_00472090(void) {
+    func_003F88F0();
 }
 
 // ============================================================================
@@ -14956,6 +25444,36 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00473B60 (0x00473B60, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00473B60
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00473B60(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0xBD) & 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_00473C90 (0x00473C90, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -14986,6 +25504,36 @@ extern char D_0080C1B0[];
 char* Get()
 {
     return D_0080C1B0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004746B0 (0x004746B0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004746B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004746B0(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x210) & 1;
 }
 
 // ============================================================================
@@ -15037,6 +25585,35 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004784D0 (0x004784D0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004784D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+
+struct Unk_004784D0 {
+    s16 unk00; /* off 0x0 */
+    s16 unk02; /* off 0x2 */
+    s16 unk04; /* off 0x4 */
+    s16 unk06; /* off 0x6 */
+    s16 unk08; /* off 0x8 */
+};
+
+void *func_004784D0(void *arg0) {
+    struct Unk_004784D0 *obj = (struct Unk_004784D0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk02 = 0;
+    obj->unk04 = 0;
+    obj->unk06 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00478510 (0x00478510, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -15046,6 +25623,37 @@ extern char D_0080C3F0[];
 char* Get()
 {
     return D_0080C3F0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004785C0 (0x004785C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004785C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00478570();                            /* extern */
+
+void func_004785C0(void) {
+    func_00478570();
 }
 
 // ============================================================================
@@ -15115,6 +25723,40 @@ float Object::Get()
 {
     return m_Field470;
 }
+
+// ============================================================================
+// [VERIFIED] func_0047AA80 (0x0047AA80, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047AA80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_003A14B0(void);
+extern "C" void func_00594DF0(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_0047AA80(void) {
+    func_00594DF0(func_003A14B0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
 
 // ============================================================================
 // [VERIFIED] func_0047B110 (0x0047B110, 8 B)
@@ -15203,6 +25845,73 @@ char* Get()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0047C5D0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0047C630 (0x0047C630, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047C630
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0047C630 {
+    char pad_00[0x8]; /* off 0x0 */
+    s32 unk08;        /* off 0x8 */
+};
+
+s32 func_0047C630(struct Unk_0047C630 *arg0, struct Unk_0047C630 *arg1) {
+    return arg0->unk08 < arg1->unk08;
+}
+
+// ============================================================================
+// [VERIFIED] func_0047C640 (0x0047C640, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047C640
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0047C640 {
+    char pad_00[0x4]; /* off 0x0 */
+    s32 unk04;        /* off 0x4 */
+};
+
+s32 func_0047C640(struct Unk_0047C640 *arg0, struct Unk_0047C640 *arg1) {
+    return arg0->unk04 < arg1->unk04;
+}
+
+// ============================================================================
+// [VERIFIED] func_0047C650 (0x0047C650, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047C650
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0047C650(s32 *arg0, s32 *arg1) {
+    return *arg0 < *arg1;
 }
 
 // ============================================================================
@@ -15314,6 +26023,68 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0047CF20 (0x0047CF20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047CF20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0047CF40();                            /* extern */
+
+void func_0047CF20(void) {
+    func_0047CF40();
+}
+
+// ============================================================================
+// [VERIFIED] func_0047CF30 (0x0047CF30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047CF30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0047D290();                            /* extern */
+
+void func_0047CF30(void) {
+    func_0047D290();
+}
+
+// ============================================================================
 // [VERIFIED] func_0047DB20 (0x0047DB20, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -15372,6 +26143,37 @@ float Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0047E080 (0x0047E080, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0047E080
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003F88F0();                            /* extern */
+
+void func_0047E080(void) {
+    func_003F88F0();
+}
+
+// ============================================================================
 // [VERIFIED] func_00480B20 (0x00480B20, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -15389,6 +26191,35 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00484760 (0x00484760, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00484760
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00484760(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x24) = 0;
 }
 
 // ============================================================================
@@ -15531,6 +26362,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00487670 (0x00487670, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00487670
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004875B0();                            /* extern */
+
+void func_00487670(void) {
+    func_004875B0();
+}
+
+// ============================================================================
 // [VERIFIED] func_00487DB0 (0x00487DB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -15538,6 +26400,37 @@ char* Get()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00487DC0 (0x00487DC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00487DC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003B9AD0();                            /* extern */
+
+void func_00487DC0(void) {
+    func_003B9AD0();
 }
 
 // ============================================================================
@@ -15649,6 +26542,66 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_004894C0 (0x004894C0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004894C0
+// tool: decomp-permuter search; readability pass by Gemini 4 Hydrogen (same bytes)
+
+typedef signed int s32;
+typedef signed long long s64;
+
+struct Unk_004894C0_3 {
+    char pad_00[0x20]; /* off 0x0 */
+    s32 unk20;         /* off 0x20 */
+};
+
+struct Unk_004894C0_2 {
+    struct Unk_004894C0_3 *unk00; /* off 0x0 */
+};
+
+struct Unk_004894C0 {
+    char pad_00[0x18];            /* off 0x0 */
+    struct Unk_004894C0_2 *unk18; /* off 0x18 */
+};
+
+s32 func_004894C0(void *arg0) {
+    struct Unk_004894C0 *ptr = (struct Unk_004894C0 *)arg0;
+    s64 val = ptr->unk18->unk00->unk20;
+    return ((val << 0x2D) >> 0x2D) == 0x40;
+}
+
+// ============================================================================
+// [VERIFIED] func_00489AF0 (0x00489AF0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00489AF0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00489AF0(s32 arg0, s32 arg1) {
+    return arg0 + (arg1 * 0xC);
+}
+
+// ============================================================================
 // [VERIFIED] func_00489B10 (0x00489B10, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -15743,6 +26696,74 @@ int Object::Get()
 {
     return m_Field39C;
 }
+
+// ============================================================================
+// [VERIFIED] func_00490B50 (0x00490B50, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00490B50
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00490B50 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s8 unk18;  /* off 0x18 */
+};
+
+void *func_00490B50(void *arg0) {
+    struct Unk_00490B50 *obj = (struct Unk_00490B50 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00490D90 (0x00490D90, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00490D90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_0056ED20(void);
+extern "C" void func_0043C7D0(s32);
+
+/* FAKE: do-while(0) wrapper changes block layout */
+void func_00490D90(void) {
+    func_0043C7D0(func_0056ED20());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
 
 // ============================================================================
 // [VERIFIED] func_00492250 (0x00492250, 8 B)
@@ -15940,6 +26961,37 @@ void Object::Set()
 }
 
 // ============================================================================
+// [VERIFIED] func_00493290 (0x00493290, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00493290
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00493070();                            /* extern */
+
+void func_00493290(void) {
+    func_00493070();
+}
+
+// ============================================================================
 // [VERIFIED] func_00493340 (0x00493340, 12 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off | Build: mwcps2-3.0b52-030722
 // ============================================================================
@@ -16070,6 +27122,35 @@ short Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00493C90 (0x00493C90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00493C90
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00493C90(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x5C) == 3;
+}
+
+// ============================================================================
 // [VERIFIED] func_00493CA0 (0x00493CA0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16106,6 +27187,64 @@ void Object::Set()
 }
 
 // ============================================================================
+// [VERIFIED] func_00494950 (0x00494950, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00494950
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00494950 {
+    char pad_00[0x44]; /* off 0x0 */
+    s32 unk44;         /* off 0x44 */
+    s32 unk48;         /* off 0x48 */
+};
+
+s32 func_00494950(void *arg0, s32 arg1) {
+    struct Unk_00494950 *obj = (struct Unk_00494950 *)arg0;
+    s32 result;
+
+    result = obj->unk44 == arg1;
+    if (result != 0) {
+        result = obj->unk48 == 6;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_00495140 (0x00495140, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00495140
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00494C60();                            /* extern */
+
+void func_00495140(void) {
+    func_00494C60();
+}
+
+// ============================================================================
 // [VERIFIED] func_004951F0 (0x004951F0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16115,6 +27254,29 @@ extern int D_00807714;
 int Get()
 {
     return D_00807714;
+}
+
+// ============================================================================
+// [VERIFIED] func_00495200 (0x00495200, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00495200
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00495200 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00495200(void *arg0, s32 arg1, s32 arg2) {
+    struct Unk_00495200 *obj = (struct Unk_00495200 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    return arg0;
 }
 
 // ============================================================================
@@ -16211,6 +27373,35 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_0049A070 (0x0049A070, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0049A070
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0049A070(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x6C) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0049A1D0 (0x0049A1D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16261,6 +27452,99 @@ extern char D_0081EC10[];
 char* Get()
 {
     return D_0081EC10;
+}
+
+// ============================================================================
+// [VERIFIED] func_0049C1B0 (0x0049C1B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0049C1B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D01B0();                            /* extern */
+
+void func_0049C1B0(void) {
+    func_003D01B0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0049C1C0 (0x0049C1C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0049C1C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003D01C0();                            /* extern */
+
+void func_0049C1C0(void) {
+    func_003D01C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0049C1D0 (0x0049C1D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0049C1D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003CEDA0();                            /* extern */
+
+void func_0049C1D0(void) {
+    func_003CEDA0();
 }
 
 // ============================================================================
@@ -16331,6 +27615,35 @@ extern "C" void func_004A2490() {
 }
 
 // ============================================================================
+// [VERIFIED] func_004A24A0 (0x004A24A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004A24A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_004A24A0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x39) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_004A2770 (0x004A2770, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16338,6 +27651,37 @@ extern "C" void func_004A2490() {
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004A2780 (0x004A2780, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004A2780
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00740F30();                            /* extern */
+
+void func_004A2780(void) {
+    func_00740F30();
 }
 
 // ============================================================================
@@ -16365,6 +27709,39 @@ Object* Object::Get()
 {
     return this;
 }
+
+// ============================================================================
+// [VERIFIED] func_004A3FD0 (0x004A3FD0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004A3FD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_004A4510(void);
+extern "C" void func_004A4BF0(s32);
+
+void func_004A3FD0(void) {
+    func_004A4BF0(func_004A4510());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
 
 // ============================================================================
 // [VERIFIED] func_004A4410 (0x004A4410, 8 B)
@@ -16447,6 +27824,37 @@ extern char D_0080E080[];
 char* Get()
 {
     return D_0080E080;
+}
+
+// ============================================================================
+// [VERIFIED] func_004A98C0 (0x004A98C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004A98C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_004A98C0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -16607,6 +28015,35 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004AC530 (0x004AC530, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004AC530
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004AC530(s32 arg0, s32 arg1) {
+    return arg0 + (arg1 * 0x60);
+}
+
+// ============================================================================
 // [VERIFIED] func_004ACAC0 (0x004ACAC0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16679,6 +28116,68 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_004B2F80 (0x004B2F80, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B2F80
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_004B2F80(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x199) << 0x3E) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B2F90 (0x004B2F90, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B2F90
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004B2F90(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x199) & 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_004B2FA0 (0x004B2FA0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16697,6 +28196,96 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_004B2FB0 (0x004B2FB0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B2FB0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004B2FB0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x184) == 2;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B2FC0 (0x004B2FC0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B2FC0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004B2FC0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x184) == 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B3850 (0x004B3850, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B3850
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_004B3850(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x198) << 0x3D) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_004B3FF0 (0x004B3FF0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -16712,6 +28301,68 @@ public:
 int Object::Get()
 {
     return m_Field180;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B4030 (0x004B4030, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B4030
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004B4070();                                /* extern */
+
+s32 func_004B4030(void) {
+    return func_004B4070() + 0x30;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B4050 (0x004B4050, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B4050
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004B4170();                                /* extern */
+
+s32 func_004B4050(void) {
+    return func_004B4170() + 0x30;
 }
 
 // ============================================================================
@@ -16807,6 +28458,33 @@ public:
 float Object::Get()
 {
     return m_Field0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B5A40 (0x004B5A40, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B5A40
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_004B5A40 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_004B5A40(void *arg0) {
+    struct Unk_004B5A40 *obj = (struct Unk_004B5A40 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -16916,6 +28594,166 @@ int Zero()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B80A0 (0x004B80A0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B80A0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B80A0(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B8220 (0x004B8220, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B8220
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B8220(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B8380 (0x004B8380, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B8380
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B8380(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B84D0 (0x004B84D0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B84D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B84D0(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004B8610 (0x004B8610, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B8610
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B8610(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
 }
 
 // ============================================================================
@@ -17142,6 +28980,38 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_004B9810 (0x004B9810, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004B9810
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004B9810(s32 arg0) {
+    func_0068AB10(arg0 + 0x10);
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_004B9960 (0x004B9960, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -17195,6 +29065,95 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_004BB0B0 (0x004BB0B0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BB0B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004BB0B0(void *arg0) {
+    return (u32) M2C_FIELD(arg0, u32 *, 0x224) < 0x190U;
+}
+
+// ============================================================================
+// [VERIFIED] func_004BB0C0 (0x004BB0C0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BB0C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004BB0C0(void *arg0) {
+    return (u32) M2C_FIELD(arg0, u32 *, 0x220) < 0x12CU;
+}
+
+// ============================================================================
+// [VERIFIED] func_004BB0D0 (0x004BB0D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BB0D0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_004BB0D0(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x220) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_004BB160 (0x004BB160, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -17228,6 +29187,38 @@ public:
 bool Object::IsSet()
 {
     return m_Field228 != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004BB740 (0x004BB740, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BB740
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_004BB740(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x22D) << 0x39) >> 0x3F;
 }
 
 // ============================================================================
@@ -17321,6 +29312,38 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004BE1A0 (0x004BE1A0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BE1A0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+/* Copies three floats from arg1 (0x188/0x18C/0x190) into arg0 (0x0/0x4/0x8). */
+
+struct Unk_004BE1A0 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_004BE1A0_2 {
+    char pad_00[0x188]; /* off 0x0 */
+    float unk188;       /* off 0x188 */
+    float unk18C;       /* off 0x18C */
+    float unk190;       /* off 0x190 */
+};
+
+void func_004BE1A0(void *arg0, void *arg1) {
+    struct Unk_004BE1A0 *dst = (struct Unk_004BE1A0 *)arg0;
+    struct Unk_004BE1A0_2 *src = (struct Unk_004BE1A0_2 *)arg1;
+
+    dst->unk00 = src->unk188;
+    dst->unk04 = src->unk18C;
+    dst->unk08 = src->unk190;
+}
+
+// ============================================================================
 // [VERIFIED] func_004BE760 (0x004BE760, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -17390,6 +29413,25 @@ public:
 int Object::Get()
 {
     return m_Field170;
+}
+
+// ============================================================================
+// [VERIFIED] func_004BFB40 (0x004BFB40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004BFB40
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_003EAAB0(s32);
+extern "C" void func_0013C020(s32);
+extern "C" void func_0014AFA0(s32, s32, s32, s32, s32);
+extern "C" s32 func_0014B600(s32);
+
+void func_004BFB40(s32 *arg0) {
+    func_003EAAB0(*arg0);
 }
 
 // ============================================================================
@@ -17579,6 +29621,29 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004C4B70 (0x004C4B70, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004C4B70
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+typedef float f32;
+
+struct Unk_004C4B70 {
+    char pad_00[0x10]; /* off 0x0 */
+    f32 unk10;         /* off 0x10 */
+};
+
+s32 func_004C4B70(void *arg0, f32 arg1) {
+    struct Unk_004C4B70 *obj = (struct Unk_004C4B70 *)arg0;
+
+    obj->unk10 = obj->unk10 + arg1;
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_004C4B90 (0x004C4B90, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -17635,6 +29700,36 @@ public:
 int Object::Get()
 {
     return m_Field20;
+}
+
+// ============================================================================
+// [VERIFIED] func_004C6650 (0x004C6650, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004C6650
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004C6650(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x10) & 1;
 }
 
 // ============================================================================
@@ -18110,6 +30205,67 @@ float Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004CD090 (0x004CD090, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CD090
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00747A38(s32);                         /* extern */
+
+s32 func_004CD090(s32 arg0) {
+    func_00747A38(arg0 + 0x21);
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CD0B0 (0x004CD0B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CD0B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004CD0B0(s32 arg0) {
+    return arg0 + 0x21;
+}
+
+// ============================================================================
 // [VERIFIED] func_004CD1B0 (0x004CD1B0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -18284,6 +30440,24 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004CDE40 (0x004CDE40, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CDE40
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+extern "C" void func_004CDDC0(void);
+extern "C" void func_004CDD40(void);
+
+void func_004CDE40(void) {
+    void (*fp)(void);
+    func_004CDDC0();
+    fp = func_004CDD40;
+    fp();
+}
+
+// ============================================================================
 // [VERIFIED] func_004CDEA0 (0x004CDEA0, 12 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off | Build: mwcps2-3.0b52-030722
 // ============================================================================
@@ -18300,6 +30474,68 @@ bool Object::Set(float value)
 {
     m_Field18 = value;
     return true;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CDEE0 (0x004CDEE0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CDEE0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_004CDEE0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x1C) << 0x3E) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CDF10 (0x004CDF10, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CDF10
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004CDF10(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x1C) & 1;
 }
 
 // ============================================================================
@@ -18337,6 +30573,37 @@ public:
 int Object::Get()
 {
     return m_Field14;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CDF40 (0x004CDF40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CDF40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004CE070();                            /* extern */
+
+void func_004CDF40(void) {
+    func_004CE070();
 }
 
 // ============================================================================
@@ -18414,6 +30681,38 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004CE1A0 (0x004CE1A0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CE1A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AB10(s32);                         /* extern */
+
+s32 func_004CE1A0(s32 arg0) {
+    func_0068AB10(arg0 + 0x14);
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_004CE1C0 (0x004CE1C0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -18439,6 +30738,36 @@ int* Object::Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CE380 (0x004CE380, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CE380
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004CE380(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x29) & 1;
 }
 
 // ============================================================================
@@ -19261,6 +31590,70 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_004CFF60 (0x004CFF60, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CFF60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0068AA60();                            /* extern */
+
+s32 func_004CFF60(s32 arg0) {
+    func_0068AA60();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004CFFE0 (0x004CFFE0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004CFFE0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+/* Copies three floats from arg1 (0x28/0x2C/0x30) into arg0 (0x0/0x4/0x8). */
+
+struct Unk_004CFFE0 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_004CFFE0_2 {
+    char pad_00[0x28]; /* off 0x0 */
+    float unk28;       /* off 0x28 */
+    float unk2C;       /* off 0x2C */
+    float unk30;       /* off 0x30 */
+};
+
+void func_004CFFE0(void *arg0, void *arg1) {
+    struct Unk_004CFFE0 *dst = (struct Unk_004CFFE0 *)arg0;
+    struct Unk_004CFFE0_2 *src = (struct Unk_004CFFE0_2 *)arg1;
+
+    dst->unk00 = src->unk28;
+    dst->unk04 = src->unk2C;
+    dst->unk08 = src->unk30;
+}
+
+// ============================================================================
 // [VERIFIED] func_004D0000 (0x004D0000, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -20056,6 +32449,38 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004D1510 (0x004D1510, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004D1510
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+/* Copies three floats from arg1 (0x24/0x28/0x2C) into arg0 (0x0/0x4/0x8). */
+
+struct Unk_004D1510 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_004D1510_2 {
+    char pad_00[0x24]; /* off 0x0 */
+    float unk24;       /* off 0x24 */
+    float unk28;       /* off 0x28 */
+    float unk2C;       /* off 0x2C */
+};
+
+void func_004D1510(void *arg0, void *arg1) {
+    struct Unk_004D1510 *dst = (struct Unk_004D1510 *)arg0;
+    struct Unk_004D1510_2 *src = (struct Unk_004D1510_2 *)arg1;
+
+    dst->unk00 = src->unk24;
+    dst->unk04 = src->unk28;
+    dst->unk08 = src->unk2C;
+}
+
+// ============================================================================
 // [VERIFIED] func_004D1530 (0x004D1530, 12 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off | Build: mwcps2-3.0b52-030722
 // ============================================================================
@@ -20284,6 +32709,36 @@ extern "C" void func_006E3100(int*, int*);
 void Forward()
 {
     func_006E3100(&D_00809C50, &D_00809C54);
+}
+
+// ============================================================================
+// [VERIFIED] func_004D1D40 (0x004D1D40, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004D1D40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004D1D40(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x33) & 1;
 }
 
 // ============================================================================
@@ -20915,6 +33370,32 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004DA270 (0x004DA270, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004DA270
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_004DA270 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s8 unk08;  /* off 0x8 */
+};
+
+void *func_004DA270(void *arg0, s32 arg1, s32 arg2, s8 arg3) {
+    struct Unk_004DA270 *obj = (struct Unk_004DA270 *)arg0;
+
+    obj->unk00 = arg2;
+    obj->unk04 = arg1;
+    obj->unk08 = arg3;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_004DA3D0 (0x004DA3D0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -20971,6 +33452,118 @@ public:
 int Object::Get()
 {
     return m_Field4;
+}
+
+// ============================================================================
+// [VERIFIED] func_004DB910 (0x004DB910, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004DB910
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_004DB910 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s16 unk08; /* off 0x8 */
+};
+
+void *func_004DB910(void *arg0, s32 arg1, s16 arg2, s32 arg3) {
+    struct Unk_004DB910 *obj = (struct Unk_004DB910 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg3;
+    obj->unk08 = arg2;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004DB930 (0x004DB930, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004DB930
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_004DB930 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s16 unk08; /* off 0x8 */
+};
+
+void *func_004DB930(void *arg0) {
+    struct Unk_004DB930 *obj = (struct Unk_004DB930 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004DC340 (0x004DC340, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004DC340
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+/* Object layout: s32 field at 0x14. */
+struct Unk_004DC340 {
+    char pad_00[0x14]; /* off 0x0 */
+    s32 unk14;         /* off 0x14 */
+};
+
+void func_004DC340(void **arg0, s32 arg1) {
+    if (arg0 != NULL) {
+        struct Unk_004DC340 *obj = (struct Unk_004DC340 *)*arg0;
+
+        obj->unk14 = arg1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_004DC430 (0x004DC430, 52 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004DC430
+// tool: automatic pass: machine draft
+
+/* Gitaroo Man (SLUS-20294): component-wise difference of two 3-float
+ * vectors: arg0 = arg1 - arg2. */
+
+struct Unk_001DDEB0 {
+    float field_00; /* off 0x0 */
+    float field_04; /* off 0x4 */
+    float field_08; /* off 0x8 */
+};
+
+void func_004DC430(void *arg0, void *arg1, void *arg2) {
+    struct Unk_001DDEB0 *dst = (struct Unk_001DDEB0 *)arg0;
+    struct Unk_001DDEB0 *a = (struct Unk_001DDEB0 *)arg1;
+    struct Unk_001DDEB0 *b = (struct Unk_001DDEB0 *)arg2;
+    float lhs;
+    float rhs;
+
+    lhs = a->field_00;
+    rhs = b->field_00;
+    dst->field_00 = lhs - rhs;
+    lhs = a->field_04;
+    rhs = b->field_04;
+    dst->field_04 = lhs - rhs;
+    lhs = a->field_08;
+    rhs = b->field_08;
+    dst->field_08 = lhs - rhs;
 }
 
 // ============================================================================
@@ -21041,6 +33634,37 @@ extern char D_0080B5C0[];
 char* Get()
 {
     return D_0080B5C0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E1B90 (0x004E1B90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E1B90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E1C40();                            /* extern */
+
+void func_004E1B90(void) {
+    func_004E1C40();
 }
 
 // ============================================================================
@@ -21207,6 +33831,37 @@ extern "C" void func_004E3610() {
 }
 
 // ============================================================================
+// [VERIFIED] func_004E3620 (0x004E3620, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E3620
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3B90();                            /* extern */
+
+void func_004E3620(void) {
+    func_004E3B90();
+}
+
+// ============================================================================
 // [VERIFIED] func_004E4BB0 (0x004E4BB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -21258,6 +33913,21 @@ public:
 int Object::Get()
 {
     return m_Field4;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E5750 (0x004E5750, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E5750
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+/* func_004E5750 */
+s32 func_004E5750(s32 arg0, s32 arg1) {
+    return arg1;
 }
 
 // ============================================================================
@@ -21453,6 +34123,38 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_004E6130 (0x004E6130, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E6130
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+/* Copies three floats from arg1 (0x80/0x84/0x88) into arg0 (0x0/0x4/0x8). */
+
+struct Unk_004E6130 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+struct Unk_004E6130_2 {
+    char pad_00[0x80]; /* off 0x0 */
+    float unk80;       /* off 0x80 */
+    float unk84;       /* off 0x84 */
+    float unk88;       /* off 0x88 */
+};
+
+void func_004E6130(void *arg0, void *arg1) {
+    struct Unk_004E6130 *dst = (struct Unk_004E6130 *)arg0;
+    struct Unk_004E6130_2 *src = (struct Unk_004E6130_2 *)arg1;
+
+    dst->unk00 = src->unk80;
+    dst->unk04 = src->unk84;
+    dst->unk08 = src->unk88;
+}
+
+// ============================================================================
 // [VERIFIED] func_004E6150 (0x004E6150, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -21466,6 +34168,156 @@ extern "C" void func_004E6150() {
 }
 
 // ============================================================================
+// [VERIFIED] func_004E6160 (0x004E6160, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E6160
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+/* Copies three floats from arg1 into arg0 at 0x8C/0x90/0x94. */
+
+struct Unk_004E6160 {
+    char pad_00[0x8C]; /* off 0x0 */
+    float unk8C;       /* off 0x8C */
+    float unk90;       /* off 0x90 */
+    float unk94;       /* off 0x94 */
+};
+
+struct Unk_004E6160_2 {
+    float unk00; /* off 0x0 */
+    float unk04; /* off 0x4 */
+    float unk08; /* off 0x8 */
+};
+
+void func_004E6160(void *arg0, void *arg1) {
+    struct Unk_004E6160 *dst = (struct Unk_004E6160 *)arg0;
+    struct Unk_004E6160_2 *src = (struct Unk_004E6160_2 *)arg1;
+
+    dst->unk8C = src->unk00;
+    dst->unk90 = src->unk04;
+    dst->unk94 = src->unk08;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E6180 (0x004E6180, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E6180
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004E6180 {
+    char pad_00[0x80]; /* off 0x0 */
+    f32 unk80;         /* off 0x80 */
+    f32 unk84;         /* off 0x84 */
+    f32 unk88;         /* off 0x88 */
+};
+
+struct Unk_004E6180_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_004E6180(struct Unk_004E6180 *arg0, struct Unk_004E6180_2 *arg1) {
+    arg0->unk80 = arg1->unk00;
+    arg0->unk84 = arg1->unk04;
+    arg0->unk88 = arg1->unk08;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E6EB0 (0x004E6EB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E6EB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_004E6EB0(void) {
+    func_004E3620();
+}
+
+// ============================================================================
+// [VERIFIED] func_004E7110 (0x004E7110, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E7110
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004E7110 {
+    char pad_00[0x70]; /* off 0x0 */
+    f32 unk70;         /* off 0x70 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+};
+
+struct Unk_004E7110_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_004E7110(struct Unk_004E7110 *arg0, struct Unk_004E7110_2 *arg1) {
+    arg0->unk70 = arg1->unk00;
+    arg0->unk74 = arg1->unk04;
+    arg0->unk78 = arg1->unk08;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E7130 (0x004E7130, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E7130
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004E7130 {
+    char pad_00[0x60]; /* off 0x0 */
+    f32 unk60;         /* off 0x60 */
+    f32 unk64;         /* off 0x64 */
+    f32 unk68;         /* off 0x68 */
+};
+
+struct Unk_004E7130_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_004E7130(struct Unk_004E7130 *arg0, struct Unk_004E7130_2 *arg1) {
+    arg0->unk60 = arg1->unk00;
+    arg0->unk64 = arg1->unk04;
+    arg0->unk68 = arg1->unk08;
+}
+
+// ============================================================================
 // [VERIFIED] func_004E71D0 (0x004E71D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -21473,6 +34325,66 @@ extern "C" void func_004E6150() {
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E71E0 (0x004E71E0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E71E0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004E71E0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_004E71E0_2 {
+    char pad_00[0x70]; /* off 0x0 */
+    f32 unk70;         /* off 0x70 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+};
+
+void func_004E71E0(struct Unk_004E71E0 *arg0, struct Unk_004E71E0_2 *arg1) {
+    arg0->unk00 = arg1->unk70;
+    arg0->unk04 = arg1->unk74;
+    arg0->unk08 = arg1->unk78;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E7600 (0x004E7600, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E7600
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E2D10();                            /* extern */
+
+void func_004E7600(void) {
+    func_004E2D10();
 }
 
 // ============================================================================
@@ -21557,6 +34469,63 @@ extern char D_00831990[];
 char* Get()
 {
     return D_00831990;
+}
+
+// ============================================================================
+// [VERIFIED] func_004E7B90 (0x004E7B90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E7B90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E7BA0();                            /* extern */
+
+void func_004E7B90(void) {
+    func_004E7BA0();
+}
+
+// ============================================================================
+// [VERIFIED] func_004E8230 (0x004E8230, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004E8230
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_004E8230 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+s32 func_004E8230(void *arg0) {
+    struct Unk_004E8230 *obj = (struct Unk_004E8230 *)arg0;
+    s32 result;
+
+    result = obj->unk04 != 0;
+    if (result != 0) {
+        result = obj->unk00 != 0;
+    }
+    return result;
 }
 
 // ============================================================================
@@ -21653,6 +34622,64 @@ extern "C" void func_004EA230() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_004EA2C0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_004EADC0 (0x004EADC0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004EADC0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004EADC0 {
+    char pad_00[0x1C8]; /* off 0x0 */
+    f32 unk1C8;         /* off 0x1C8 */
+    f32 unk1CC;         /* off 0x1CC */
+    f32 unk1D0;         /* off 0x1D0 */
+};
+
+struct Unk_004EADC0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_004EADC0(struct Unk_004EADC0 *arg0, struct Unk_004EADC0_2 *arg1) {
+    arg1->unk00 = arg0->unk1C8;
+    arg1->unk04 = arg0->unk1CC;
+    arg1->unk08 = arg0->unk1D0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004EADE0 (0x004EADE0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004EADE0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_004EADE0 {
+    char pad_00[0x1BC]; /* off 0x0 */
+    f32 unk1BC;         /* off 0x1BC */
+    f32 unk1C0;         /* off 0x1C0 */
+    f32 unk1C4;         /* off 0x1C4 */
+};
+
+struct Unk_004EADE0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_004EADE0(struct Unk_004EADE0 *arg0, struct Unk_004EADE0_2 *arg1) {
+    arg1->unk00 = arg0->unk1BC;
+    arg1->unk04 = arg0->unk1C0;
+    arg1->unk08 = arg0->unk1C4;
 }
 
 // ============================================================================
@@ -21793,6 +34820,37 @@ extern "C" void func_004ECDF0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_004EDAD0 (0x004EDAD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004EDAD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00510280();                            /* extern */
+
+void func_004EDAD0(void) {
+    func_00510280();
+}
+
+// ============================================================================
 // [VERIFIED] func_004EE4B0 (0x004EE4B0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -21857,6 +34915,99 @@ unsigned char Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004F2220 (0x004F2220, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2220
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0050D300();                            /* extern */
+
+void func_004F2220(void) {
+    func_0050D300();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F23A0 (0x004F23A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F23A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F5BF0();                            /* extern */
+
+void func_004F23A0(void) {
+    func_004F5BF0();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F23B0 (0x004F23B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F23B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F4C90();                            /* extern */
+
+void func_004F23B0(void) {
+    func_004F4C90();
+}
+
+// ============================================================================
 // [VERIFIED] func_004F2400 (0x004F2400, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -21880,6 +35031,161 @@ extern "C" void func_004ECC80(int, void*);
 void Forward(void* p0)
 {
     func_004ECC80(D_00809E08, p0);
+}
+
+// ============================================================================
+// [VERIFIED] func_004F2530 (0x004F2530, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2530
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0062EA60();                            /* extern */
+
+void func_004F2530(void) {
+    func_0062EA60();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F2540 (0x004F2540, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2540
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0062EA50();                            /* extern */
+
+void func_004F2540(void) {
+    func_0062EA50();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F2550 (0x004F2550, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2550
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0062EA00();                            /* extern */
+
+void func_004F2550(void) {
+    func_0062EA00();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F2560 (0x004F2560, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2560
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0062E9F0();                            /* extern */
+
+void func_004F2560(void) {
+    func_0062E9F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_004F2570 (0x004F2570, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F2570
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0062E990();                            /* extern */
+
+void func_004F2570(void) {
+    func_0062E990();
 }
 
 // ============================================================================
@@ -21942,6 +35248,88 @@ extern unsigned char D_00809E20;
 unsigned char Get()
 {
     return D_00809E20;
+}
+
+// ============================================================================
+// [VERIFIED] func_004F34B0 (0x004F34B0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F34B0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+
+struct Unk_004F34B0 {
+    char pad_00[0x38]; /* off 0x0 */
+    void *unk38;       /* off 0x38 */
+};
+
+struct Unk_004F34B0_2 {
+    char pad_00[0x45]; /* off 0x0 */
+    u8 unk45;          /* off 0x45 */
+};
+
+void func_004F34B0(struct Unk_004F34B0 *arg0, int arg1) {
+    struct Unk_004F34B0_2 *elem = (struct Unk_004F34B0_2 *)((void **)arg0->unk38)[arg1];
+
+    elem->unk45 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004F4430 (0x004F4430, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F4430
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_004F4430(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x68) = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_004F4850 (0x004F4850, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004F4850
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_004F4850 {
+    char pad_00[0x4]; /* off 0x0 */
+    s32 unk04;        /* off 0x4 */
+    s32 unk08;        /* off 0x8 */
+    s8 unk0C;         /* off 0xC */
+};
+
+void *func_004F4850(void *arg0) {
+    struct Unk_004F4850 *obj = (struct Unk_004F4850 *)arg0;
+
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -22284,6 +35672,37 @@ Object* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_004FF7B0 (0x004FF7B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004FF7B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005089A0();                            /* extern */
+
+void func_004FF7B0(void) {
+    func_005089A0();
+}
+
+// ============================================================================
 // [VERIFIED] func_004FF960 (0x004FF960, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22297,6 +35716,66 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_004FF970 (0x004FF970, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004FF970
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_004FF970(void) {
+    return 0x100000;
+}
+
+// ============================================================================
+// [VERIFIED] func_004FF980 (0x004FF980, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004FF980
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_004FF980(void) {
+    func_006ABD60();
 }
 
 // ============================================================================
@@ -22392,6 +35871,35 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_00500190 (0x00500190, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00500190
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00500190(void) {
+    return 0x80000;
+}
+
+// ============================================================================
 // [VERIFIED] func_00501B20 (0x00501B20, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22423,6 +35931,35 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00501B40 (0x00501B40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00501B40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00501B40(void) {
+    return 0x02000000;
 }
 
 // ============================================================================
@@ -22469,6 +36006,35 @@ extern "C" void func_00502960() {
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005029C0 (0x005029C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005029C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_005029C0(void) {
+    return 0x800000;
 }
 
 // ============================================================================
@@ -22568,6 +36134,35 @@ Object* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00505220 (0x00505220, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00505220
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00505220(void) {
+    return 0x04000000;
+}
+
+// ============================================================================
 // [VERIFIED] func_00505260 (0x00505260, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22624,6 +36219,35 @@ extern "C" void func_005053F0() {
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00505410 (0x00505410, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00505410
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00505410(void) {
+    return 0x01000000;
 }
 
 // ============================================================================
@@ -22711,6 +36335,38 @@ int Zero()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_00509230() {
+}
+
+// ============================================================================
+// [VERIFIED] func_005093C0 (0x005093C0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005093C0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_005093C0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_005093C0_2 {
+    char pad_00[0x50]; /* off 0x0 */
+    f32 unk50;         /* off 0x50 */
+    f32 unk54;         /* off 0x54 */
+    f32 unk58;         /* off 0x58 */
+};
+
+void func_005093C0(void *arg0, void *arg1) {
+    struct Unk_005093C0 *dst = (struct Unk_005093C0 *)arg0;
+    struct Unk_005093C0_2 *src = (struct Unk_005093C0_2 *)arg1;
+
+    dst->unk00 = src->unk50;
+    dst->unk04 = src->unk54;
+    dst->unk08 = src->unk58;
 }
 
 // ============================================================================
@@ -22804,6 +36460,45 @@ extern "C" void func_0050D380() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0050D3C0 (0x0050D3C0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050D3C0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+typedef float f32;
+
+struct Unk_0050D3C0 {
+    char pad_00[0x90]; /* off 0x0 */
+    f32 unk90;         /* off 0x90 */
+    f32 unk94;         /* off 0x94 */
+    f32 unk98;         /* off 0x98 */
+    u8 unk9C;          /* off 0x9C */
+};
+
+struct Unk_0050D3C0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+s32 func_0050D3C0(void *arg0, void *arg1) {
+    struct Unk_0050D3C0 *src = (struct Unk_0050D3C0 *)arg0;
+    struct Unk_0050D3C0_2 *dst = (struct Unk_0050D3C0_2 *)arg1;
+    f32 val;
+
+    dst->unk00 = src->unk90;
+    val = src->unk94;
+    dst->unk04 = val;
+    val = src->unk98;
+    dst->unk08 = val;
+    return src->unk9C & 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_0050DB00 (0x0050DB00, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22833,6 +36528,37 @@ Object* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0050DF90 (0x0050DF90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050DF90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005089A0();                            /* extern */
+
+void func_0050DF90(void) {
+    func_005089A0();
+}
+
+// ============================================================================
 // [VERIFIED] func_0050DFD0 (0x0050DFD0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22859,6 +36585,66 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050E140 (0x0050E140, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050E140
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0050E140(void) {
+    return 0x40000;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050E150 (0x0050E150, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050E150
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_0050E150(void) {
+    func_006ABD60();
 }
 
 // ============================================================================
@@ -22908,6 +36694,35 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0050E390 (0x0050E390, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050E390
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0050E390(void) {
+    return 0x20000;
+}
+
+// ============================================================================
 // [VERIFIED] func_0050E3A0 (0x0050E3A0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -22915,6 +36730,69 @@ int Zero()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050E710 (0x0050E710, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050E710
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_0050E710 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_0050E710_2 {
+    char pad_00[0x90]; /* off 0x0 */
+    f32 unk90;         /* off 0x90 */
+    f32 unk94;         /* off 0x94 */
+    f32 unk98;         /* off 0x98 */
+};
+
+void func_0050E710(void *arg0, void *arg1) {
+    struct Unk_0050E710 *dst = (struct Unk_0050E710 *)arg0;
+    struct Unk_0050E710_2 *src = (struct Unk_0050E710_2 *)arg1;
+
+    dst->unk00 = src->unk90;
+    dst->unk04 = src->unk94;
+    dst->unk08 = src->unk98;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050E730 (0x0050E730, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050E730
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005089A0();                            /* extern */
+
+void func_0050E730(void) {
+    func_005089A0();
 }
 
 // ============================================================================
@@ -22976,6 +36854,37 @@ Object* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0050F560 (0x0050F560, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050F560
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005089A0();                            /* extern */
+
+void func_0050F560(void) {
+    func_005089A0();
+}
+
+// ============================================================================
 // [VERIFIED] func_0050F880 (0x0050F880, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23002,6 +36911,66 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050FA10 (0x0050FA10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050FA10
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0050FA10(void) {
+    return 0x800000;
+}
+
+// ============================================================================
+// [VERIFIED] func_0050FA20 (0x0050FA20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050FA20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_0050FA20(void) {
+    func_006ABD60();
 }
 
 // ============================================================================
@@ -23082,6 +37051,35 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0050FBA0 (0x0050FBA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0050FBA0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0050FBA0(void) {
+    return 0x200000;
+}
+
+// ============================================================================
 // [VERIFIED] func_0050FBB0 (0x0050FBB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23115,6 +37113,35 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00510FB0 (0x00510FB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00510FB0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00510FB0(void) {
+    return 0x01000000;
 }
 
 // ============================================================================
@@ -23177,6 +37204,35 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_00511120 (0x00511120, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00511120
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00511120(void) {
+    return 0x400000;
+}
+
+// ============================================================================
 // [VERIFIED] func_00511130 (0x00511130, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23184,6 +37240,38 @@ int Zero()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00513BC0 (0x00513BC0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00513BC0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00513BC0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_00513BC0_2 {
+    char pad_00[0xBC]; /* off 0x0 */
+    f32 unkBC;         /* off 0xBC */
+    f32 unkC0;         /* off 0xC0 */
+    f32 unkC4;         /* off 0xC4 */
+};
+
+void func_00513BC0(void *arg0, void *arg1) {
+    struct Unk_00513BC0 *dst = (struct Unk_00513BC0 *)arg0;
+    struct Unk_00513BC0_2 *src = (struct Unk_00513BC0_2 *)arg1;
+
+    dst->unk00 = src->unkBC;
+    dst->unk04 = src->unkC0;
+    dst->unk08 = src->unkC4;
 }
 
 // ============================================================================
@@ -23477,6 +37565,37 @@ extern "C" void func_00514530() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005153A0 (0x005153A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005153A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006FBE40();                            /* extern */
+
+void func_005153A0(void) {
+    func_006FBE40();
+}
+
+// ============================================================================
 // [VERIFIED] func_00515EE0 (0x00515EE0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23598,6 +37717,225 @@ void Object::Step()
 }
 
 // ============================================================================
+// [VERIFIED] func_00517D90 (0x00517D90, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517D90
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005189A0();                            /* extern */
+
+void func_00517D90(void) {
+    func_005189A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00517DA0 (0x00517DA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517DA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00518A60();                            /* extern */
+
+void func_00517DA0(void) {
+    func_00518A60();
+}
+
+// ============================================================================
+// [VERIFIED] func_00517DB0 (0x00517DB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517DB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00518B80();                            /* extern */
+
+void func_00517DB0(void) {
+    func_00518B80();
+}
+
+// ============================================================================
+// [VERIFIED] func_00517DC0 (0x00517DC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517DC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00518C50();                            /* extern */
+
+void func_00517DC0(void) {
+    func_00518C50();
+}
+
+// ============================================================================
+// [VERIFIED] func_00517E10 (0x00517E10, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517E10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_0046A230(void);
+extern "C" void func_0051A260(s32);
+
+void func_00517E10(void) {
+    func_0051A260(func_0046A230());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_00517E40 (0x00517E40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517E40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0051A360();                            /* extern */
+
+void func_00517E40(void) {
+    func_0051A360();
+}
+
+// ============================================================================
+// [VERIFIED] func_00517EB0 (0x00517EB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00517EB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0051A0D0();                            /* extern */
+
+void func_00517EB0(void) {
+    func_0051A0D0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005183D0 (0x005183D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23664,6 +38002,21 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00519470 (0x00519470, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00519470
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+/* func_00519470 */
+s32 func_00519470(s32 arg0, s32 arg1) {
+    return arg1;
+}
+
+// ============================================================================
 // [VERIFIED] func_0051A050 (0x0051A050, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -23713,6 +38066,37 @@ int Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0051B290 (0x0051B290, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0051B290
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_007530C0();                            /* extern */
+
+void func_0051B290(void) {
+    func_007530C0();
 }
 
 // ============================================================================
@@ -24280,6 +38664,59 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0051DFB0 (0x0051DFB0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0051DFB0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 *func_0051DFB0(s32 *arg0, s32 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0051E3D0 (0x0051E3D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0051E3D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_0051E3D0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+};
+
+void *func_0051E3D0(void *arg0, f32 arg1, f32 arg2) {
+    struct Unk_0051E3D0 *obj = (struct Unk_0051E3D0 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0051EBA0 (0x0051EBA0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24370,6 +38807,39 @@ void Object::Set(char value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0051F450 (0x0051F450, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0051F450
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_0051F450 {
+    s32 unk00;      /* off 0x0 */
+    s32 unk04;      /* off 0x4 */
+    s32 unk08;      /* off 0x8 */
+    s8 unk0C;       /* off 0xC */
+    s8 unk0D;       /* off 0xD */
+    char pad_0E[6]; /* off 0xE */
+    s32 unk14;      /* off 0x14 */
+};
+
+void *func_0051F450(void *arg0) {
+    struct Unk_0051F450 *obj = (struct Unk_0051F450 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk0D = 0;
+    obj->unk14 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0051FA30 (0x0051FA30, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24380,6 +38850,33 @@ void Object::Set(char value)
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0051FA30() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00520090 (0x00520090, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00520090
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00520090 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_00520090(void *arg0) {
+    struct Unk_00520090 *obj = (struct Unk_00520090 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -24422,6 +38919,29 @@ extern "C" void func_00520F70() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00521D00 (0x00521D00, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00521D00
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+
+struct Unk_00521D00 {
+    s8 unk00; /* off 0x0 */
+    s8 unk01; /* off 0x1 */
+};
+
+void *func_00521D00(void *arg0) {
+    struct Unk_00521D00 *obj = (struct Unk_00521D00 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk01 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005222F0 (0x005222F0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24437,6 +38957,67 @@ public:
 int Object::Get()
 {
     return m_Field28;
+}
+
+// ============================================================================
+// [VERIFIED] func_00522540 (0x00522540, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00522540
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00522540(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 4) + 0x50;
+}
+
+// ============================================================================
+// [VERIFIED] func_005253B0 (0x005253B0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005253B0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_005253B0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x8B) << 0x3E) >> 0x3F;
 }
 
 // ============================================================================
@@ -24489,6 +39070,35 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00525E40 (0x00525E40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00525E40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00525E40(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 8) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00526130 (0x00526130, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24504,6 +39114,42 @@ Object* Object::Clear()
 {
     m_Field0 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00527CB0 (0x00527CB0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00527CB0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef float f32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00527CB0(f32 *arg0, f32 *arg1) {
+    s32 var_2;
+
+    var_2 = 1;
+    if (!(*arg0 < *arg1)) {
+        var_2 = 0;
+    }
+    return var_2;
 }
 
 // ============================================================================
@@ -24577,6 +39223,29 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00528740 (0x00528740, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00528740
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00528740 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00528740(void *arg0) {
+    struct Unk_00528740 *obj = (struct Unk_00528740 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00528BE0 (0x00528BE0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24610,6 +39279,69 @@ public:
 unsigned char Object::Get()
 {
     return m_FieldC;
+}
+
+// ============================================================================
+// [VERIFIED] func_00529560 (0x00529560, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00529560
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+extern "C" s32 func_004E19A0(s32);
+s32 func_00529560(s32 **arg0) {
+    s32 val;
+    s32 *ptr;
+    s32 *ptr2;
+    s32 *ptr3;
+    s32 var_2;
+    if (ptr2) {
+        ptr2 = *arg0;
+        var_2 = 0;
+        ptr = ptr2;
+    } else {
+        ptr2 = *arg0;
+        var_2 = 0;
+        ptr = ptr2;
+    }
+    if ((unsigned int)(ptr != 0)) {
+        ptr3 = ptr;
+        val = *ptr3;
+        var_2 = func_004E19A0(val);
+    }
+    return var_2;
+}
+
+// ============================================================================
+// [VERIFIED] func_00529870 (0x00529870, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00529870
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00529870 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00529870(void *arg0) {
+    struct Unk_00529870 *obj = (struct Unk_00529870 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -24648,6 +39380,96 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0052A840 (0x0052A840, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052A840
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_0052A840 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s8 unk08;  /* off 0x8 */
+};
+
+void *func_0052A840(void *arg0) {
+    struct Unk_0052A840 *obj = (struct Unk_0052A840 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052A8C0 (0x0052A8C0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052A8C0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052A860();                            /* extern */
+
+s32 func_0052A8C0(s32 arg0) {
+    func_0052A860();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052A920 (0x0052A920, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052A920
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052A8F0();                            /* extern */
+
+s32 func_0052A920(s32 arg0) {
+    func_0052A8F0();
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0052A950 (0x0052A950, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24661,6 +39483,133 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052A9D0 (0x0052A9D0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052A9D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052A9B0();                            /* extern */
+
+s32 func_0052A9D0(s32 arg0) {
+    func_0052A9B0();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052AB20 (0x0052AB20, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052AB20
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052AA70();                            /* extern */
+
+s32 func_0052AB20(s32 arg0) {
+    func_0052AA70();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052AB70 (0x0052AB70, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052AB70
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052AB50();                            /* extern */
+
+s32 func_0052AB70(s32 arg0) {
+    func_0052AB50();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052ACC0 (0x0052ACC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052ACC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052AC30();                            /* extern */
+
+void func_0052ACC0(void) {
+    func_0052AC30();
 }
 
 // ============================================================================
@@ -24682,6 +39631,72 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0052C140 (0x0052C140, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052C140
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+#define NULL ((void *)0)
+
+struct Unk_0052C140 {
+    char pad_00[0x1C]; /* off 0x0 */
+    void *unk1C;       /* off 0x1C */
+};
+
+struct Unk_0052C140_2 {
+    char pad_00[0x10]; /* off 0x0 */
+    s32 unk10;         /* off 0x10 */
+};
+
+s32 func_0052C140(void *arg0) {
+    struct Unk_0052C140 *obj = (struct Unk_0052C140 *)arg0;
+    struct Unk_0052C140_2 *ptr;
+    s32 result;
+
+    ptr = (struct Unk_0052C140_2 *)obj->unk1C;
+    result = 0;
+    if (ptr != NULL) {
+        result = ptr->unk10 != 0;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052C200 (0x0052C200, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052C200
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_0052C200(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0xA4) << 0x3E) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_0052C5A0 (0x0052C5A0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -24697,6 +39712,37 @@ public:
 float Object::Get()
 {
     return m_Field10;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052CC50 (0x0052CC50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052CC50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0052CAA0();                            /* extern */
+
+void func_0052CC50(void) {
+    func_0052CAA0();
 }
 
 // ============================================================================
@@ -24728,6 +39774,42 @@ public:
 void Object::Set(int value)
 {
     m_Field38 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_0052D3A0 (0x0052D3A0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052D3A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0052D3A0(void *arg0) {
+    s32 var_2;
+
+    var_2 = -1;
+    if (arg0 != NULL) {
+        var_2 = M2C_FIELD(arg0, s32 *, 4);
+    }
+    return var_2;
 }
 
 // ============================================================================
@@ -24777,6 +39859,34 @@ float Object::Get()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0052DA90() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0052DD50 (0x0052DD50, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0052DD50
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* identical to func_003DC4D0 (matched) */
+struct Unk_0052DD50 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_0052DD50(void *arg0) {
+    struct Unk_0052DD50 *obj = (struct Unk_0052DD50 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25053,6 +40163,35 @@ void Object::Set(float value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00537AD0 (0x00537AD0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00537AD0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00537AD0(s32 *arg0) {
+    return *arg0 != 0xE4;
+}
+
+// ============================================================================
 // [VERIFIED] func_00538000 (0x00538000, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25086,6 +40225,52 @@ public:
 int Object::Get()
 {
     return m_FieldC;
+}
+
+// ============================================================================
+// [VERIFIED] func_00538890 (0x00538890, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00538890
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+typedef struct Unk_00538890 {
+    char pad_00[0x640]; /* off 0x0 */
+    s32 unk640;         /* off 0x640 */
+} Unk_00538890;
+
+s32 func_00538890(void *arg0, s32 arg1) {
+    Unk_00538890 *obj = (Unk_00538890 *)arg0;
+    s32 value;
+
+    value = obj->unk640 & arg1;
+    obj->unk640 = value;
+    return value != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005388D0 (0x005388D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005388D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+struct Unk_005388D0 {
+    char pad_00[0x640]; /* off 0x0 */
+    u32 unk640;         /* off 0x640 */
+};
+
+void func_005388D0(int arg0, u32 arg1) {
+    struct Unk_005388D0 *obj = (struct Unk_005388D0 *)arg0;
+
+    obj->unk640 = obj->unk640 | arg1;
+    return;
 }
 
 // ============================================================================
@@ -25161,6 +40346,68 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_00539510 (0x00539510, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00539510
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00533DE0();                            /* extern */
+
+void func_00539510(void) {
+    func_00533DE0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00539520 (0x00539520, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00539520
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00533F00();                            /* extern */
+
+void func_00539520(void) {
+    func_00533F00();
+}
+
+// ============================================================================
 // [VERIFIED] func_00539680 (0x00539680, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -25198,6 +40445,99 @@ extern "C" void func_0053A2F0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0053AC50 (0x0053AC50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053AC50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0053AC10();                            /* extern */
+
+void func_0053AC50(void) {
+    func_0053AC10();
+}
+
+// ============================================================================
+// [VERIFIED] func_0053AE50 (0x0053AE50, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053AE50
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+/* Returns 1 when the pointer at +0x4 is set and points at a non-zero byte. */
+typedef struct Unk_0053AE50 {
+    char pad_00[0x4]; /* off 0x0 */
+    s8 *unk04;        /* off 0x4 */
+} Unk_0053AE50;
+
+s32 func_0053AE50(void *arg0) {
+    Unk_0053AE50 *obj = (Unk_0053AE50 *)arg0;
+    s8 *ptr;
+    s32 result;
+
+    ptr = obj->unk04;
+    result = ptr != NULL;
+    if (result != 0) {
+        result = *ptr != 0;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_0053AE70 (0x0053AE70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053AE70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0053AE50();                            /* extern */
+
+void func_0053AE70(void) {
+    func_0053AE50();
+}
+
+// ============================================================================
 // [VERIFIED] func_0053AEC0 (0x0053AEC0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25211,6 +40551,77 @@ extern "C" void func_0053AEC0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0053AF20 (0x0053AF20, 64 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053AF20
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0053AF20 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s32 unk1C; /* off 0x1C */
+    s32 unk20; /* off 0x20 */
+    s32 unk24; /* off 0x24 */
+    s32 unk28; /* off 0x28 */
+    s32 unk2C; /* off 0x2C */
+    s32 unk30; /* off 0x30 */
+    s32 unk34; /* off 0x34 */
+};
+
+void *func_0053AF20(struct Unk_0053AF20 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    arg0->unk0C = 0;
+    arg0->unk10 = 0;
+    arg0->unk14 = 0;
+    arg0->unk18 = 0;
+    arg0->unk1C = 0;
+    arg0->unk20 = 0;
+    arg0->unk24 = 0;
+    arg0->unk28 = 0;
+    arg0->unk2C = 0;
+    arg0->unk30 = 0;
+    arg0->unk34 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0053B1B0 (0x0053B1B0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053B1B0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Clears the first three words of the object and returns it. */
+typedef struct Unk_0053B1B0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_0053B1B0;
+
+void *func_0053B1B0(void *arg0) {
+    Unk_0053B1B0 *obj = (Unk_0053B1B0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0053B890 (0x0053B890, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25221,6 +40632,41 @@ extern "C" void func_0053AEC0() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0053B890() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0053B8A0 (0x0053B8A0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053B8A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0053B8A0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s32 unk1C; /* off 0x1C */
+};
+
+void *func_0053B8A0(void *arg0) {
+    struct Unk_0053B8A0 *obj = (struct Unk_0053B8A0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    obj->unk1C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25247,6 +40693,122 @@ extern "C" void func_0053BA00() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_0053C480() {
+}
+
+// ============================================================================
+// [VERIFIED] func_0053C5D0 (0x0053C5D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053C5D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003FC8A0();                            /* extern */
+
+void func_0053C5D0(void) {
+    func_003FC8A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0053C6A0 (0x0053C6A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053C6A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003FC8A0();                            /* extern */
+
+void func_0053C6A0(void) {
+    func_003FC8A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0053C880 (0x0053C880, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053C880
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0053C8C0();                            /* extern */
+
+void func_0053C880(void) {
+    func_0053C8C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0053CDF0 (0x0053CDF0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053CDF0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0053CDF0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_0053CDF0(void *arg0) {
+    struct Unk_0053CDF0 *obj = (struct Unk_0053CDF0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25278,6 +40840,30 @@ Object* Object::Clear()
 {
     m_Field0 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0053DB60 (0x0053DB60, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053DB60
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+typedef struct Unk_0053DB60 {
+    char pad_00[0x24]; /* off 0x0 */
+    f32 unk24;         /* off 0x24 */
+    f32 unk28;         /* off 0x28 */
+} Unk_0053DB60;
+
+void func_0053DB60(void *arg0) {
+    Unk_0053DB60 *obj = (Unk_0053DB60 *)arg0;
+    f32 value;
+
+    value = obj->unk24;
+    obj->unk28 = (f32)(value * value);
 }
 
 // ============================================================================
@@ -25330,6 +40916,110 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0053EA60 (0x0053EA60, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053EA60
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0053EA60 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_0053EA60(void *arg0) {
+    struct Unk_0053EA60 *obj = (struct Unk_0053EA60 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0053EC60 (0x0053EC60, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053EC60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* identical to func_003DC4D0 (matched) */
+struct Unk_0053EC60 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_0053EC60(void *arg0) {
+    struct Unk_0053EC60 *obj = (struct Unk_0053EC60 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0053ECD0 (0x0053ECD0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0053ECD0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0053ECD0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+};
+
+void *func_0053ECD0(void *arg0) {
+    struct Unk_0053ECD0 *obj = (struct Unk_0053ECD0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005400E0 (0x005400E0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005400E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_005400E0 {
+    char pad_00[0x4]; /* off 0x0 */
+    s32 unk04;        /* off 0x4 */
+    s8 unk08;         /* off 0x8 */
+};
+
+void func_005400E0(void *arg0, s32 arg1) {
+    struct Unk_005400E0 *obj = (struct Unk_005400E0 *)arg0;
+
+    obj->unk04 = arg1;
+    obj->unk08 = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00540550 (0x00540550, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25349,6 +41039,101 @@ void Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_00540560 (0x00540560, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00540560
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00540550();                            /* extern */
+
+s32 func_00540560(s32 arg0) {
+    func_00540550();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005405B0 (0x005405B0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005405B0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00540590();                            /* extern */
+
+s32 func_005405B0(s32 arg0) {
+    func_00540590();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00540DE0 (0x00540DE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00540DE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00531DA0();                            /* extern */
+
+void func_00540DE0(void) {
+    func_00531DA0();
+}
+
+// ============================================================================
 // [VERIFIED] func_00541030 (0x00541030, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25364,6 +41149,52 @@ public:
 void Object::Set(int value)
 {
     m_Field4 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00541170 (0x00541170, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00541170
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00541170 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00541170(void *arg0) {
+    struct Unk_00541170 *obj = (struct Unk_00541170 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00541180 (0x00541180, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00541180
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00541180 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00541180(void *arg0) {
+    struct Unk_00541180 *obj = (struct Unk_00541180 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25431,6 +41262,38 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00541E50 (0x00541E50, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00541E50
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00541E30();                            /* extern */
+
+s32 func_00541E50(s32 arg0) {
+    func_00541E30();
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00541E80 (0x00541E80, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25450,6 +41313,38 @@ void Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_00541E90 (0x00541E90, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00541E90
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00541E80();                            /* extern */
+
+s32 func_00541E90(s32 arg0) {
+    func_00541E80();
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00544850 (0x00544850, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25465,6 +41360,35 @@ public:
 void Object::Set(int value)
 {
     m_Field4 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00544C90 (0x00544C90, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00544C90
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00544C90 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+};
+
+void *func_00544C90(void *arg0) {
+    struct Unk_00544C90 *obj = (struct Unk_00544C90 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25496,6 +41420,51 @@ Object* Object::Clear()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_00544F50() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00544F60 (0x00544F60, 64 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00544F60
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00544F60 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s32 unk1C; /* off 0x1C */
+    s32 unk20; /* off 0x20 */
+    s32 unk24; /* off 0x24 */
+    s32 unk28; /* off 0x28 */
+    s32 unk2C; /* off 0x2C */
+    s32 unk30; /* off 0x30 */
+    s32 unk34; /* off 0x34 */
+};
+
+void *func_00544F60(struct Unk_00544F60 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    arg0->unk0C = 0;
+    arg0->unk10 = 0;
+    arg0->unk14 = 0;
+    arg0->unk18 = 0;
+    arg0->unk1C = 0;
+    arg0->unk20 = 0;
+    arg0->unk24 = 0;
+    arg0->unk28 = 0;
+    arg0->unk2C = 0;
+    arg0->unk30 = 0;
+    arg0->unk34 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -25611,6 +41580,134 @@ void Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_00548DC0 (0x00548DC0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00548DC0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00548DB0();                            /* extern */
+
+s32 func_00548DC0(s32 arg0) {
+    func_00548DB0();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00548E10 (0x00548E10, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00548E10
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00548DF0();                            /* extern */
+
+s32 func_00548E10(s32 arg0) {
+    func_00548DF0();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00548E60 (0x00548E60, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00548E60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00548E40();                            /* extern */
+
+s32 func_00548E60(s32 arg0) {
+    func_00548E40();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00548EC0 (0x00548EC0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00548EC0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00548E90();                            /* extern */
+
+s32 func_00548EC0(s32 arg0) {
+    func_00548E90();
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005491E0 (0x005491E0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25671,6 +41768,32 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0054AF90 (0x0054AF90, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0054AF90
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Clears the first three words of the object and returns it. */
+typedef struct Unk_0054AF90 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_0054AF90;
+
+void *func_0054AF90(void *arg0) {
+    Unk_0054AF90 *obj = (Unk_0054AF90 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0054AFB0 (0x0054AFB0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -25686,6 +41809,71 @@ Object* Object::Clear()
 {
     m_Field0 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0054AFC0 (0x0054AFC0, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0054AFC0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0054AFC0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s32 unk1C; /* off 0x1C */
+    s32 unk20; /* off 0x20 */
+    s32 unk24; /* off 0x24 */
+};
+
+void *func_0054AFC0(struct Unk_0054AFC0 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    arg0->unk0C = 0;
+    arg0->unk10 = 0;
+    arg0->unk14 = 0;
+    arg0->unk18 = 0;
+    arg0->unk1C = 0;
+    arg0->unk20 = 0;
+    arg0->unk24 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0054B150 (0x0054B150, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0054B150
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* identical to func_003DC4D0 (matched) */
+struct Unk_0054B150 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_0054B150(void *arg0) {
+    struct Unk_0054B150 *obj = (struct Unk_0054B150 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -26056,6 +42244,37 @@ float Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00558AD0 (0x00558AD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00558AD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0054CBF0();                            /* extern */
+
+void func_00558AD0(void) {
+    func_0054CBF0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005592D0 (0x005592D0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26322,6 +42541,32 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005638E0 (0x005638E0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005638E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Clears the first three words of the object and returns it. */
+typedef struct Unk_005638E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_005638E0;
+
+void *func_005638E0(void *arg0) {
+    Unk_005638E0 *obj = (Unk_005638E0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00564690 (0x00564690, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26398,6 +42643,38 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_00564F00 (0x00564F00, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00564F00
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00564F00 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_00564F00_2 {
+    char pad_00[0xD4]; /* off 0x0 */
+    f32 unkD4;         /* off 0xD4 */
+    f32 unkD8;         /* off 0xD8 */
+    f32 unkDC;         /* off 0xDC */
+};
+
+void func_00564F00(void *arg0, void *arg1) {
+    struct Unk_00564F00 *dst = (struct Unk_00564F00 *)arg0;
+    struct Unk_00564F00_2 *src = (struct Unk_00564F00_2 *)arg1;
+
+    dst->unk00 = src->unkD4;
+    dst->unk04 = src->unkD8;
+    dst->unk08 = src->unkDC;
+}
+
+// ============================================================================
 // [VERIFIED] func_00565130 (0x00565130, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26449,6 +42726,69 @@ public:
 bool Object::IsSet()
 {
     return m_FieldC0 != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005664C0 (0x005664C0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005664C0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_005664C0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_005664C0_2 {
+    char pad_00[0x160]; /* off 0x0 */
+    f32 unk160;         /* off 0x160 */
+    f32 unk164;         /* off 0x164 */
+    f32 unk168;         /* off 0x168 */
+};
+
+void func_005664C0(void *arg0, void *arg1) {
+    struct Unk_005664C0 *dst = (struct Unk_005664C0 *)arg0;
+    struct Unk_005664C0_2 *src = (struct Unk_005664C0_2 *)arg1;
+
+    dst->unk00 = src->unk160;
+    dst->unk04 = src->unk164;
+    dst->unk08 = src->unk168;
+}
+
+// ============================================================================
+// [VERIFIED] func_005686A0 (0x005686A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005686A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00568520();                            /* extern */
+
+void func_005686A0(void) {
+    func_00568520();
 }
 
 // ============================================================================
@@ -26538,6 +42878,38 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00569210 (0x00569210, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00569210
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00569210 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_00569210_2 {
+    char pad_00[0x284]; /* off 0x0 */
+    f32 unk284;         /* off 0x284 */
+    f32 unk288;         /* off 0x288 */
+    f32 unk28C;         /* off 0x28C */
+};
+
+void func_00569210(void *arg0, void *arg1) {
+    struct Unk_00569210 *obj0 = (struct Unk_00569210 *)arg0;
+    struct Unk_00569210_2 *obj1 = (struct Unk_00569210_2 *)arg1;
+
+    obj0->unk00 = obj1->unk284;
+    obj0->unk04 = obj1->unk288;
+    obj0->unk08 = obj1->unk28C;
+}
+
+// ============================================================================
 // [VERIFIED] func_00569230 (0x00569230, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26603,6 +42975,37 @@ extern "C" void func_0051DF50(int*, int);
 void Forward()
 {
     func_0051DF50(&D_0080A1B8, D_0080A1BC);
+}
+
+// ============================================================================
+// [VERIFIED] func_00569390 (0x00569390, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00569390
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_00569390(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x2A0)) != 0;
 }
 
 // ============================================================================
@@ -26704,6 +43107,94 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0056ED90 (0x0056ED90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0056ED90
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0056ED90(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xE8) == 8;
+}
+
+// ============================================================================
+// [VERIFIED] func_0056EDA0 (0x0056EDA0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0056EDA0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0056EDA0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xE8) == 7;
+}
+
+// ============================================================================
+// [VERIFIED] func_0056EDB0 (0x0056EDB0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0056EDB0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0056EDB0(void *arg0) {
+    return (u32) M2C_FIELD(arg0, u32 *, 0xE8) < 5U;
+}
+
+// ============================================================================
 // [VERIFIED] func_0056EDC0 (0x0056EDC0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26775,6 +43266,37 @@ public:
 int Object::Get()
 {
     return m_FieldE0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00570B30 (0x00570B30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00570B30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00570BA0();                            /* extern */
+
+void func_00570B30(void) {
+    func_00570BA0();
 }
 
 // ============================================================================
@@ -26902,6 +43424,35 @@ void Object::Set(float value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00574290 (0x00574290, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00574290
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00574290(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x54) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00575140 (0x00575140, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -26917,6 +43468,35 @@ public:
 int* Object::Get()
 {
     return &m_Field30;
+}
+
+// ============================================================================
+// [VERIFIED] func_00575650 (0x00575650, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00575650
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00575650(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x4C) < 3;
 }
 
 // ============================================================================
@@ -27015,6 +43595,132 @@ bool Object::IsSet()
 }
 
 // ============================================================================
+// [VERIFIED] func_00577240 (0x00577240, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00577240
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00577240(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, s32 *, 0x80) << 0x28) >> 0x34;
+}
+
+// ============================================================================
+// [VERIFIED] func_005776F0 (0x005776F0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005776F0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s64 func_005776F0(void *arg0) {
+    return (s64) ((s64) M2C_FIELD(arg0, s8 *, 0x80) << 0x3C) >> 0x3C;
+}
+
+// ============================================================================
+// [VERIFIED] func_00578A70 (0x00578A70, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00578A70
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F4A0();                            /* extern */
+
+s32 func_00578A70(void) {
+    func_0038F4A0();
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00578B20 (0x00578B20, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00578B20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_004E6BD0(void);
+extern "C" void func_0059BD60(s32);
+
+void func_00578B20(void) {
+    func_0059BD60(func_004E6BD0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
 // [VERIFIED] func_005793A0 (0x005793A0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27033,6 +43739,35 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00579550 (0x00579550, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00579550
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00579550(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x98) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00579560 (0x00579560, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27048,6 +43783,35 @@ public:
 void Object::Set(int value)
 {
     m_Field98 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_00579570 (0x00579570, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00579570
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00579570(void *arg0, s32 arg1) {
+    return M2C_FIELD(arg0, s32 *, 0x98) == arg1;
 }
 
 // ============================================================================
@@ -27087,6 +43851,37 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005795A0 (0x005795A0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005795A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" void *func_00579590();                              /* extern */
+
+s32 func_005795A0(void) {
+    return M2C_FIELD(func_00579590(), s32 *, 0x58) + 0x38;
+}
+
+// ============================================================================
 // [VERIFIED] func_00579BB0 (0x00579BB0, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -27105,6 +43900,35 @@ void Object::Step()
 }
 
 // ============================================================================
+// [VERIFIED] func_0057A0C0 (0x0057A0C0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057A0C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0057A0C0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x5C) + 0x3C;
+}
+
+// ============================================================================
 // [VERIFIED] func_0057A710 (0x0057A710, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -27120,6 +43944,35 @@ public:
 void Object::Set()
 {
     m_Field54 = 2;
+}
+
+// ============================================================================
+// [VERIFIED] func_0057A720 (0x0057A720, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057A720
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0057A720(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x54) = 0;
 }
 
 // ============================================================================
@@ -27277,6 +44130,58 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_0057B270 (0x0057B270, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057B270
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0057B270 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_0057B270(void *arg0) {
+    struct Unk_0057B270 *obj = (struct Unk_0057B270 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0057B760 (0x0057B760, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057B760
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0057B760(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x4C) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0057B770 (0x0057B770, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27305,6 +44210,68 @@ public:
 void Object::Set(char value)
 {
     m_Field63 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_0057D1D0 (0x0057D1D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057D1D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0057D1E0();                            /* extern */
+
+void func_0057D1D0(void) {
+    func_0057D1E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0057D270 (0x0057D270, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0057D270
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0057D1E0();                            /* extern */
+
+void func_0057D270(void) {
+    func_0057D1E0();
 }
 
 // ============================================================================
@@ -27442,6 +44409,68 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_00580310 (0x00580310, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00580310
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_00580310(void) {
+    func_005859C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00581100 (0x00581100, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00581100
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00581070();                            /* extern */
+
+void func_00581100(void) {
+    func_00581070();
+}
+
+// ============================================================================
 // [VERIFIED] func_005815E0 (0x005815E0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27458,6 +44487,72 @@ int* Object::Get()
 {
     return &m_Field164;
 }
+
+// ============================================================================
+// [VERIFIED] func_00583BD0 (0x00583BD0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00583BD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_005859B0(void);
+extern "C" void func_00583D60(s32);
+
+void func_00583BD0(void) {
+    func_00583D60(func_005859B0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_00583C00 (0x00583C00, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00583C00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_005859A0(void);
+extern "C" void func_00583D80(s32);
+
+void func_00583C00(void) {
+    func_00583D80(func_005859A0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
 
 // ============================================================================
 // [VERIFIED] func_005841D0 (0x005841D0, 8 B)
@@ -27553,6 +44648,37 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_005859E0 (0x005859E0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005859E0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_005859E0(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x20)) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00585C80 (0x00585C80, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27563,6 +44689,159 @@ void Object::Set(int value)
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_00585C80() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00586DF0 (0x00586DF0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00586DF0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 *func_00586DF0(s32 *arg0, s32 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00587100 (0x00587100, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00587100
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00587470();                            /* extern */
+
+s32 func_00587100(s32 arg0) {
+    func_00587470();
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00587340 (0x00587340, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00587340
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00587370();                            /* extern */
+
+void func_00587340(void) {
+    func_00587370();
+}
+
+// ============================================================================
+// [VERIFIED] func_00587350 (0x00587350, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00587350
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00587370();                                /* extern */
+
+s32 func_00587350(void) {
+    return func_00587370() != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005873A0 (0x005873A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005873A0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005873A0(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 4) = 0;
 }
 
 // ============================================================================
@@ -27691,6 +44970,37 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00589160 (0x00589160, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00589160
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00589090();                            /* extern */
+
+void func_00589160(void) {
+    func_00589090();
+}
+
+// ============================================================================
 // [VERIFIED] func_005893D0 (0x005893D0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27723,6 +45033,155 @@ public:
 void Object::Set()
 {
     m_Field0 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005894E0 (0x005894E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005894E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_005894E0 {
+    char pad_00[0x4];  /* off 0x0 */
+    s32 unk04;         /* off 0x4 */
+    char pad_08[0xF9]; /* off 0x8 */
+    u8 unk101;         /* off 0x101 */
+};
+
+void *func_005894E0(void *arg0, s32 arg1) {
+    struct Unk_005894E0 *obj = (struct Unk_005894E0 *)arg0;
+
+    obj->unk04 = arg1;
+    obj->unk101 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00589500 (0x00589500, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00589500
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_00589500(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x224)) != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00589550 (0x00589550, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00589550
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_00398F00(s32);                             /* extern */
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_00589550(void *arg0) {
+    return func_00398F00(func_004E3480(M2C_FIELD(arg0, s32 *, 0x84))) != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00589620 (0x00589620, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00589620
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00596A70();                            /* extern */
+
+void func_00589620(void) {
+    func_00596A70();
+}
+
+// ============================================================================
+// [VERIFIED] func_00589630 (0x00589630, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00589630
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00589630(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x56D) = 0;
 }
 
 // ============================================================================
@@ -27816,6 +45275,35 @@ void Object::Set(char value)
 }
 
 // ============================================================================
+// [VERIFIED] func_0058A350 (0x0058A350, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0058A350
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0058A350(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x318) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00594CB0 (0x00594CB0, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27834,6 +45322,64 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00594DF0 (0x00594DF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00594DF0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00594DF0(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x34C) = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00594E80 (0x00594E80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00594E80
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00594E80(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x553) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00595610 (0x00595610, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -27849,6 +45395,34 @@ public:
 unsigned char Object::Get()
 {
     return m_Field547;
+}
+
+// ============================================================================
+// [VERIFIED] func_0059A1D0 (0x0059A1D0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0059A1D0
+// tool: decomp-permuter search; readability pass by Gemini 4 Hydrogen (same bytes)
+
+typedef unsigned char u8;
+typedef float f32;
+
+struct Unk_0059A1D0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+    u8 unk0C;  /* off 0xC */
+};
+
+void *func_0059A1D0(void *arg0, void *arg1) {
+    struct Unk_0059A1D0 *ptr0 = (struct Unk_0059A1D0 *)arg0;
+    struct Unk_0059A1D0 *ptr1 = (struct Unk_0059A1D0 *)arg1;
+    ptr0->unk00 = ptr1->unk00;
+    ptr0->unk04 = ptr1->unk04;
+    ptr0->unk08 = ptr1->unk08;
+    ptr0->unk0C = ptr1->unk0C;
+    return arg0;
 }
 
 // ============================================================================
@@ -27906,6 +45480,25 @@ int Number()
 {
     return 1;
 }
+
+// ============================================================================
+// [VERIFIED] func_0059A8F0 (0x0059A8F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0059A8F0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_003A61F0(s64 a);
+
+void func_0059A8F0(s64 a0, s64 a1) {
+    func_003A61F0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_0059AA00 (0x0059AA00, 12 B)
@@ -28571,6 +46164,35 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0059BC10 (0x0059BC10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0059BC10
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0059BC10(s32 *arg0) {
+    *arg0 = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0059BC20 (0x0059BC20, 8 B)
 // By: RRutherfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -28715,6 +46337,37 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0059BE70 (0x0059BE70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0059BE70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0059BE80();                            /* extern */
+
+void func_0059BE70(void) {
+    func_0059BE80();
 }
 
 // ============================================================================
@@ -29197,6 +46850,35 @@ extern "C" void func_005A1BC0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005A1D00 (0x005A1D00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005A1D00
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005A1D00(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x18) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005A1EF0 (0x005A1EF0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -29346,6 +47028,35 @@ extern "C" void func_005A5E90() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005A5ED0 (0x005A5ED0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005A5ED0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005A5ED0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0xC) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005A67D0 (0x005A67D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -29393,6 +47104,25 @@ int Zero()
 {
     return 0;
 }
+
+// ============================================================================
+// [VERIFIED] func_005A7580 (0x005A7580, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005A7580
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_005AA9E0(s64 a);
+
+void func_005A7580(s64 a0, s64 a1) {
+    func_005AA9E0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_005AAA50 (0x005AAA50, 8 B)
@@ -29579,6 +47309,68 @@ extern "C" void func_005AB610() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005AB910 (0x005AB910, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005AB910
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005AB7F0();                            /* extern */
+
+void func_005AB910(void) {
+    func_005AB7F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005AB950 (0x005AB950, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005AB950
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005AB920();                            /* extern */
+
+void func_005AB950(void) {
+    func_005AB920();
+}
+
+// ============================================================================
 // [VERIFIED] func_005AB960 (0x005AB960, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -29597,6 +47389,110 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005AC680 (0x005AC680, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005AC680
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_005AC680 {
+    char pad_00[0x5C0]; /* off 0x0 */
+    s8 unk5C0;          /* off 0x5C0 */
+    char pad_5C1[0x1];  /* off 0x5C1 */
+    s8 unk5C2;          /* off 0x5C2 */
+    char pad_5C3[0x2];  /* off 0x5C3 */
+    u8 unk5C5;          /* off 0x5C5 */
+};
+
+s32 func_005AC680(void *arg0) {
+    struct Unk_005AC680 *obj = (struct Unk_005AC680 *)arg0;
+    int val;
+    s32 result;
+    s32 *result_ptr;
+
+    result = obj->unk5C5 != 0;
+    if (result != 0) {
+        result = 0 < obj->unk5C0;
+    }
+    val = 0x28;
+    if (result != 0) {
+        result = obj->unk5C2 < val;
+    }
+    result_ptr = &result;
+    return *result_ptr;
+}
+
+// ============================================================================
+// [VERIFIED] func_005AD7B0 (0x005AD7B0, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005AD7B0
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+s32 func_005AD7B0(void *arg0) {
+    s32 *var_2_ptr;
+    s32 var_2;
+    s8 *ptr;
+    s8 *ptr2;
+    var_2 = (*((u8 *)(((s8 *)arg0) + 0x5C5))) != 0;
+    ptr2 = (s8 *)arg0;
+    if (var_2 != 0) {
+        var_2 = (*((s8 *)((ptr = ptr2) + 0x5C0))) > 0;
+    }
+    var_2_ptr = &var_2;
+    if ((*var_2_ptr) != 0) {
+        var_2 = (*((s8 *)(ptr2 + 0x5C1))) < 0x3C;
+    }
+    return var_2;
+}
+
+// ============================================================================
+// [VERIFIED] func_005AF070 (0x005AF070, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005AF070
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_005AF070(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 8)) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005B10A0 (0x005B10A0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -29606,6 +47502,38 @@ extern char D_008309B0[];
 char* Get()
 {
     return D_008309B0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005B1F60 (0x005B1F60, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B1F60
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005B1F60(s32 *arg0, s32 *arg1) {
+    if (arg0 != NULL) {
+        *arg0 = *arg1;
+    }
 }
 
 // ============================================================================
@@ -29654,6 +47582,35 @@ public:
 void Object::Set(int value)
 {
     m_Field0 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_005B69B0 (0x005B69B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B69B0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005B69B0(s32 *arg0) {
+    *arg0 = 0;
 }
 
 // ============================================================================
@@ -29799,6 +47756,103 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005B80F0 (0x005B80F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B80F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005B80A0();                            /* extern */
+
+void func_005B80F0(void) {
+    func_005B80A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005B82A0 (0x005B82A0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B82A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_005859C0(void);
+extern "C" void func_0039C2D0(s32);
+
+void func_005B82A0(void) {
+    func_0039C2D0(func_005859C0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_005B84B0 (0x005B84B0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B84B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_005859B0(void);
+extern "C" void func_00589430(s32);
+
+void func_005B84B0(void) {
+    func_00589430(func_005859B0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
 // [VERIFIED] func_005B8800 (0x005B8800, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -29829,6 +47883,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005B8830 (0x005B8830, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B8830
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005B8840();                            /* extern */
+
+void func_005B8830(void) {
+    func_005B8840();
+}
+
+// ============================================================================
 // [VERIFIED] func_005B8840 (0x005B8840, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -29850,6 +47935,37 @@ extern int D_0080A4F8;
 void Step()
 {
     D_0080A4F8 -= 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005B8BC0 (0x005B8BC0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B8BC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005B8B70();                            /* extern */
+
+void func_005B8BC0(void) {
+    func_005B8B70();
 }
 
 // ============================================================================
@@ -29974,6 +48090,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005B9590 (0x005B9590, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B9590
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005B9130();                            /* extern */
+
+void func_005B9590(void) {
+    func_005B9130();
+}
+
+// ============================================================================
 // [VERIFIED] func_005B9790 (0x005B9790, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -29997,6 +48144,70 @@ extern "C" void func_005B9950() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005B99E0 (0x005B99E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B99E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005B99E0(void) {
+    func_005859C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005B9BC0 (0x005B9BC0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005B9BC0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_005859B0(void);
+extern "C" void func_00589170(s32);
+
+void func_005B9BC0(void) {
+    func_00589170(func_005859B0());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
 // [VERIFIED] func_005B9EE0 (0x005B9EE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30017,6 +48228,37 @@ int Number()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_005B9FA0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_005BA040 (0x005BA040, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BA040
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BA040(void) {
+    func_005859C0();
 }
 
 // ============================================================================
@@ -30045,6 +48287,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005BA5B0 (0x005BA5B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BA5B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BA5B0(void) {
+    func_005859C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005BA660 (0x005BA660, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30052,6 +48325,37 @@ char* Get()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BA7E0 (0x005BA7E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BA7E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BA790();                            /* extern */
+
+void func_005BA7E0(void) {
+    func_005BA790();
 }
 
 // ============================================================================
@@ -30093,6 +48397,37 @@ public:
 void Object::Set()
 {
     m_Field74 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BA9F0 (0x005BA9F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BA9F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BA9F0(void) {
+    func_005859C0();
 }
 
 // ============================================================================
@@ -30147,6 +48482,38 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005BAD40 (0x005BAD40, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BAD40
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_005BAD40 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_005BAD40_2 {
+    char pad_00[0x170]; /* off 0x0 */
+    f32 unk170;         /* off 0x170 */
+    f32 unk174;         /* off 0x174 */
+    f32 unk178;         /* off 0x178 */
+};
+
+void func_005BAD40(void *arg0, void *arg1) {
+    struct Unk_005BAD40 *obj0 = (struct Unk_005BAD40 *)arg0;
+    struct Unk_005BAD40_2 *obj1 = (struct Unk_005BAD40_2 *)arg1;
+
+    obj0->unk00 = obj1->unk170;
+    obj0->unk04 = obj1->unk174;
+    obj0->unk08 = obj1->unk178;
+}
+
+// ============================================================================
 // [VERIFIED] func_005BAD60 (0x005BAD60, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30162,6 +48529,68 @@ public:
 int* Object::Get()
 {
     return &m_Field164;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BB930 (0x005BB930, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BB930
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BB8E0();                            /* extern */
+
+void func_005BB930(void) {
+    func_005BB8E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005BBB00 (0x005BBB00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BBB00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005B80A0();                            /* extern */
+
+void func_005BBB00(void) {
+    func_005B80A0();
 }
 
 // ============================================================================
@@ -30209,6 +48638,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005BBD00 (0x005BBD00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BBD00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BC5C0();                            /* extern */
+
+void func_005BBD00(void) {
+    func_005BC5C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005BBD10 (0x005BBD10, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30216,6 +48676,37 @@ int Number()
 int Number()
 {
     return 1500;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BBD20 (0x005BBD20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BBD20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BBD10();                            /* extern */
+
+void func_005BBD20(void) {
+    func_005BBD10();
 }
 
 // ============================================================================
@@ -30250,6 +48741,68 @@ char* Get()
 int Number()
 {
     return 24;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BBEA0 (0x005BBEA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BBEA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BB7A0();                            /* extern */
+
+void func_005BBEA0(void) {
+    func_005BB7A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005BC0C0 (0x005BC0C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BC0C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BB8E0();                            /* extern */
+
+void func_005BC0C0(void) {
+    func_005BB8E0();
 }
 
 // ============================================================================
@@ -30305,6 +48858,35 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005BCC40 (0x005BCC40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BCC40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005BCC40(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x58) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005BCCA0 (0x005BCCA0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -30325,6 +48907,37 @@ void Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_005BD210 (0x005BD210, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BD210
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BD210(void) {
+    func_005859C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005BD220 (0x005BD220, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30342,6 +48955,37 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BD6B0 (0x005BD6B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BD6B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BD6B0(void) {
+    func_005859C0();
 }
 
 // ============================================================================
@@ -30368,6 +49012,37 @@ extern "C" void func_005BD8D0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005BE0F0 (0x005BE0F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BE0F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BDEB0();                            /* extern */
+
+void func_005BE0F0(void) {
+    func_005BDEB0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005BE610 (0x005BE610, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -30383,6 +49058,37 @@ public:
 int Object::Get()
 {
     return m_Field4C;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BF140 (0x005BF140, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BF140
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005BF140(void) {
+    func_005859C0();
 }
 
 // ============================================================================
@@ -30421,6 +49127,66 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BFA60 (0x005BFA60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BFA60
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005BFA60(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0xCE) = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005BFD00 (0x005BFD00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005BFD00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BFCB0();                            /* extern */
+
+void func_005BFD00(void) {
+    func_005BFCB0();
 }
 
 // ============================================================================
@@ -30477,6 +49243,37 @@ extern "C" void func_005C0320() {
 float Number()
 {
     return 25.0f;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C0550 (0x005C0550, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C0550
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005C0550(void) {
+    func_005859C0();
 }
 
 // ============================================================================
@@ -30879,6 +49676,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_005C2230 (0x005C2230, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C2230
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BBC30();                            /* extern */
+
+void func_005C2230(void) {
+    func_005BBC30();
+}
+
+// ============================================================================
 // [VERIFIED] func_005C2240 (0x005C2240, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -30928,6 +49756,37 @@ char* Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C2320 (0x005C2320, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C2320
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BBD90();                            /* extern */
+
+void func_005C2320(void) {
+    func_005BBD90();
 }
 
 // ============================================================================
@@ -31294,6 +50153,37 @@ float Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005C3F70 (0x005C3F70, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C3F70
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_005C3F70(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x10)) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005C4310 (0x005C4310, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -31309,6 +50199,37 @@ public:
 int Object::Get()
 {
     return m_Field4;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C43F0 (0x005C43F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C43F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005C43C0();                            /* extern */
+
+void func_005C43F0(void) {
+    func_005C43C0();
 }
 
 // ============================================================================
@@ -31400,6 +50321,38 @@ extern "C" void func_005C53E0() {
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C5400 (0x005C5400, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C5400
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_005C5400(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x1E) << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -31623,6 +50576,37 @@ float Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005C6490 (0x005C6490, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C6490
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005C6490(void) {
+    func_005859C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005C67E0 (0x005C67E0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -31692,6 +50676,54 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005C76C0 (0x005C76C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C76C0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_005CF750(s32);
+
+void func_005C76C0(void *arg0) {
+    func_005CF750(((s32 *)arg0)[5]);
+}
+
+// ============================================================================
+// [VERIFIED] func_005C76D0 (0x005C76D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C76D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_005CF6A0(s32);
+
+void func_005C76D0(void *arg0) {
+    func_005CF6A0(((s32 *)arg0)[5]);
+}
+
+// ============================================================================
+// [VERIFIED] func_005C76E0 (0x005C76E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C76E0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_005CF700(s32);
+
+void func_005C76E0(void *arg0) {
+    func_005CF700(((s32 *)arg0)[5]);
+}
+
+// ============================================================================
 // [VERIFIED] func_005C7CE0 (0x005C7CE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -31736,6 +50768,66 @@ int Zero()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_005C81C0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_005C81D0 (0x005C81D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C81D0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_005C81D0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0xE0) == 2;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C81E0 (0x005C81E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C81E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005C8BF0();                            /* extern */
+
+void func_005C81E0(void) {
+    func_005C8BF0();
 }
 
 // ============================================================================
@@ -31846,6 +50938,37 @@ public:
 bool Object::IsSet()
 {
     return m_Field4C != 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005C8BD0 (0x005C8BD0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005C8BD0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s32 func_004E3480(s32);                             /* extern */
+
+s32 func_005C8BD0(void *arg0) {
+    return func_004E3480(M2C_FIELD(arg0, s32 *, 0x4C)) + 0x70;
 }
 
 // ============================================================================
@@ -32208,6 +51331,38 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005CD900 (0x005CD900, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CD900
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_005CD900(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x1E) << 0x3D) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_005CD910 (0x005CD910, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -32526,6 +51681,237 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005CF350 (0x005CF350, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF350
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CE820();                            /* extern */
+
+void func_005CF350(void) {
+    func_005CE820();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF360 (0x005CF360, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF360
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CE7F0();                            /* extern */
+
+void func_005CF360(void) {
+    func_005CE7F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF370 (0x005CF370, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF370
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CE750();                            /* extern */
+
+void func_005CF370(void) {
+    func_005CE750();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF410 (0x005CF410, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF410
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CEB10();                            /* extern */
+
+void func_005CF410(void) {
+    func_005CEB10();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF420 (0x005CF420, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF420
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CEB40();                            /* extern */
+
+void func_005CF420(void) {
+    func_005CEB40();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF430 (0x005CF430, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF430
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CEB70();                            /* extern */
+
+void func_005CF430(void) {
+    func_005CEB70();
+}
+
+// ============================================================================
+// [VERIFIED] func_005CF440 (0x005CF440, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005CF440
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005CE8A0();                            /* extern */
+
+void func_005CF440(void) {
+    func_005CE8A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005D0B10 (0x005D0B10, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D0B10
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+u32 func_005D0B10(int *arg0, int arg1) {
+    return *(u32 *)(*arg0 + arg1 * 4);
+}
+
+// ============================================================================
 // [VERIFIED] func_005D1500 (0x005D1500, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -32586,6 +51972,37 @@ float Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005D1CF0 (0x005D1CF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D1CF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005859C0();                            /* extern */
+
+void func_005D1CF0(void) {
+    func_005859C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005D1D00 (0x005D1D00, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -32606,6 +52023,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005D1F70 (0x005D1F70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D1F70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005BA790();                            /* extern */
+
+void func_005D1F70(void) {
+    func_005BA790();
+}
+
+// ============================================================================
 // [VERIFIED] func_005D2100 (0x005D2100, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -32613,6 +52061,68 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005D2500 (0x005D2500, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D2500
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D24A0();                            /* extern */
+
+void func_005D2500(void) {
+    func_005D24A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005D2510 (0x005D2510, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D2510
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D24A0();                            /* extern */
+
+void func_005D2510(void) {
+    func_005D24A0();
 }
 
 // ============================================================================
@@ -32952,6 +52462,37 @@ extern "C" void func_005D68E0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005D6B80 (0x005D6B80, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D6B80
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+typedef float f32;
+
+typedef struct Unk_005D6B80 {
+    char pad_00[0xF8];  /* off 0x0 */
+    f32 unkF8;          /* off 0xF8 */
+    char pad_FC[0x138]; /* off 0xFC */
+    f32 unk234;         /* off 0x234 */
+} Unk_005D6B80;
+
+s32 func_005D6B80(void *arg0) {
+    Unk_005D6B80 *obj = (Unk_005D6B80 *)arg0;
+    f32 value;
+    s32 result;
+
+    value = obj->unkF8;
+    result = 1;
+    if (!(obj->unk234 < (value * value))) {
+        result = 0;
+    }
+    return result;
+}
+
+// ============================================================================
 // [VERIFIED] func_005D7480 (0x005D7480, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33121,6 +52662,68 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_005DA1A0 (0x005DA1A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA1A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D9950();                            /* extern */
+
+void func_005DA1A0(void) {
+    func_005D9950();
+}
+
+// ============================================================================
+// [VERIFIED] func_005DA1B0 (0x005DA1B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA1B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D99A0();                            /* extern */
+
+void func_005DA1B0(void) {
+    func_005D99A0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005DA320 (0x005DA320, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33143,6 +52746,99 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005DA500 (0x005DA500, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA500
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D9950();                            /* extern */
+
+void func_005DA500(void) {
+    func_005D9950();
+}
+
+// ============================================================================
+// [VERIFIED] func_005DA510 (0x005DA510, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA510
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005D99A0();                            /* extern */
+
+void func_005DA510(void) {
+    func_005D99A0();
+}
+
+// ============================================================================
+// [VERIFIED] func_005DA5F0 (0x005DA5F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA5F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK D_005D9B40();                            /* extern */
+
+void func_005DA5F0(void) {
+    D_005D9B40();
+}
+
+// ============================================================================
 // [VERIFIED] func_005DA730 (0x005DA730, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -33152,6 +52848,37 @@ extern char D_0082E8C0[];
 char* Get()
 {
     return D_0082E8C0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005DA7A0 (0x005DA7A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DA7A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_005DA7A0(void) {
+    func_004E3620();
 }
 
 // ============================================================================
@@ -33167,6 +52894,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005DAB00 (0x005DAB00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DAB00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004E3620();                            /* extern */
+
+void func_005DAB00(void) {
+    func_004E3620();
+}
+
+// ============================================================================
 // [VERIFIED] func_005DB670 (0x005DB670, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33174,6 +52932,35 @@ char* Get()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005DB690 (0x005DB690, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005DB690
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_005DB690(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x74) == 5;
 }
 
 // ============================================================================
@@ -33286,6 +53073,37 @@ char* Get()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005E2D10 (0x005E2D10, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E2D10
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_005E2D10 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+};
+
+void *func_005E2D10(void *arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6) {
+    struct Unk_005E2D10 *obj = (struct Unk_005E2D10 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    obj->unk08 = arg3;
+    obj->unk0C = arg4;
+    obj->unk10 = arg5;
+    obj->unk14 = arg6;
+    return arg0;
 }
 
 // ============================================================================
@@ -33407,6 +53225,48 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005E8DC0 (0x005E8DC0, 56 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E8DC0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_005E8DC0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s16 unk1C; /* off 0x1C */
+    s16 unk1E; /* off 0x1E */
+    s16 unk20; /* off 0x20 */
+    s16 unk22; /* off 0x22 */
+    s16 unk24; /* off 0x24 */
+};
+
+void *func_005E8DC0(struct Unk_005E8DC0 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    arg0->unk0C = 0;
+    arg0->unk10 = 0;
+    arg0->unk14 = 0;
+    arg0->unk18 = 0;
+    arg0->unk1C = 0;
+    arg0->unk1E = 0;
+    arg0->unk20 = 0;
+    arg0->unk22 = 0;
+    arg0->unk24 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005E8E00 (0x005E8E00, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33508,6 +53368,29 @@ extern "C" void func_005EA8C0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005EADD0 (0x005EADD0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EADD0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_005EADD0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_005EADD0(void *arg0) {
+    struct Unk_005EADD0 *obj = (struct Unk_005EADD0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005EADE0 (0x005EADE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33574,6 +53457,66 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_005EAF50 (0x005EAF50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EAF50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005EAF70();                            /* extern */
+
+void func_005EAF50(void) {
+    func_005EAF70();
+}
+
+// ============================================================================
+// [VERIFIED] func_005EAF60 (0x005EAF60, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EAF60
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_005EAF60(void *arg0) {
+    return M2C_FIELD(arg0, s8 *, 0x24) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005EB4C0 (0x005EB4C0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33619,6 +53562,69 @@ public:
 int Object::Get()
 {
     return m_Field58;
+}
+
+// ============================================================================
+// [VERIFIED] func_005EBFA0 (0x005EBFA0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EBFA0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_005EBFA0(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x60) << 0x3C) >> 0x3F;
+}
+
+// ============================================================================
+// [VERIFIED] func_005EC4C0 (0x005EC4C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EC4C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005EC730();                            /* extern */
+
+void func_005EC4C0(void) {
+    func_005EC730();
 }
 
 // ============================================================================
@@ -33741,6 +53747,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005ED280 (0x005ED280, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005ED280
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005ED6D0();                            /* extern */
+
+void func_005ED280(void) {
+    func_005ED6D0();
+}
+
+// ============================================================================
 // [VERIFIED] func_005ED3D0 (0x005ED3D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -33758,6 +53795,38 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_005ED6B0 (0x005ED6B0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005ED6B0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_005ED6B0 {
+    char pad_00[0x20]; /* off 0x0 */
+    f32 unk20;         /* off 0x20 */
+    f32 unk24;         /* off 0x24 */
+    f32 unk28;         /* off 0x28 */
+};
+
+struct Unk_005ED6B0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_005ED6B0(void *arg0, void *arg1) {
+    struct Unk_005ED6B0 *obj0 = (struct Unk_005ED6B0 *)arg0;
+    struct Unk_005ED6B0_2 *obj1 = (struct Unk_005ED6B0_2 *)arg1;
+
+    obj0->unk20 = obj1->unk00;
+    obj0->unk24 = obj1->unk04;
+    obj0->unk28 = obj1->unk08;
 }
 
 // ============================================================================
@@ -33826,6 +53895,34 @@ public:
 void Object::Set(int value)
 {
     m_FieldC = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_005EFC80 (0x005EFC80, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EFC80
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_005EFC80 {
+    s32 unk00;         /* off 0x0 */
+    char pad_04[0x4C]; /* off 0x4 */
+    u8 unk50;          /* off 0x50 */
+};
+
+s32 func_005EFC80(void *arg0, s32 arg1) {
+    struct Unk_005EFC80 *obj = (struct Unk_005EFC80 *)arg0;
+    s32 result;
+
+    result = obj->unk50 != 0;
+    if (result != 0) {
+        result = obj->unk00 == arg1;
+    }
+    return result;
 }
 
 // ============================================================================
@@ -34146,6 +54243,37 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005F63E0 (0x005F63E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F63E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005F7A40();                            /* extern */
+
+void func_005F63E0(void) {
+    func_005F7A40();
+}
+
+// ============================================================================
 // [VERIFIED] func_005F64F0 (0x005F64F0, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -34440,6 +54568,65 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_005F8700 (0x005F8700, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F8700
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_005F8700 {
+    char pad_00[0xCC]; /* off 0x0 */
+    s32 unkCC;         /* off 0xCC */
+    char pad_D0[0x20]; /* off 0xD0 */
+    s32 unkF0;         /* off 0xF0 */
+    s32 unkF4;         /* off 0xF4 */
+    s32 unkF8;         /* off 0xF8 */
+    s32 unkFC;         /* off 0xFC */
+};
+
+void func_005F8700(void *arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4) {
+    struct Unk_005F8700 *obj = (struct Unk_005F8700 *)arg0;
+
+    obj->unkF0 = arg1;
+    obj->unkF4 = arg2;
+    obj->unkF8 = arg3;
+    obj->unkFC = arg4;
+    obj->unkCC = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_005F8AD0 (0x005F8AD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F8AD0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_005F8AD0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x550) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_005FACC0 (0x005FACC0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -34511,6 +54698,37 @@ extern "C" void func_005FB0B0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_005FBA30 (0x005FBA30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005FBA30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK D_0084BB70();                            /* extern */
+
+void func_005FBA30(void) {
+    D_0084BB70();
+}
+
+// ============================================================================
 // [VERIFIED] func_005FBB70 (0x005FBB70, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -34520,6 +54738,38 @@ extern char D_0080C030[];
 char* Get()
 {
     return D_0080C030;
+}
+
+// ============================================================================
+// [VERIFIED] func_005FBB80 (0x005FBB80, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005FBB80
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_005FBB80(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0xCB) << 0x3B) >> 0x3F;
 }
 
 // ============================================================================
@@ -34570,6 +54820,35 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_005FD210 (0x005FD210, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005FD210
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_005FD210(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x218) == 6;
 }
 
 // ============================================================================
@@ -34716,6 +54995,76 @@ unsigned char Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00602F10 (0x00602F10, 52 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00602F10
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_00602F10 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s8 unk1C;  /* off 0x1C */
+    s32 unk20; /* off 0x20 */
+    s32 unk24; /* off 0x24 */
+    s8 unk28;  /* off 0x28 */
+};
+
+void *func_00602F10(void *arg0) {
+    struct Unk_00602F10 *obj = (struct Unk_00602F10 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk1C = 0;
+    obj->unk20 = 0;
+    obj->unk24 = 0;
+    obj->unk28 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_006032D0 (0x006032D0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006032D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* identical to func_003DC4D0 (matched) */
+struct Unk_006032D0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_006032D0(void *arg0) {
+    struct Unk_006032D0 *obj = (struct Unk_006032D0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_006032F0 (0x006032F0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -34731,6 +55080,68 @@ public:
 unsigned char Object::Get()
 {
     return m_Field2A;
+}
+
+// ============================================================================
+// [VERIFIED] func_00603300 (0x00603300, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00603300
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00601B90();                            /* extern */
+
+void func_00603300(void) {
+    func_00601B90();
+}
+
+// ============================================================================
+// [VERIFIED] func_00603310 (0x00603310, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00603310
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00601B40();                            /* extern */
+
+void func_00603310(void) {
+    func_00601B40();
 }
 
 // ============================================================================
@@ -34826,6 +55237,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00606990 (0x00606990, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00606990
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00607BC0();                            /* extern */
+
+void func_00606990(void) {
+    func_00607BC0();
+}
+
+// ============================================================================
 // [VERIFIED] func_006076A0 (0x006076A0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -34841,6 +55283,37 @@ public:
 unsigned char Object::Get()
 {
     return m_Field34;
+}
+
+// ============================================================================
+// [VERIFIED] func_00607CF0 (0x00607CF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00607CF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00607E60();                            /* extern */
+
+void func_00607CF0(void) {
+    func_00607E60();
 }
 
 // ============================================================================
@@ -34897,6 +55370,38 @@ extern int D_00807F6C;
 int Get()
 {
     return D_00807F6C;
+}
+
+// ============================================================================
+// [VERIFIED] func_006097C0 (0x006097C0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006097C0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_006097C0 {
+    char pad_00[0x20]; /* off 0x0 */
+    f32 unk20;         /* off 0x20 */
+    f32 unk24;         /* off 0x24 */
+    f32 unk28;         /* off 0x28 */
+};
+
+struct Unk_006097C0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_006097C0(void *arg0, void *arg1) {
+    struct Unk_006097C0 *obj0 = (struct Unk_006097C0 *)arg0;
+    struct Unk_006097C0_2 *obj1 = (struct Unk_006097C0_2 *)arg1;
+
+    obj0->unk20 = obj1->unk00;
+    obj0->unk24 = obj1->unk04;
+    obj0->unk28 = obj1->unk08;
 }
 
 // ============================================================================
@@ -35030,6 +55535,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0060E4E0 (0x0060E4E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0060E4E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00740F30();                            /* extern */
+
+void func_0060E4E0(void) {
+    func_00740F30();
+}
+
+// ============================================================================
 // [VERIFIED] func_0060E9A0 (0x0060E9A0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -35100,6 +55636,132 @@ extern "C" void func_00610260() {
 }
 
 // ============================================================================
+// [VERIFIED] func_006102A0 (0x006102A0, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006102A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+extern "C" s32 func_00577240(void);
+extern "C" void func_0051CC70(s32);
+
+void func_006102A0(void) {
+    func_0051CC70(func_00577240());
+}
+
+extern "C" s32 func_00137AB8(s32);
+extern "C" void func_00134828(s32);
+
+extern "C" void func_001B2080(void *);
+extern "C" void func_001B2390(void *, s32);
+extern "C" s32 *func_001B23C8(void *, s32);
+extern "C" void func_001B2400(s32, void *);
+extern "C" void func_001B1FC8(void *, s32);
+
+extern "C" void func_00134870(void *);
+extern "C" void func_00134A28(s32, s32, s32, s32);
+extern "C" s32 func_00134CC0(void *, s16, s32, s32);
+extern "C" void func_00134A40(void);
+extern "C" void func_00134960(void *, s32);
+
+// ============================================================================
+// [VERIFIED] func_00610AA0 (0x00610AA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00610AA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0051D8C0();                            /* extern */
+
+void func_00610AA0(void) {
+    func_0051D8C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00611380 (0x00611380, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611380
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F23F0();                            /* extern */
+
+void func_00611380(void) {
+    func_004F23F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_006113C0 (0x006113C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006113C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004F2410();                            /* extern */
+
+void func_006113C0(void) {
+    func_004F2410();
+}
+
+// ============================================================================
 // [VERIFIED] func_00611750 (0x00611750, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -35132,6 +55794,215 @@ public:
 int Object::Get()
 {
     return m_Field0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00611880 (0x00611880, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611880
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00611880 {
+    char pad_00[0x34]; /* off 0x0 */
+    f32 unk34;         /* off 0x34 */
+    f32 unk38;         /* off 0x38 */
+    f32 unk3C;         /* off 0x3C */
+};
+
+struct Unk_00611880_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_00611880(void *arg0, void *arg1) {
+    struct Unk_00611880 *obj0 = (struct Unk_00611880 *)arg0;
+    struct Unk_00611880_2 *obj1 = (struct Unk_00611880_2 *)arg1;
+
+    obj0->unk34 = obj1->unk00;
+    obj0->unk38 = obj1->unk04;
+    obj0->unk3C = obj1->unk08;
+}
+
+// ============================================================================
+// [VERIFIED] func_00611D40 (0x00611D40, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611D40
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef float f32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00611D40(f32 *arg0, f32 *arg1) {
+    if (arg0 != NULL) {
+        *arg0 = *arg1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_00611E10 (0x00611E10, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611E10
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00611E10(u8 *arg0, u8 *arg1) {
+    if (arg0 != NULL) {
+        *arg0 = *arg1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_00611E30 (0x00611E30, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611E30
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00611E30(s32 *arg0, s32 arg1) {
+    return *arg0 + arg1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00611ED0 (0x00611ED0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611ED0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+#define NULL ((void *)0)
+
+struct Unk_00611ED0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+struct Unk_00611ED0_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_00611ED0(void *arg0, void *arg1) {
+    struct Unk_00611ED0 *dst = (struct Unk_00611ED0 *)arg0;
+    struct Unk_00611ED0_2 *src = (struct Unk_00611ED0_2 *)arg1;
+
+    if (dst != NULL) {
+        dst->unk00 = src->unk00;
+        dst->unk04 = src->unk04;
+        dst->unk08 = src->unk08;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] func_00611F20 (0x00611F20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00611F20
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_0038F570(s64 a);
+
+void func_00611F20(s64 a0, s64 a1) {
+    func_0038F570(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
+// [VERIFIED] func_00612A30 (0x00612A30, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00612A30
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00612A30 {
+    char pad_00[0x70]; /* off 0x0 */
+    f32 unk70;         /* off 0x70 */
+    f32 unk74;         /* off 0x74 */
+    f32 unk78;         /* off 0x78 */
+};
+
+struct Unk_00612A30_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_00612A30(struct Unk_00612A30 *arg0, struct Unk_00612A30_2 *arg1) {
+    arg0->unk70 = arg1->unk00;
+    arg0->unk74 = arg1->unk04;
+    arg0->unk78 = arg1->unk08;
 }
 
 // ============================================================================
@@ -35219,6 +56090,67 @@ public:
 void Object::Set()
 {
     m_Field22 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00613DF0 (0x00613DF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00613DF0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_00613DF0(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x22) = 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00613E00 (0x00613E00, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00613E00
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_00613E00(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x1E) << 0x3D) >> 0x3F;
 }
 
 // ============================================================================
@@ -35376,6 +56308,68 @@ extern "C" void func_00614AA0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00614B70 (0x00614B70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00614B70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00517360();                            /* extern */
+
+void func_00614B70(void) {
+    func_00517360();
+}
+
+// ============================================================================
+// [VERIFIED] func_00614B80 (0x00614B80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00614B80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005173B0();                            /* extern */
+
+void func_00614B80(void) {
+    func_005173B0();
+}
+
+// ============================================================================
 // [VERIFIED] func_006156B0 (0x006156B0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -35386,6 +56380,161 @@ extern "C" void func_00614AA0() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_006156B0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_00615700 (0x00615700, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00615700
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0056E4F0();                            /* extern */
+
+void func_00615700(void) {
+    func_0056E4F0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00615C20 (0x00615C20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00615C20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00564F20();                            /* extern */
+
+void func_00615C20(void) {
+    func_00564F20();
+}
+
+// ============================================================================
+// [VERIFIED] func_00615CD0 (0x00615CD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00615CD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_005652B0();                            /* extern */
+
+void func_00615CD0(void) {
+    func_005652B0();
+}
+
+// ============================================================================
+// [VERIFIED] func_006160D0 (0x006160D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006160D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00565A30();                            /* extern */
+
+void func_006160D0(void) {
+    func_00565A30();
+}
+
+// ============================================================================
+// [VERIFIED] func_006160E0 (0x006160E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006160E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00565AD0();                            /* extern */
+
+void func_006160E0(void) {
+    func_00565AD0();
 }
 
 // ============================================================================
@@ -35418,6 +56567,37 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00616DE0 (0x00616DE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00616DE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006174F0();                            /* extern */
+
+void func_00616DE0(void) {
+    func_006174F0();
 }
 
 // ============================================================================
@@ -35504,6 +56684,82 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006183A0 (0x006183A0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006183A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006183A0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_006183A0(void *arg0, s32 arg1) {
+    struct Unk_006183A0 *obj = (struct Unk_006183A0 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00618700 (0x00618700, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00618700
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00618700 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_00618700(void *arg0, s32 arg1) {
+    struct Unk_00618700 *obj = (struct Unk_00618700 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_006187D0 (0x006187D0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006187D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Clears the first three words of the object and returns it. */
+typedef struct Unk_006187D0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+} Unk_006187D0;
+
+void *func_006187D0(void *arg0) {
+    Unk_006187D0 *obj = (Unk_006187D0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00619810 (0x00619810, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -35571,6 +56827,99 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0061A690 (0x0061A690, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0061A690
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0061A1E0();                            /* extern */
+
+void func_0061A690(void) {
+    func_0061A1E0();
+}
+
+// ============================================================================
+// [VERIFIED] func_0061AD20 (0x0061AD20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0061AD20
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0061B440();                            /* extern */
+
+void func_0061AD20(void) {
+    func_0061B440();
+}
+
+// ============================================================================
+// [VERIFIED] func_0061AD30 (0x0061AD30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0061AD30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0061B490();                            /* extern */
+
+void func_0061AD30(void) {
+    func_0061B490();
+}
+
+// ============================================================================
 // [VERIFIED] func_0061AD40 (0x0061AD40, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -35586,6 +56935,68 @@ public:
 void Object::Forward()
 {
     Method1();
+}
+
+// ============================================================================
+// [VERIFIED] func_0061AD50 (0x0061AD50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0061AD50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F570();                            /* extern */
+
+void func_0061AD50(void) {
+    func_0038F570();
+}
+
+// ============================================================================
+// [VERIFIED] func_0061ADB0 (0x0061ADB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0061ADB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0038F4B0();                            /* extern */
+
+void func_0061ADB0(void) {
+    func_0038F4B0();
 }
 
 // ============================================================================
@@ -35759,6 +57170,52 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_00623DF0 (0x00623DF0, 76 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00623DF0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00623DF0 {
+    f32 unk0;  /* off 0x0 */
+    f32 unk4;  /* off 0x4 */
+    f32 unk8;  /* off 0x8 */
+    f32 unkC;  /* off 0xC */
+    f32 unk10; /* off 0x10 */
+    f32 unk14; /* off 0x14 */
+    f32 unk18; /* off 0x18 */
+    f32 unk1C; /* off 0x1C */
+    f32 unk20; /* off 0x20 */
+};
+
+struct Unk_00623DF0_2 {
+    f32 unk0;  /* off 0x0 */
+    f32 unk4;  /* off 0x4 */
+    f32 unk8;  /* off 0x8 */
+    f32 unkC;  /* off 0xC */
+    f32 unk10; /* off 0x10 */
+    f32 unk14; /* off 0x14 */
+    f32 unk18; /* off 0x18 */
+    f32 unk1C; /* off 0x1C */
+    f32 unk20; /* off 0x20 */
+};
+
+void func_00623DF0(struct Unk_00623DF0 *arg0, struct Unk_00623DF0_2 *arg1) {
+    arg0->unk0 = arg1->unk0;
+    arg0->unk4 = arg1->unkC;
+    arg0->unk8 = arg1->unk18;
+    arg0->unkC = arg1->unk4;
+    arg0->unk10 = arg1->unk10;
+    arg0->unk14 = arg1->unk1C;
+    arg0->unk18 = arg1->unk8;
+    arg0->unk1C = arg1->unk14;
+    arg0->unk20 = arg1->unk20;
 }
 
 // ============================================================================
@@ -35966,6 +57423,37 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00626AD0 (0x00626AD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00626AD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00626D80();                            /* extern */
+
+void func_00626AD0(void) {
+    func_00626D80();
+}
+
+// ============================================================================
 // [VERIFIED] func_00626DD0 (0x00626DD0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -36035,6 +57523,89 @@ public:
 void Object::Step()
 {
     m_Field10 += 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00626EE0 (0x00626EE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00626EE0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_006261E0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00626EE0(s32 arg0) {
+    func_006261E0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00626FA0 (0x00626FA0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00626FA0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00628450();                            /* extern */
+
+void func_00626FA0(void) {
+    func_00628450();
+}
+
+// ============================================================================
+// [VERIFIED] func_00626FB0 (0x00626FB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00626FB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00625EC0();                            /* extern */
+
+void func_00626FB0(void) {
+    func_00625EC0();
 }
 
 // ============================================================================
@@ -36161,6 +57732,68 @@ void Object::Forward()
 }
 
 // ============================================================================
+// [VERIFIED] func_00628480 (0x00628480, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00628480
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00625750();                            /* extern */
+
+void func_00628480(void) {
+    func_00625750();
+}
+
+// ============================================================================
+// [VERIFIED] func_00628490 (0x00628490, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00628490
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006257E0();                            /* extern */
+
+void func_00628490(void) {
+    func_006257E0();
+}
+
+// ============================================================================
 // [VERIFIED] func_006284D0 (0x006284D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -36194,6 +57827,90 @@ public:
 void Object::Step()
 {
     m_Field10 += 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_006285D0 (0x006285D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006285D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00627220(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_006285D0(s32 arg0) {
+    func_00627220((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_006285E0 (0x006285E0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006285E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+typedef signed int s32;
+
+struct Unk_006285E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s16 unk10; /* off 0x10 */
+    s16 unk12; /* off 0x12 */
+};
+
+void *func_006285E0(void *arg0) {
+    struct Unk_006285E0 *obj = (struct Unk_006285E0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk12 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00628650 (0x00628650, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00628650
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+
+struct Unk_00628650 {
+    s16 unk00; /* off 0x0 */
+    s16 unk02; /* off 0x2 */
+    s16 unk04; /* off 0x4 */
+    s16 unk06; /* off 0x6 */
+    s16 unk08; /* off 0x8 */
+    s16 unk0A; /* off 0xA */
+};
+
+void *func_00628650(void *arg0) {
+    struct Unk_00628650 *obj = (struct Unk_00628650 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk02 = 0;
+    obj->unk04 = 0;
+    obj->unk06 = 0;
+    obj->unk08 = 0;
+    obj->unk0A = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -36380,6 +58097,37 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0062B0C0 (0x0062B0C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0062B0C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_0062B0C0(void) {
+    func_006ABD60();
 }
 
 // ============================================================================
@@ -37000,6 +58748,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00632A70 (0x00632A70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00632A70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0075F0A0();                            /* extern */
+
+void func_00632A70(void) {
+    func_0075F0A0();
+}
+
+// ============================================================================
 // [VERIFIED] func_00633DE0 (0x00633DE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -37042,6 +58821,99 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00635C00 (0x00635C00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00635C00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A5980();                            /* extern */
+
+void func_00635C00(void) {
+    func_006A5980();
+}
+
+// ============================================================================
+// [VERIFIED] func_00635F70 (0x00635F70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00635F70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A53C0();                            /* extern */
+
+void func_00635F70(void) {
+    func_006A53C0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00635F80 (0x00635F80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00635F80
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A5810();                            /* extern */
+
+void func_00635F80(void) {
+    func_006A5810();
+}
+
+// ============================================================================
 // [VERIFIED] func_00635F90 (0x00635F90, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -37057,6 +58929,130 @@ public:
 void Object::Set()
 {
     m_Field439 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00636C60 (0x00636C60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00636C60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A6D60();                            /* extern */
+
+void func_00636C60(void) {
+    func_006A6D60();
+}
+
+// ============================================================================
+// [VERIFIED] func_00636C70 (0x00636C70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00636C70
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A6D70();                            /* extern */
+
+void func_00636C70(void) {
+    func_006A6D70();
+}
+
+// ============================================================================
+// [VERIFIED] func_00636E10 (0x00636E10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00636E10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A6F70();                            /* extern */
+
+void func_00636E10(void) {
+    func_006A6F70();
+}
+
+// ============================================================================
+// [VERIFIED] func_00636E60 (0x00636E60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00636E60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006A6FB0();                            /* extern */
+
+void func_00636E60(void) {
+    func_006A6FB0();
 }
 
 // ============================================================================
@@ -37108,6 +59104,56 @@ public:
 void Object::Forward()
 {
     Method34();
+}
+
+// ============================================================================
+// [VERIFIED] func_0063BF20 (0x0063BF20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0063BF20
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_0064F090(s64 a);
+
+void func_0063BF20(s64 a0, s64 a1) {
+    func_0064F090(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
+// [VERIFIED] func_0063C5B0 (0x0063C5B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0063C5B0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00635C70();                            /* extern */
+
+void func_0063C5B0(void) {
+    func_00635C70();
 }
 
 // ============================================================================
@@ -37236,6 +59282,40 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00642030 (0x00642030, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00642030
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0063AC80(void *);
+void func_00642030(void *arg0) {
+    func_0063AC80(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00642040 (0x00642040, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00642040
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_006420C0(void *);
+void func_00642040(void *arg0) {
+    func_006420C0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_006420C0 (0x006420C0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -37302,6 +59382,74 @@ extern "C" void func_00643DD0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00643DE0 (0x00643DE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643DE0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0063FCE0(void *);
+void func_00643DE0(void *arg0) {
+    func_0063FCE0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00643DF0 (0x00643DF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643DF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_006400F0(void *);
+void func_00643DF0(void *arg0) {
+    func_006400F0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00643E00 (0x00643E00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643E00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0063C5C0(void *);
+void func_00643E00(void *arg0) {
+    func_0063C5C0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00643E10 (0x00643E10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643E10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0063CB10(void *);
+void func_00643E10(void *arg0) {
+    func_0063CB10(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00643E20 (0x00643E20, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -37328,6 +59476,23 @@ extern "C" void func_00643E30() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00643F10 (0x00643F10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643F10
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0063B4A0(void *);
+void func_00643F10(void *arg0) {
+    func_0063B4A0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00643F40 (0x00643F40, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -37352,6 +59517,23 @@ void Forward(Arg0* p0)
 }
 
 // ============================================================================
+// [VERIFIED] func_00643F60 (0x00643F60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00643F60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00640AC0(void *);
+void func_00643F60(void *arg0) {
+    func_00640AC0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00644260 (0x00644260, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -37363,6 +59545,23 @@ void Forward(Arg0* p0)
 
 extern "C" void func_00644260() {
 }
+
+// ============================================================================
+// [VERIFIED] func_00644270 (0x00644270, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644270
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00640E50(void *);
+void func_00644270(void *arg0) {
+    func_00640E50(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
 
 // ============================================================================
 // [VERIFIED] func_00644280 (0x00644280, 8 B)
@@ -37416,6 +59615,108 @@ int Zero()
 {
     return 0;
 }
+
+// ============================================================================
+// [VERIFIED] func_006443D0 (0x006443D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006443D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00641240(void *);
+void func_006443D0(void *arg0) {
+    func_00641240(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_006443E0 (0x006443E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006443E0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_006414E0(void *);
+void func_006443E0(void *arg0) {
+    func_006414E0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00644620 (0x00644620, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644620
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00641150(void *);
+void func_00644620(void *arg0) {
+    func_00641150(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00644670 (0x00644670, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644670
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00637D70(void *);
+void func_00644670(void *arg0) {
+    func_00637D70(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00644680 (0x00644680, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644680
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00637E90(void *);
+void func_00644680(void *arg0) {
+    func_00637E90(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
+// [VERIFIED] func_00644800 (0x00644800, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644800
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_006376E0(void *);
+void func_00644800(void *arg0) {
+    func_006376E0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
 
 // ============================================================================
 // [VERIFIED] func_00644840 (0x00644840, 12 B)
@@ -37562,6 +59863,23 @@ void Forward(Arg0* p0, Arg1* p1)
 }
 
 // ============================================================================
+// [VERIFIED] func_00644900 (0x00644900, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644900
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_006388A0(void *);
+void func_00644900(void *arg0) {
+    func_006388A0(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00644910 (0x00644910, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -37584,6 +59902,23 @@ void Forward(Arg0* p0, Arg1* p1)
 {
     func_00637850(p0->m_Field4, p1->m_FieldC);
 }
+
+// ============================================================================
+// [VERIFIED] func_00644940 (0x00644940, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644940
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00638D00(void *);
+void func_00644940(void *arg0) {
+    func_00638D00(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
 
 // ============================================================================
 // [VERIFIED] func_00644950 (0x00644950, 12 B)
@@ -37610,6 +59945,23 @@ void Forward(Arg0* p0, Arg1* p1)
 }
 
 // ============================================================================
+// [VERIFIED] func_00644980 (0x00644980, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00644980
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00639150(void *);
+void func_00644980(void *arg0) {
+    func_00639150(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
+
+// ============================================================================
 // [VERIFIED] func_00644990 (0x00644990, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -37632,6 +59984,23 @@ void Forward(Arg0* p0, Arg1* p1)
 {
     func_00637AE0(p0->m_Field4, p1->m_FieldC);
 }
+
+// ============================================================================
+// [VERIFIED] func_006449C0 (0x006449C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006449C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00639410(void *);
+void func_006449C0(void *arg0) {
+    func_00639410(*(void **)((char *)arg0 + 4));
+}
+
+extern "C" s32 func_00320A10(s32);
 
 // ============================================================================
 // [VERIFIED] func_006449D0 (0x006449D0, 12 B)
@@ -38831,6 +61200,35 @@ extern "C" void func_0064E2C0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0064FD00 (0x0064FD00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0064FD00
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_0064FD00(void *arg0) {
+    M2C_FIELD(arg0, s8 *, 0x41C) = 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_00652960 (0x00652960, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -39047,6 +61445,38 @@ public:
 int Object::Get()
 {
     return m_Field114;
+}
+
+// ============================================================================
+// [VERIFIED] func_006570E0 (0x006570E0, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006570E0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00657110();                            /* extern */
+
+s32 func_006570E0(s32 arg0) {
+    func_00657110();
+    return arg0;
 }
 
 // ============================================================================
@@ -39298,6 +61728,30 @@ extern "C" void func_00665880() {
 }
 
 // ============================================================================
+// [VERIFIED] func_00665AB0 (0x00665AB0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00665AB0
+// tool: decomp-permuter search; readability pass by Gemini 4 Hydrogen (same bytes)
+
+typedef float f32;
+
+struct Unk_00665AB0 {
+    char pad_00[0x54]; /* off 0x0 */
+    f32 unk54;         /* off 0x54 */
+    f32 unk58;         /* off 0x58 */
+    f32 unk5C;         /* off 0x5C */
+};
+
+void func_00665AB0(void *arg0, f32 *arg1, f32 *arg2, f32 *arg3) {
+    struct Unk_00665AB0 *ptr = (struct Unk_00665AB0 *)arg0;
+    *arg1 = ptr->unk54;
+    *arg2 = ptr->unk58;
+    *arg3 = ptr->unk5C;
+}
+
+// ============================================================================
 // [VERIFIED] func_00665BE0 (0x00665BE0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -39512,6 +61966,30 @@ extern "C" void func_0066A010() {
 }
 
 // ============================================================================
+// [VERIFIED] func_0066A470 (0x0066A470, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0066A470
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+/* Object layout: float fields at 0x10 and 0x14. */
+struct Unk_0066A470 {
+    char pad_00[0x10]; /* off 0x0 */
+    f32 unk10;         /* off 0x10 */
+    f32 unk14;         /* off 0x14 */
+};
+
+void func_0066A470(void *arg0, f32 *arg1, f32 *arg2) {
+    struct Unk_0066A470 *obj = (struct Unk_0066A470 *)arg0;
+
+    *arg1 = obj->unk10;
+    *arg2 = obj->unk14;
+}
+
+// ============================================================================
 // [VERIFIED] func_0066A490 (0x0066A490, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -39607,6 +62085,25 @@ public:
 void Object::Set(float value)
 {
     m_Field20 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_0066BBD0 (0x0066BBD0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0066BBD0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+struct Unk_0066BBD0 {
+    char pad_00[0x10]; /* off 0x0 */
+    void *unk10;       /* off 0x10 */
+};
+
+u32 func_0066BBD0(struct Unk_0066BBD0 *arg0, int arg1) {
+    return ((u32 *)arg0->unk10)[arg1];
 }
 
 // ============================================================================
@@ -39707,6 +62204,37 @@ public:
 int Object::Get()
 {
     return m_FieldAC;
+}
+
+// ============================================================================
+// [VERIFIED] func_0066E060 (0x0066E060, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0066E060
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0073CE20();                            /* extern */
+
+void func_0066E060(void) {
+    func_0073CE20();
 }
 
 // ============================================================================
@@ -39859,6 +62387,48 @@ public:
 unsigned char Object::Get()
 {
     return m_Field0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00671680 (0x00671680, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00671680
+// tool: automatic pass: machine draft
+
+int func_00671680(float value) {
+    return (int)value;
+}
+
+// ============================================================================
+// [VERIFIED] func_006716C0 (0x006716C0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006716C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef float f32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+f32 func_006716C0(s32 arg0) {
+    return (f32) arg0;
 }
 
 // ============================================================================
@@ -40131,6 +62701,30 @@ public:
 float Object::Get()
 {
     return m_Field28;
+}
+
+// ============================================================================
+// [VERIFIED] func_0067ABC0 (0x0067ABC0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0067ABC0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+/* Object layout: float fields at 0x20 and 0x24. */
+struct Unk_0067ABC0 {
+    char pad_00[0x20]; /* off 0x0 */
+    f32 unk20;         /* off 0x20 */
+    f32 unk24;         /* off 0x24 */
+};
+
+void func_0067ABC0(void *arg0, f32 *arg1, f32 *arg2) {
+    struct Unk_0067ABC0 *obj = (struct Unk_0067ABC0 *)arg0;
+
+    *arg1 = obj->unk20;
+    *arg2 = obj->unk24;
 }
 
 // ============================================================================
@@ -40971,6 +63565,23 @@ void Object::Forward()
 }
 
 // ============================================================================
+// [VERIFIED] func_00689C20 (0x00689C20, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00689C20
+// tool: automatic pass: machine draft
+
+typedef unsigned char u8;
+
+extern "C" void func_003FD180(void *);
+extern "C" void func_0017C3C0(void *, void *);
+
+void func_00689C20(u8 *arg0) {
+    func_003FD180(arg0 + 0x10);
+}
+
+// ============================================================================
 // [VERIFIED] func_0068A9B0 (0x0068A9B0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -41001,6 +63612,36 @@ Object* Object::Clear()
 }
 
 // ============================================================================
+// [VERIFIED] func_0068AAB0 (0x0068AAB0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0068AAB0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 *func_0068AAB0(s32 *arg0, s32 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0068AB50 (0x0068AB50, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -41015,6 +63656,66 @@ public:
 void Object::Set(int value)
 {
     m_Field0 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_0068AB60 (0x0068AB60, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0068AB60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 *func_0068AB60(s32 *arg0, s32 *arg1) {
+    *arg0 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0068AB90 (0x0068AB90, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0068AB90
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0068AB90(u32 *arg0, u32 *arg1) {
+    return (u32) *arg0 < (u32) *arg1;
 }
 
 // ============================================================================
@@ -41042,6 +63743,25 @@ Object* Object::Get()
 {
     return this;
 }
+
+// ============================================================================
+// [VERIFIED] func_0068AD10 (0x0068AD10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0068AD10
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_0068B310(s64 a);
+
+void func_0068AD10(s64 a0, s64 a1) {
+    func_0068B310(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_0068B150 (0x0068B150, 8 B)
@@ -41073,6 +63793,20 @@ void Object::Set(int value)
 
 extern "C" void func_0068B310() {
 }
+
+// ============================================================================
+// [VERIFIED] func_0068B320 (0x0068B320, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0068B320
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+/* FAKE: volatile locals force loads/stores */
+void func_0068B320(s32 a, s64 b,s64 c,s64 d,s64 e,s64 f,s64 g,s64 h){ volatile s64 x[10]; x[3]=b;x[4]=c;x[5]=d;x[6]=e;x[7]=f;x[8]=g;x[9]=h; }
 
 // ============================================================================
 // [VERIFIED] func_0068C1C0 (0x0068C1C0, 8 B)
@@ -41340,6 +64074,33 @@ void Object::Set(int value)
 }
 
 // ============================================================================
+// [VERIFIED] func_006914E0 (0x006914E0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006914E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed short s16;
+
+struct Unk_006914E0 {
+    s16 unk00; /* off 0x0 */
+    s16 unk02; /* off 0x2 */
+    s16 unk04; /* off 0x4 */
+    s16 unk06; /* off 0x6 */
+};
+
+void *func_006914E0(void *arg0) {
+    struct Unk_006914E0 *obj = (struct Unk_006914E0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk02 = 0;
+    obj->unk04 = 0;
+    obj->unk06 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_006932C0 (0x006932C0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -41466,6 +64227,37 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_0069D520 (0x0069D520, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0069D520
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0069DFD0();                            /* extern */
+
+void func_0069D520(void) {
+    func_0069DFD0();
 }
 
 // ============================================================================
@@ -42562,6 +65354,37 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006A6EF0 (0x006A6EF0, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006A6EF0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+struct Unk_006A6EF0 {
+    char pad_00[0x160]; /* off 0x0 */
+    void *unk160;       /* off 0x160 */
+};
+
+struct Unk_006A6EF0_2 {
+    char pad_00[0x18]; /* off 0x0 */
+    u32 unk18;         /* off 0x18 */
+    u32 unk1C;         /* off 0x1C */
+    u32 unk20;         /* off 0x20 */
+};
+
+void func_006A6EF0(int arg0, u32 arg1, u32 arg2, u32 arg3) {
+    struct Unk_006A6EF0 *obj = (struct Unk_006A6EF0 *)arg0;
+
+    ((struct Unk_006A6EF0_2 *)obj->unk160)->unk18 = arg1;
+    ((struct Unk_006A6EF0_2 *)obj->unk160)->unk1C = arg2;
+    ((struct Unk_006A6EF0_2 *)obj->unk160)->unk20 = arg3;
+    return;
+}
+
+// ============================================================================
 // [VERIFIED] func_006A6F50 (0x006A6F50, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -42778,6 +65601,21 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006A9860 (0x006A9860, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006A9860
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+/* func_006A9860 */
+s32 func_006A9860(s32 arg0, s32 arg1) {
+    return arg1;
+}
+
+// ============================================================================
 // [VERIFIED] func_006A9870 (0x006A9870, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -42832,6 +65670,37 @@ extern "C" void func_006AA8B0() {
 }
 
 // ============================================================================
+// [VERIFIED] func_006AAF10 (0x006AAF10, 28 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AAF10
+// tool: decomp-permuter search; readability pass by Gemini 4 Hydrogen (same bytes)
+
+typedef float f32;
+
+struct Unk_006AAF10 {
+    char pad_00[0x58]; /* off 0x0 */
+    f32 unk58;         /* off 0x58 */
+    f32 unk5C;         /* off 0x5C */
+    f32 unk60;         /* off 0x60 */
+};
+
+struct Unk_006AAF10_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+};
+
+void func_006AAF10(void *arg0, void *arg1) {
+    struct Unk_006AAF10 *ptr0 = (struct Unk_006AAF10 *)arg0;
+    struct Unk_006AAF10_2 *ptr1 = (struct Unk_006AAF10_2 *)arg1;
+    ptr1->unk00 = ptr0->unk58;
+    ptr1->unk04 = ptr0->unk5C;
+    ptr1->unk08 = ptr0->unk60;
+}
+
+// ============================================================================
 // [VERIFIED] func_006AB0A0 (0x006AB0A0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -42868,6 +65737,38 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_006AB390 (0x006AB390, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AB390
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+typedef unsigned long long u64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+u64 func_006AB390(void *arg0) {
+    return (u64) ((s64) M2C_FIELD(arg0, u8 *, 0x38) << 0x3D) >> 0x3F;
+}
+
+// ============================================================================
 // [VERIFIED] func_006ABB40 (0x006ABB40, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -42891,6 +65792,78 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_006AE4C0 (0x006AE4C0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AE4C0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_006AE4C0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    u8 unk08;  /* off 0x8 */
+};
+
+void *func_006AE4C0(struct Unk_006AE4C0 *arg0, u8 *arg1) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_006AE4E0 (0x006AE4E0, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AE4E0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_006AE4E0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    u8 unk08;  /* off 0x8 */
+};
+
+void *func_006AE4E0(struct Unk_006AE4E0 *arg0, u8 *arg1) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = *arg1;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_006AE500 (0x006AE500, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AE500
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned char u8;
+typedef signed int s32;
+
+struct Unk_006AE500 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    u8 unk08;  /* off 0x8 */
+};
+
+void *func_006AE500(struct Unk_006AE500 *arg0, u8 *arg1) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = *arg1;
+    return arg0;
 }
 
 // ============================================================================
@@ -42950,6 +65923,37 @@ float Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006AF120 (0x006AF120, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AF120
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_006AF120(void) {
+    func_006ABD60();
+}
+
+// ============================================================================
 // [VERIFIED] func_006AF170 (0x006AF170, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -42996,6 +66000,37 @@ extern "C" void func_00667DB0(int);
 void Forward(Arg0* p0)
 {
     func_00667DB0(p0->m_Field44->m_Field0);
+}
+
+// ============================================================================
+// [VERIFIED] func_006AF290 (0x006AF290, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006AF290
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006ABD60();                            /* extern */
+
+void func_006AF290(void) {
+    func_006ABD60();
 }
 
 // ============================================================================
@@ -43961,6 +66996,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_006B9FD0 (0x006B9FD0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006B9FD0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006BA3C0();                            /* extern */
+
+void func_006B9FD0(void) {
+    func_006BA3C0();
+}
+
+// ============================================================================
 // [VERIFIED] func_006BB170 (0x006BB170, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -43994,6 +67060,33 @@ public:
 void Object::Set(char value)
 {
     m_Field50 = value;
+}
+
+// ============================================================================
+// [VERIFIED] func_006BE210 (0x006BE210, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006BE210
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006BE210 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_006BE210(void *arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4) {
+    struct Unk_006BE210 *obj = (struct Unk_006BE210 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    obj->unk08 = arg3;
+    obj->unk0C = arg4;
+    return arg0;
 }
 
 // ============================================================================
@@ -44080,6 +67173,67 @@ void Object::Forward()
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_006C26B0() {
+}
+
+// ============================================================================
+// [VERIFIED] func_006C2900 (0x006C2900, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006C2900
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef unsigned char u8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_006C2900(void *arg0) {
+    return M2C_FIELD(arg0, u8 *, 0x24) & 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_006C2990 (0x006C2990, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006C2990
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006BA3C0();                            /* extern */
+
+void func_006C2990(void) {
+    func_006BA3C0();
 }
 
 // ============================================================================
@@ -44180,6 +67334,38 @@ extern "C" void func_006C4610() {
 // Name what it uses after their addresses (func_XXXXXXXX, D_XXXXXXXX) so each one can be checked.
 
 extern "C" void func_006C4620() {
+}
+
+// ============================================================================
+// [VERIFIED] func_006C4C90 (0x006C4C90, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006C4C90
+// tool: decomp-permuter search
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+#define NULL ((void *)0)
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_006C4C90(s32 *arg0, s32 *arg1) {
+    if (arg0 != NULL) {
+        *arg0 = *arg1;
+    }
 }
 
 // ============================================================================
@@ -44384,6 +67570,24 @@ public:
 Object* Object::Get()
 {
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] func_006CED40 (0x006CED40, 36 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006CED40
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+extern "C" void func_00665C40(void);
+extern "C" void func_00663130(void);
+
+void func_006CED40(void) {
+    void (*fp)(void);
+    func_00665C40();
+    fp = func_00663130;
+    fp();
 }
 
 // ============================================================================
@@ -45729,6 +68933,37 @@ extern "C" void func_006DEF50() {
 }
 
 // ============================================================================
+// [VERIFIED] func_006DEF60 (0x006DEF60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006DEF60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006E4B60();                            /* extern */
+
+void func_006DEF60(void) {
+    func_006E4B60();
+}
+
+// ============================================================================
 // [VERIFIED] func_006DEFC0 (0x006DEFC0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -45839,6 +69074,29 @@ extern "C" void func_006E0390() {
 }
 
 // ============================================================================
+// [VERIFIED] func_006E03A0 (0x006E03A0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006E03A0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006E03A0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+};
+
+void *func_006E03A0(void *arg0) {
+    struct Unk_006E03A0 *obj = (struct Unk_006E03A0 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_006E0740 (0x006E0740, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -45854,6 +69112,29 @@ public:
 int Object::Get()
 {
     return m_Field8;
+}
+
+// ============================================================================
+// [VERIFIED] func_006E08F0 (0x006E08F0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006E08F0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006E08F0 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+};
+
+void *func_006E08F0(struct Unk_006E08F0 *arg0) {
+    arg0->unk00 = 0;
+    arg0->unk04 = 0;
+    arg0->unk08 = 0;
+    return arg0;
 }
 
 // ============================================================================
@@ -45938,6 +69219,35 @@ public:
 int Object::Get()
 {
     return m_FieldC;
+}
+
+// ============================================================================
+// [VERIFIED] func_006E1B50 (0x006E1B50, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006E1B50
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_006E1B50(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x34) == 1;
 }
 
 // ============================================================================
@@ -46281,6 +69591,40 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006E5120 (0x006E5120, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006E5120
+// tool: automatic pass: Ghidra machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+
+void func_006E5120(u32 *param_1)
+
+{
+  *param_1 = 0xffff00ff;
+  return;
+}
+
+// ============================================================================
 // [VERIFIED] func_006E5700 (0x006E5700, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -46296,6 +69640,29 @@ public:
 int Object::Get()
 {
     return m_FieldC;
+}
+
+// ============================================================================
+// [VERIFIED] func_006E5720 (0x006E5720, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006E5720
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006E5720 {
+    char pad_00[0x1c]; /* off 0x0 */
+    s32 unk1C;         /* off 0x1C */
+    s32 unk20;         /* off 0x20 */
+};
+
+void func_006E5720(int arg0, int arg1) {
+    struct Unk_006E5720 *obj = (struct Unk_006E5720 *)arg0;
+
+    obj->unk1C = arg1 - obj->unk20;
+    return;
 }
 
 // ============================================================================
@@ -46414,6 +69781,37 @@ extern char D_007D4518[];
 char* Get()
 {
     return D_007D4518;
+}
+
+// ============================================================================
+// [VERIFIED] func_006EB2C0 (0x006EB2C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006EB2C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006E96E0();                            /* extern */
+
+void func_006EB2C0(void) {
+    func_006E96E0();
 }
 
 // ============================================================================
@@ -47043,6 +70441,37 @@ int Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006F2300 (0x006F2300, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006F2300
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F2F70();                            /* extern */
+
+void func_006F2300(void) {
+    func_006F2F70();
+}
+
+// ============================================================================
 // [VERIFIED] func_006F2370 (0x006F2370, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -47124,6 +70553,35 @@ public:
 void Object::Set()
 {
     m_Field44 = 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_006F2670 (0x006F2670, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006F2670
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+void func_006F2670(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0x44) = 0;
 }
 
 // ============================================================================
@@ -47446,6 +70904,38 @@ unsigned short Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_006FA630 (0x006FA630, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006FA630
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_006F9D10();                            /* extern */
+
+s32 func_006FA630(s32 arg0) {
+    func_006F9D10();
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_006FA920 (0x006FA920, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -47472,6 +70962,30 @@ extern "C" void func_007014F0(int*, void*);
 void Forward(void* p0)
 {
     func_007014F0(&D_0080B170, p0);
+}
+
+// ============================================================================
+// [VERIFIED] func_006FB580 (0x006FB580, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006FB580
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed char s8;
+typedef signed int s32;
+
+struct Unk_006FB580 {
+    s32 unk00; /* off 0x0 */
+    s8 unk04;  /* off 0x4 */
+};
+
+void *func_006FB580(void *arg0, s32 arg1, s8 arg2) {
+    struct Unk_006FB580 *obj = (struct Unk_006FB580 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    return arg0;
 }
 
 // ============================================================================
@@ -47503,6 +71017,29 @@ int Zero()
 // Returns 1.
 int Number()
 {
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_006FB5D0 (0x006FB5D0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006FB5D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_006FB5D0 {
+    char pad_00[0x24]; /* off 0x0 */
+    s32 unk24;         /* off 0x24 */
+    s32 unk28;         /* off 0x28 */
+};
+
+s32 func_006FB5D0(void *arg0, s32 arg1) {
+    struct Unk_006FB5D0 *obj = (struct Unk_006FB5D0 *)arg0;
+
+    obj->unk28 = obj->unk24 + arg1;
     return 1;
 }
 
@@ -47704,6 +71241,85 @@ void Forward(void* p0)
 }
 
 // ============================================================================
+// [VERIFIED] func_007016D0 (0x007016D0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007016D0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+typedef signed long long s64;
+
+struct Unk_007016D0 {
+    char pad_00[0x10]; /* off 0x0 */
+    s32 unk10;         /* off 0x10 */
+    char pad_14[0x4];  /* off 0x14 */
+    s64 unk18;         /* off 0x18 */
+};
+
+void *func_007016D0(void *arg0) {
+    struct Unk_007016D0 *obj = (struct Unk_007016D0 *)arg0;
+
+    obj->unk10 = 0;
+    obj->unk18 = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_00701AF0 (0x00701AF0, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00701AF0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef unsigned int u32;
+
+struct Unk_00701AF0 {
+    void *next; /* off 0x0 */
+};
+
+int func_00701AF0(u32 *arg0) {
+    struct Unk_00701AF0 *node = (struct Unk_00701AF0 *)arg0;
+    int result = 0;
+
+    for (node = (struct Unk_00701AF0 *)node->next; node != 0; node = (struct Unk_00701AF0 *)node->next) {
+        result = result + 1;
+    }
+    return result;
+}
+
+// ============================================================================
+// [VERIFIED] func_00701BB0 (0x00701BB0, 48 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00701BB0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+#define NULL ((void *)0)
+
+struct Unk_00701BB0 {
+    void *unk00; /* off 0x0 */
+};
+
+struct Unk_00701BB0_2 {
+    void *next; /* off 0x0 */
+};
+
+int func_00701BB0(struct Unk_00701BB0 *arg0) {
+    int result = 0;
+    void *ptr = arg0->unk00;
+
+    while (ptr != NULL) {
+        result++;
+        ptr = ((struct Unk_00701BB0_2 *)ptr)->next;
+    }
+    return result;
+}
+
+// ============================================================================
 // [VERIFIED] func_007033F0 (0x007033F0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -47856,6 +71472,85 @@ Object* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00707F50 (0x00707F50, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00707F50
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+/* Copies four f32 words (offsets 0x0..0xC) from arg1 to arg0; returns arg0. */
+struct Unk_00707F50 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+    f32 unk0C; /* off 0xC */
+};
+
+struct Unk_00707F50_2 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+    f32 unk0C; /* off 0xC */
+};
+
+void *func_00707F50(void *arg0, void *arg1) {
+    struct Unk_00707F50 *dst = (struct Unk_00707F50 *)arg0;
+    struct Unk_00707F50_2 *src = (struct Unk_00707F50_2 *)arg1;
+    f32 value;
+
+    value = src->unk00;
+    dst->unk00 = value;
+    value = src->unk04;
+    dst->unk04 = value;
+    value = src->unk08;
+    dst->unk08 = value;
+    value = src->unk0C;
+    dst->unk0C = value;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0070AF30 (0x0070AF30, 60 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0070AF30
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_0070AF30 {
+    char pad_00[0x1C]; /* off 0x0 */
+    f32 unk1C;         /* off 0x1C */
+    f32 unk20;         /* off 0x20 */
+    f32 unk24;         /* off 0x24 */
+    f32 unk28;         /* off 0x28 */
+    f32 unk2C;         /* off 0x2C */
+    f32 unk30;         /* off 0x30 */
+    f32 unk34;         /* off 0x34 */
+};
+
+struct Unk_0070AF30_2 {
+    f32 unk0; /* off 0x0 */
+    f32 unk4; /* off 0x4 */
+    f32 unk8; /* off 0x8 */
+    f32 unkC; /* off 0xC */
+};
+
+void func_0070AF30(struct Unk_0070AF30 *arg0, struct Unk_0070AF30_2 *arg1) {
+    arg0->unk1C = arg1->unk0;
+    arg0->unk20 = arg1->unk4;
+    arg0->unk24 = arg1->unk8;
+    arg0->unk28 = arg1->unkC;
+    arg0->unk2C = arg1->unk0;
+    arg0->unk30 = arg1->unk4;
+    arg0->unk34 = arg1->unk8;
+}
+
+// ============================================================================
 // [VERIFIED] func_0070CA40 (0x0070CA40, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -47984,6 +71679,37 @@ int Zero()
 }
 
 // ============================================================================
+// [VERIFIED] func_0070D880 (0x0070D880, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0070D880
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_0070D890();                            /* extern */
+
+void func_0070D880(void) {
+    func_0070D890();
+}
+
+// ============================================================================
 // [VERIFIED] func_00711D10 (0x00711D10, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -47991,6 +71717,64 @@ int Zero()
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_007138C0 (0x007138C0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007138C0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_007138C0(s32 arg0, s32 arg1) {
+    return arg0 + (arg1 * 4);
+}
+
+// ============================================================================
+// [VERIFIED] func_00713900 (0x00713900, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00713900
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00713900(s32 arg0, s32 arg1) {
+    return arg0 + (arg1 * 0x10);
 }
 
 // ============================================================================
@@ -48021,6 +71805,92 @@ extern int D_0080B3EC;
 int Get()
 {
     return D_0080B3EC;
+}
+
+// ============================================================================
+// [VERIFIED] func_00718EB0 (0x00718EB0, 32 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00718EB0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+
+struct Unk_00718EB0 {
+    f32 unk00; /* off 0x0 */
+    f32 unk04; /* off 0x4 */
+    f32 unk08; /* off 0x8 */
+    f32 unk0C; /* off 0xC */
+    f32 unk10; /* off 0x10 */
+    f32 unk14; /* off 0x14 */
+};
+
+void *func_00718EB0(void *arg0, f32 arg1, f32 arg2, f32 arg3, f32 arg4, f32 arg5, f32 arg6) {
+    struct Unk_00718EB0 *obj = (struct Unk_00718EB0 *)arg0;
+
+    obj->unk00 = arg1;
+    obj->unk04 = arg2;
+    obj->unk08 = arg3;
+    obj->unk0C = arg4;
+    obj->unk10 = arg5;
+    obj->unk14 = arg6;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0071F250 (0x0071F250, 24 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0071F250
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_0071F250 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+};
+
+void *func_0071F250(void *arg0) {
+    struct Unk_0071F250 *obj = (struct Unk_0071F250 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    return arg0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0071FD10 (0x0071FD10, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0071FD10
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* arg0 -> +0x8 holds a pointer to a record whose first word points at the value tested. */
+struct Unk_0071FD10 {
+    char pad_00[0x8]; /* off 0x0 */
+    void *unk08;      /* off 0x8 */
+};
+
+struct Unk_0071FD10_2 {
+    void *unk00; /* off 0x0 */
+};
+
+s32 func_0071FD10(void *arg0) {
+    struct Unk_0071FD10 *obj = (struct Unk_0071FD10 *)arg0;
+    struct Unk_0071FD10_2 *inner = (struct Unk_0071FD10_2 *)obj->unk08;
+    s32 *ptr = (s32 *)inner->unk00;
+
+    return *ptr != 0;
 }
 
 // ============================================================================
@@ -48060,6 +71930,392 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0072A110 (0x0072A110, 56 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072A110
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef unsigned int u32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_007299E8();                            /* extern */
+
+s32 func_0072A110(u32 *arg0, s32 arg1) {
+    if (arg1 == 1) {
+        return ((u32) *arg0 >> 8) & 1;
+    }
+    func_007299E8();
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0072E208 (0x0072E208, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072E208
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0072E208(void) {
+    return -1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0072E210 (0x0072E210, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072E210
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0072E210(void) {
+    return -1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0072E218 (0x0072E218, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072E218
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0072E218(void) {
+    return -1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0072E2D0 (0x0072E2D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072E2D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0072E2D0(void) {
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0072E2F0 (0x0072E2F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0072E2F0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0072E2F0(void) {
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00736590 (0x00736590, 64 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00736590
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+extern "C" s32 func_0072DF80(void);
+extern "C" s32 func_0072DF90(void);
+extern "C" s32 func_007365D0(void);
+
+s32 func_00736590(void) {
+    s32 r;
+    if (func_0072DF80() == 0x02000000) {
+        r = func_007365D0();
+    } else {
+        r = func_0072DF90();
+    }
+    return r;
+}
+
+// ============================================================================
+// [VERIFIED] func_00737148 (0x00737148, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00737148
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00736590();                            /* extern */
+
+void func_00737148(void) {
+    func_00736590();
+}
+
+// ============================================================================
+// [VERIFIED] func_0073CEF8 (0x0073CEF8, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0073CEF8
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0073CEF8(void) {
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] func_0073FE50 (0x0073FE50, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0073FE50
+// tool: automatic pass: machine draft
+
+typedef unsigned char u8;
+typedef unsigned int u32;
+
+extern "C" void func_0073FE50(volatile u8 *dst, const volatile u8 *src, u32 len);
+/* Target block: source pointer at +0 and +4, cleared word at +8. */
+struct Unk_00104E40 {
+    /* FAKE: volatile temp kept: removing it changes the compiled code */
+    volatile u32 field_00; /* off 0x0 */
+    /* FAKE: volatile temp kept: removing it changes the compiled code */
+    volatile u32 field_04; /* off 0x4 */
+    u32 field_08;          /* off 0x8 */
+};
+
+/* FAKE: volatile temp kept: removing it changes the compiled code */
+void func_0073FE50(volatile u8 *arg0, const volatile u8 *arg1, u32 arg2) {
+    struct Unk_00104E40 *obj = (struct Unk_00104E40 *)arg0;
+
+    obj->field_00 = (u32)arg1;
+    obj->field_08 = 0;
+    obj->field_04 = (u32)arg1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00740018 (0x00740018, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00740018
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef unsigned char u8;
+typedef unsigned int u32;
+
+extern "C" void func_00740018(volatile u8 *dst, const volatile u8 *src, u32 len);
+/* Target block: source pointer at +0 and +4, cleared word at +8. */
+struct Unk_00104E40 {
+    /* FAKE: volatile temp kept: removing it changes the compiled code */
+    volatile u32 field_00; /* off 0x0 */
+    /* FAKE: volatile temp kept: removing it changes the compiled code */
+    volatile u32 field_04; /* off 0x4 */
+    u32 field_08;          /* off 0x8 */
+};
+
+/* FAKE: volatile temp kept: removing it changes the compiled code */
+void func_00740018(volatile u8 *arg0, const volatile u8 *arg1, u32 arg2) {
+    struct Unk_00104E40 *obj = (struct Unk_00104E40 *)arg0;
+
+    obj->field_00 = (u32)arg1;
+    obj->field_08 = 0;
+    obj->field_04 = (u32)arg1;
+}
+
+// ============================================================================
+// [VERIFIED] func_00740F30 (0x00740F30, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00740F30
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+typedef signed long long s64;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" s64 func_00749508(s32, M2C_UNK, M2C_UNK);                /* extern */
+
+s32 func_00740F30(s32 arg0) {
+    return (s32) func_00749508(arg0, 0, 0xA);
+}
+
+// ============================================================================
+// [VERIFIED] func_00747338 (0x00747338, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00747338
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00747338(void) {
+    return 0;
+}
+
+// ============================================================================
 // [VERIFIED] func_0074D410 (0x0074D410, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -48082,6 +72338,35 @@ extern "C" void func_0075EFF0(int, void*);
 void Forward(void* p0)
 {
     func_0075EFF0(D_0080866C, p0);
+}
+
+// ============================================================================
+// [VERIFIED] func_0074E0E0 (0x0074E0E0, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0074E0E0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0074E0E0(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x2C) == 5;
 }
 
 // ============================================================================
@@ -48118,6 +72403,33 @@ public:
 float Object::Get()
 {
     return m_Field24;
+}
+
+// ============================================================================
+// [VERIFIED] func_0074EC60 (0x0074EC60, 40 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0074EC60
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef float f32;
+#define NULL ((void *)0)
+
+struct Unk_0074EC60 {
+    char pad_00[0x1C]; /* off 0x0 */
+    f32 unk1C;         /* off 0x1C */
+    f32 unk20;         /* off 0x20 */
+};
+
+void func_0074EC60(void *arg0, f32 *arg1, f32 *arg2) {
+    struct Unk_0074EC60 *obj = (struct Unk_0074EC60 *)arg0;
+    if (arg1 != NULL) {
+        *arg1 = obj->unk1C;
+    }
+    if (arg2 != NULL) {
+        *arg2 = obj->unk20;
+    }
 }
 
 // ============================================================================
@@ -48548,6 +72860,59 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_0074FE30 (0x0074FE30, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0074FE30
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0074FE30(void *arg0) {
+    return M2C_FIELD(arg0, s32 *, 0x20) == 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_007507E0 (0x007507E0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007507E0
+// tool: decomp-permuter search; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+/* Object layout: s32 fields at 0x24 and 0x28. */
+struct Unk_007507E0 {
+    char pad_00[0x24]; /* off 0x0 */
+    s32 unk24;         /* off 0x24 */
+    s32 unk28;         /* off 0x28 */
+};
+
+void func_007507E0(void *arg0, s32 *arg1, s32 *arg2) {
+    struct Unk_007507E0 *obj = (struct Unk_007507E0 *)arg0;
+
+    *arg1 = obj->unk24;
+    *arg2 = obj->unk28;
+}
+
+// ============================================================================
 // [VERIFIED] func_007508D0 (0x007508D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -48563,6 +72928,27 @@ public:
 int Object::Get()
 {
     return m_Field14;
+}
+
+// ============================================================================
+// [VERIFIED] func_00750980 (0x00750980, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00750980
+// tool: automatic pass: machine draft
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_0074FB60(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00750980(s32 arg0) {
+    func_0074FB60((void *)(arg0 - 8));
 }
 
 // ============================================================================
@@ -48635,6 +73021,20 @@ public:
 int* Object::Get()
 {
     return &m_Field14;
+}
+
+// ============================================================================
+// [VERIFIED] func_007511A0 (0x007511A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007511A0
+// tool: automatic pass: machine draft
+
+typedef unsigned long long u64;
+
+u64 func_007511A0(u64 a0, u64 a1, u64 a2) {
+    return a2;
 }
 
 // ============================================================================
@@ -48776,6 +73176,38 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_007518B0 (0x007518B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007518B0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00762CF0(s32);
+
+void func_007518B0(void *arg0) {
+    func_00762CF0(((s32 *)arg0)[5]);
+}
+
+// ============================================================================
+// [VERIFIED] func_007518C0 (0x007518C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007518C0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_00762DA0(s32);
+
+void func_007518C0(void *arg0) {
+    func_00762DA0(((s32 *)arg0)[5]);
+}
+
+// ============================================================================
 // [VERIFIED] func_00752040 (0x00752040, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -48889,6 +73321,35 @@ public:
 unsigned char Object::Get()
 {
     return m_Field1C;
+}
+
+// ============================================================================
+// [VERIFIED] func_00752DE0 (0x00752DE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00752DE0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_00752DE0(s32 arg0) {
+    return arg0 + 0x1E;
 }
 
 // ============================================================================
@@ -49050,6 +73511,192 @@ int* Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_007530C0 (0x007530C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007530C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753350();                            /* extern */
+
+void func_007530C0(void) {
+    func_00753350();
+}
+
+// ============================================================================
+// [VERIFIED] func_00753110 (0x00753110, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00753110
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753840();                            /* extern */
+
+void func_00753110(void) {
+    func_00753840();
+}
+
+// ============================================================================
+// [VERIFIED] func_00753120 (0x00753120, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00753120
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753880();                            /* extern */
+
+void func_00753120(void) {
+    func_00753880();
+}
+
+// ============================================================================
+// [VERIFIED] func_00753130 (0x00753130, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00753130
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753920();                            /* extern */
+
+void func_00753130(void) {
+    func_00753920();
+}
+
+// ============================================================================
+// [VERIFIED] func_00753160 (0x00753160, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00753160
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753B40();                            /* extern */
+
+void func_00753160(void) {
+    func_00753B40();
+}
+
+// ============================================================================
+// [VERIFIED] func_00753170 (0x00753170, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00753170
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00753C00();                            /* extern */
+
+void func_00753170(void) {
+    func_00753C00();
+}
+
+// ============================================================================
 // [VERIFIED] func_00753B30 (0x00753B30, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -49175,6 +73822,25 @@ int Object::Get()
 {
     return m_Field10;
 }
+
+// ============================================================================
+// [VERIFIED] func_00754EF0 (0x00754EF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00754EF0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_007596A0(s64 a);
+
+void func_00754EF0(s64 a0, s64 a1) {
+    func_007596A0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_00754F00 (0x00754F00, 20 B)
@@ -49969,6 +74635,27 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_00759DC0 (0x00759DC0, 20 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00759DC0
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00759DC0 {
+    char pad_00[0xD0]; /* off 0x0 */
+    s32 unkD0;         /* off 0xD0 */
+};
+
+s32 func_00759DC0(void *arg0) {
+    struct Unk_00759DC0 *obj = (struct Unk_00759DC0 *)arg0;
+    obj->unkD0 = obj->unkD0 - 1;
+    return 1;
+}
+
+// ============================================================================
 // [VERIFIED] func_0075A2D0 (0x0075A2D0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -49976,6 +74663,27 @@ int Number()
 int Number()
 {
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0075B5E0 (0x0075B5E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0075B5E0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_002444B0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_0075B5E0(s32 arg0) {
+    func_002444B0((void *)(arg0 - 8));
 }
 
 // ============================================================================
@@ -50008,6 +74716,87 @@ char* Get()
 int Number()
 {
     return 32;
+}
+
+// ============================================================================
+// [VERIFIED] func_0075B7A0 (0x0075B7A0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0075B7A0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0075B7A0(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0xC8) = 0;
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0075BBB0 (0x0075BBB0, 12 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0075BBB0
+// tool: automatic pass: m2c machine draft
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+s32 func_0075BBB0(void *arg0) {
+    M2C_FIELD(arg0, s32 *, 0xC8) = 0;
+    return 1;
+}
+
+// ============================================================================
+// [VERIFIED] func_0075BD10 (0x0075BD10, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x0075BD10
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00244670(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_0075BD10(s32 arg0) {
+    func_00244670((void *)(arg0 - 8));
 }
 
 // ============================================================================
@@ -50613,6 +75402,342 @@ int Number()
 }
 
 // ============================================================================
+// [VERIFIED] func_00761540 (0x00761540, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761540
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_007605B0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761540(s32 arg0) {
+    func_007605B0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761550 (0x00761550, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761550
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761310(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761550(s32 arg0) {
+    func_00761310((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761560 (0x00761560, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761560
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761320(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761560(s32 arg0) {
+    func_00761320((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761570 (0x00761570, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761570
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761370(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761570(s32 arg0) {
+    func_00761370((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761580 (0x00761580, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761580
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_007608C0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761580(s32 arg0) {
+    func_007608C0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761590 (0x00761590, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761590
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00760A70(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761590(s32 arg0) {
+    func_00760A70((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615A0 (0x007615A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615A0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_007612A0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615A0(s32 arg0) {
+    func_007612A0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615B0 (0x007615B0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615B0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_007612B0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615B0(s32 arg0) {
+    func_007612B0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615C0 (0x007615C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615C0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761300(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615C0(s32 arg0) {
+    func_00761300((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615D0 (0x007615D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00760BE0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615D0(s32 arg0) {
+    func_00760BE0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615E0 (0x007615E0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615E0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00760D70(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615E0(s32 arg0) {
+    func_00760D70((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_007615F0 (0x007615F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007615F0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761230(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_007615F0(s32 arg0) {
+    func_00761230((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761600 (0x00761600, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761600
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761240(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761600(s32 arg0) {
+    func_00761240((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761610 (0x00761610, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761610
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00761290(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761610(s32 arg0) {
+    func_00761290((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761620 (0x00761620, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761620
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00760ED0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761620(s32 arg0) {
+    func_00760ED0((void *)(arg0 - 8));
+}
+
+// ============================================================================
+// [VERIFIED] func_00761630 (0x00761630, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00761630
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef unsigned int u32;
+typedef float f32;
+
+extern "C" void func_00760FD0(void *p);
+extern "C" void *func_0017AF30(s32 a, s32 b);
+s32 D_003FA2A8;
+typedef union { u32 u; f32 f; } FloatBits;
+
+void func_00761630(s32 arg0) {
+    func_00760FD0((void *)(arg0 - 8));
+}
+
+// ============================================================================
 // [VERIFIED] func_00761780 (0x00761780, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -50647,6 +75772,44 @@ int Zero()
 {
     return 0;
 }
+
+// ============================================================================
+// [VERIFIED] func_007617D0 (0x007617D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007617D0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_00743AA0(s64 a);
+
+void func_007617D0(s64 a0, s64 a1) {
+    func_00743AA0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
+
+// ============================================================================
+// [VERIFIED] func_007617F0 (0x007617F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007617F0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+typedef signed long long s64;
+
+extern "C" void func_00743AA0(s64 a);
+
+void func_007617F0(s64 a0, s64 a1) {
+    func_00743AA0(a1);
+}
+
+extern "C" void func_0014C700(s32 a);
 
 // ============================================================================
 // [VERIFIED] func_00761800 (0x00761800, 8 B)
@@ -50752,6 +75915,82 @@ void Step()
 }
 
 // ============================================================================
+// [VERIFIED] func_00762CE0 (0x00762CE0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00762CE0
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0072DB30(s32);
+extern "C" void func_0013C020(s32);
+extern "C" void func_0014AFA0(s32, s32, s32, s32, s32);
+extern "C" s32 func_0014B600(s32);
+
+void func_00762CE0(s32 *arg0) {
+    func_0072DB30(*arg0);
+}
+
+// ============================================================================
+// [VERIFIED] func_00762E60 (0x00762E60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00762E60
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0072DB30(s32);
+extern "C" void func_0013C020(s32);
+extern "C" void func_0014AFA0(s32, s32, s32, s32, s32);
+extern "C" s32 func_0014B600(s32);
+
+void func_00762E60(s32 *arg0) {
+    func_0072DB30(*arg0);
+}
+
+// ============================================================================
+// [VERIFIED] func_00762E70 (0x00762E70, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00762E70
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0072DB60(s32);
+extern "C" void func_0013C020(s32);
+extern "C" void func_0014AFA0(s32, s32, s32, s32, s32);
+extern "C" s32 func_0014B600(s32);
+
+void func_00762E70(s32 *arg0) {
+    func_0072DB60(*arg0);
+}
+
+// ============================================================================
+// [VERIFIED] func_00762E80 (0x00762E80, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00762E80
+// tool: automatic pass: copy of an identical matched Scarface function, addresses swapped
+
+typedef signed int s32;
+
+extern "C" void func_0072DB40(s32);
+extern "C" void func_0013C020(s32);
+extern "C" void func_0014AFA0(s32, s32, s32, s32, s32);
+extern "C" s32 func_0014B600(s32);
+
+void func_00762E80(s32 *arg0) {
+    func_0072DB40(*arg0);
+}
+
+// ============================================================================
 // [VERIFIED] func_00763240 (0x00763240, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -50761,6 +76000,21 @@ extern int D_0080B4BC;
 int Get()
 {
     return D_0080B4BC;
+}
+
+// ============================================================================
+// [VERIFIED] func_007632C0 (0x007632C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007632C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed int s32;
+
+/* func_007632C0 */
+s32 func_007632C0(s32 arg0, s32 arg1) {
+    return arg1;
 }
 
 // ============================================================================
@@ -50872,6 +76126,47 @@ unsigned char Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00763F50 (0x00763F50, 52 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00763F50
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00763F50 {
+    s32 unk00; /* off 0x0 */
+    s32 unk04; /* off 0x4 */
+    s32 unk08; /* off 0x8 */
+    s32 unk0C; /* off 0xC */
+    s32 unk10; /* off 0x10 */
+    s32 unk14; /* off 0x14 */
+    s32 unk18; /* off 0x18 */
+    s32 unk1C; /* off 0x1C */
+    s32 unk20; /* off 0x20 */
+    s32 unk24; /* off 0x24 */
+    s32 unk28; /* off 0x28 */
+};
+
+void *func_00763F50(void *arg0) {
+    struct Unk_00763F50 *obj = (struct Unk_00763F50 *)arg0;
+
+    obj->unk00 = 0;
+    obj->unk04 = 0;
+    obj->unk08 = 0;
+    obj->unk0C = 0;
+    obj->unk10 = 0;
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    obj->unk1C = 0;
+    obj->unk20 = 0;
+    obj->unk24 = 0;
+    obj->unk28 = 0;
+    return arg0;
+}
+
+// ============================================================================
 // [VERIFIED] func_007640F0 (0x007640F0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -50942,6 +76237,68 @@ int Object::Get()
 }
 
 // ============================================================================
+// [VERIFIED] func_00764730 (0x00764730, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764730
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764570();                            /* extern */
+
+void func_00764730(void) {
+    func_00764570();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764740 (0x00764740, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764740
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764670();                            /* extern */
+
+void func_00764740(void) {
+    func_00764670();
+}
+
+// ============================================================================
 // [VERIFIED] func_007647E0 (0x007647E0, 8 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -50951,6 +76308,215 @@ extern int D_00808674;
 int Get()
 {
     return D_00808674;
+}
+
+// ============================================================================
+// [VERIFIED] func_007647F0 (0x007647F0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x007647F0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764680();                            /* extern */
+
+void func_007647F0(void) {
+    func_00764680();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764800 (0x00764800, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764800
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_007646B0();                            /* extern */
+
+void func_00764800(void) {
+    func_007646B0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764D30 (0x00764D30, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764D30
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764CA0();                            /* extern */
+
+void func_00764D30(void) {
+    func_00764CA0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764D40 (0x00764D40, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764D40
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764A20();                            /* extern */
+
+void func_00764D40(void) {
+    func_00764A20();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764D50 (0x00764D50, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764D50
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00764AC0();                            /* extern */
+
+void func_00764D50(void) {
+    func_00764AC0();
+}
+
+// ============================================================================
+// [VERIFIED] func_00764D60 (0x00764D60, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00764D60
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00765110();                            /* extern */
+
+void func_00764D60(void) {
+    func_00765110();
+}
+
+// ============================================================================
+// [VERIFIED] func_00765250 (0x00765250, 16 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00765250
+// tool: automatic pass: machine draft; readability pass by Claude Haiku (same bytes)
+
+typedef signed int s32;
+
+struct Unk_00765250 {
+    char pad_00[0x100]; /* off 0x0 */
+    s32 unk100;         /* off 0x100 */
+    s32 unk104;         /* off 0x104 */
+};
+
+void *func_00765250(void *arg0) {
+    struct Unk_00765250 *obj = (struct Unk_00765250 *)arg0;
+    obj->unk100 = 0;
+    obj->unk104 = 0;
+    return arg0;
 }
 
 // ============================================================================

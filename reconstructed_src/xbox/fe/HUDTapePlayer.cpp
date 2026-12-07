@@ -1,13 +1,51 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDTapePlayer.cpp (7 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDTapePlayer.cpp (8 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 7 of 15 functions matched (46.67%). NOT COMPLETE YET.
-// The 8 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 8 of 15 functions matched (53.33%). NOT COMPLETE YET.
+// The 7 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] HUDTapePlayer::vfunc_29 (0x001A0DE0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A0DE0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001A0DE0 (Proto 0x001A0DE0, 65 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_00193150(void);
+extern "C" char DAT_003BD160[];
+extern "C" char DAT_003BD16C[];
+extern "C" char DAT_003BD178[];
+extern "C" int __cdecl FindObjectByName(int);
+
+class Class_001A0DE0
+{
+public:
+    void sub_001A0DE0();
+    char m_pad00[0x6C];
+    int m_Field6C; // +0x6C
+    int m_Field70; // +0x70
+    int m_Field74; // +0x74
+    int m_Field78; // +0x78
+};
+
+void Class_001A0DE0::sub_001A0DE0()
+{
+    sub_00193150();
+    m_Field6C = FindObjectByName((int)DAT_003BD178);
+    m_Field70 = FindObjectByName((int)DAT_003BD16C);
+    m_Field74 = FindObjectByName((int)DAT_003BD16C);
+    m_Field78 = FindObjectByName((int)DAT_003BD160);
+}
 
 // ============================================================================
 // [VERIFIED] HUDTapePlayer::vfunc_61 (0x001A1970, 122 B)

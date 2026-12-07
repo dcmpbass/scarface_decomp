@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/WorldAmbienceSpawnObject.cpp (10 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/WorldAmbienceSpawnObject.cpp (11 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 10 of 13 functions matched (76.92%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 11 of 13 functions matched (84.62%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -309,6 +309,28 @@ int WorldAmbienceSpawnObject::vfunc_42()
     r_eax = 0;
 L_1D:
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] WorldAmbienceSpawnObject::vfunc_45 (0x001EB070, 19 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB070
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Returns 4 if bit 0 of the flags byte at +0xB4 is clear, 8 if it is set.
+class Class_001EB070
+{
+public:
+    int sub_001EB070();
+    char m_pad00[0xB4];
+    unsigned char m_Flag0 : 1; // +0xB4
+};
+
+int Class_001EB070::sub_001EB070()
+{
+    return !m_Flag0 ? 4 : 8;
 }
 
 // ============================================================================

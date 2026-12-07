@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AirplaneObject.cpp (23 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AirplaneObject.cpp (26 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 23 of 41 functions matched (56.10%). NOT COMPLETE YET.
-// The 18 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 26 of 41 functions matched (63.41%). NOT COMPLETE YET.
+// The 15 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -653,6 +653,44 @@ void AirplaneObject::vfunc_14()
 }
 
 // ============================================================================
+// [VERIFIED] AirplaneObject::vfunc_34 (0x002181D0, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002181D0
+// tool: Claude Haiku
+
+extern "C" int DAT_00490BBC;
+extern "C" char DAT_00490BB8[];
+
+class Svc_00098BB0
+{
+public:
+    int sub_00098BB0(int a1, int a2);
+};
+
+class Res_00029990
+{
+public:
+    int sub_00029990();
+};
+
+class Class_002181D0
+{
+public:
+    bool sub_002181D0();
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+};
+
+bool Class_002181D0::sub_002181D0()
+{
+    int f = m_Field10;
+    int r = ((Svc_00098BB0*)DAT_00490BB8)->sub_00098BB0(DAT_00490BBC, f);
+    return ((Res_00029990*)r)->sub_00029990() != 0;
+}
+
+// ============================================================================
 // [VERIFIED] AirplaneObject::vfunc_55 (0x002184A0, 52 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Passes the given object's first entry to the airplane's physics object, or with no object when it has no physics.
@@ -848,6 +886,34 @@ int AirplaneObject::vfunc_64()
     }
 L_2F:
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] AirplaneObject::vfunc_70 (0x00218A50, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00218A50
+// tool: Claude Haiku
+
+extern "C" char DAT_003A2BCC[];
+extern "C" int __cdecl sub_0009A220(int a1);
+extern "C" void __cdecl sub_00070470(void* self, int a2, char* a3, int a4);
+
+class Class_00218A50
+{
+public:
+    void sub_00218A50(int a1);
+    bool sub_0002B710(int a1);
+};
+
+void Class_00218A50::sub_00218A50(int a1)
+{
+    if (sub_0002B710(0x17)) {
+        int v = *(int*)(a1 + 0x10);
+        int r = sub_0009A220(v);
+        sub_00070470(this, 2, DAT_003A2BCC, r);
+    }
 }
 
 // ============================================================================
@@ -1250,6 +1316,35 @@ bool AirplaneObject::vfunc_54()
         }
     }
     return m_FlagA5_2;
+}
+
+// ============================================================================
+// [VERIFIED] AirplaneObject::vfunc_53 (0x002190A0, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002190A0
+// tool: Claude Haiku
+
+extern "C" int DAT_00491EF8;
+
+class G2190A0 { public: void sub_00224300(int a, int b); };
+
+class C2190A0 {
+public:
+  char m_00[0xa5];
+  unsigned char m_a5;
+  void sub_002190A0(unsigned char flag);
+};
+
+void C2190A0::sub_002190A0(unsigned char flag) {
+  unsigned char dl = m_a5;
+  if (((dl >> 2) & 1) != flag) {
+    unsigned char nv = (unsigned char)((((unsigned char)(flag << 2)) ^ dl) & 4) ^ dl;
+    m_a5 = nv;
+    int v = (nv & 4) ? 1 : -1;
+    ((G2190A0*)(unsigned)DAT_00491EF8)->sub_00224300(1, v);
+  }
 }
 
 // ============================================================================

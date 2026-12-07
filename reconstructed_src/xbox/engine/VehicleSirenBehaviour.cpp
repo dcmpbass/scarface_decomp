@@ -1,13 +1,47 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/VehicleSirenBehaviour.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/VehicleSirenBehaviour.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 5 functions matched (40.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 3 of 5 functions matched (60.00%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] VehicleSirenBehaviour::vfunc_01 (0x000B5EE0, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B5EE0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A3FF0[];
+extern "C" int sprintf(char* buf, const char* fmt, ...);
+extern "C" void sub_000824D0(void* a, char* b);
+
+struct Base_00088420 { void sub_00088420(int a); };
+
+class Class_000B5EE0 {
+public:
+    char m_pad00[0x1C];
+    char m_1C[0xC];
+    void* m_28;
+    unsigned char m_2C;
+    void sub_000B5EE0();
+};
+
+void Class_000B5EE0::sub_000B5EE0()
+{
+    char buf[16];
+    m_2C = 1;
+    ((Base_00088420*)m_1C)->sub_00088420(2);
+    if (m_28 != 0) {
+        sprintf(buf, (const char*)DAT_003A3FF0, 3);
+        sub_000824D0(m_28, buf);
+    }
+}
 
 // ============================================================================
 // [VERIFIED] VehicleSirenBehaviour::vfunc_00 (0x000B69A0, 30 B)

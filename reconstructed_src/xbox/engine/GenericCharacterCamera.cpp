@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GenericCharacterCamera.cpp (7 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GenericCharacterCamera.cpp (8 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 7 of 11 functions matched (63.64%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 8 of 11 functions matched (72.73%). NOT COMPLETE YET.
+// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -31,6 +31,48 @@ public:
 void* GenericCharacterCamera::vfunc_00()
 {
     return DAT_0042EA4C;
+}
+
+// ============================================================================
+// [VERIFIED] GenericCharacterCamera::vfunc_43 (0x001545A0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_001545A0.cpp --va 0x001545A0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x001545A0
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_00153050(int a, void* o);
+
+struct Vec3
+{
+    float x;
+    float y;
+    float z;
+};
+
+class Obj
+{
+public:
+    void sub_001545A0(int a1);
+    char p0[0x1e8];
+    float f1e8;
+    float f1ec;
+    char p1[0x45];
+    unsigned char b235;
+    unsigned char b236;
+    unsigned char b237;
+};
+
+void Obj::sub_001545A0(int a1)
+{
+    Vec3 v;
+    sub_00153050(a1, &v);
+    f1e8 = v.y;
+    f1ec = v.z;
+    b235 = 0;
+    b236 = 0;
+    b237 = 0;
 }
 
 // ============================================================================

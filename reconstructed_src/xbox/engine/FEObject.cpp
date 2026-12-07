@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/FEObject.cpp (10 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/FEObject.cpp (11 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 10 of 13 functions matched (76.92%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 11 of 13 functions matched (84.62%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -532,6 +532,54 @@ FEObject* FEObject::vfunc_01(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] FEObject::vfunc_29 (0x000233C0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000233C0
+// tool: Claude Haiku
+
+class Ob_000233C0 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void d6() {}
+    virtual void d7() {}
+    virtual void f8() {}
+    virtual void d9() {}
+    virtual int get10() { return 0; }
+    char m_04[0xC];
+    volatile unsigned char m_10;
+    char m_11[3];
+    volatile int m_14;
+};
+
+class Outer_000233C0 {
+public:
+    char m_00[0x20];
+    Ob_000233C0* m_20;
+    unsigned char m_24;
+    void sub_000233C0(unsigned char v);
+};
+
+void Outer_000233C0::sub_000233C0(unsigned char v) {
+    unsigned int vi = v;
+    int r = m_20->get10();
+    if (r != (int)vi) {
+        Ob_000233C0* o = m_20;
+        o->m_10 = (unsigned char)vi;
+        o->m_14 = (o->m_14 & 0xffffff) | (int)(vi << 24);
+        if (m_24 != 0) {
+            m_20->f8();
+        }
+    }
 }
 
 // ============================================================================

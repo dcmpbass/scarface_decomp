@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDManager2.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDManager2.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 4 functions matched (50.00%). NOT COMPLETE YET.
-// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 3 of 4 functions matched (75.00%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -126,6 +126,34 @@ extern "C" int __fastcall sub_001959F0(char* value, int unused, int value2, int 
     }
     sub_002A9290();
     return 4;
+}
+
+// ============================================================================
+// [VERIFIED] HUDManager2::vfunc_00 (0x00196EA0, 30 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00196EA0
+// tool: Claude Haiku
+
+// sub_00196EA0 (Proto 0x00196EA0, 30 bytes)
+class Class_00196950
+{
+public:
+    void sub_00196950(bool a1);
+};
+
+class Class_00196EA0
+{
+public:
+    void sub_00196EA0(int a1, int a2);
+};
+
+void Class_00196EA0::sub_00196EA0(int a1, int a2)
+{
+    if (a1 == 121) {
+        ((Class_00196950*)((char*)this - 4))->sub_00196950(*(int*)(a2 + 8) == 1);
+    }
 }
 
 // ============================================================================

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GenericP3DMeter.cpp (5 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GenericP3DMeter.cpp (6 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 5 of 8 functions matched (62.50%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 6 of 8 functions matched (75.00%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -181,6 +181,44 @@ GenericP3DMeter* GenericP3DMeter::vfunc_00(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] GenericP3DMeter::vfunc_01 (0x0018F210, 97 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0018F210.cpp --va 0x0018F210 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0018F210
+// tool: Claude Haiku
+
+extern "C" char DAT_00434354[];
+
+struct S {
+    char p0[4];
+    float f4;
+    float f8;
+    char pc[0xc];
+    float f18;
+    float f1c;
+    unsigned char b20;
+};
+
+extern "C" void __fastcall sub_0018F210(S* self, float v) {
+    float t;
+    if (v >= 0.0f && self->f8 >= v) {
+        t = v;
+    } else if (v > self->f8) {
+        t = self->f8;
+    } else {
+        t = 0.0f;
+    }
+    if (self->b20) {
+        self->f4 = self->f4 + (self->f1c / *(float*)DAT_00434354) * self->f18;
+        self->f1c = 0.0f;
+    }
+    self->f18 = t - self->f4;
+    self->b20 = 1;
 }
 
 // ============================================================================

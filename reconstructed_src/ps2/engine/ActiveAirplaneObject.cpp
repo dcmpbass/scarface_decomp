@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, engine/ActiveAirplaneObject.cpp (1 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, engine/ActiveAirplaneObject.cpp (2 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 1 of 43 functions matched (2.33%). NOT COMPLETE YET.
-// The 42 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
+// PROGRESS: 2 of 43 functions matched (4.65%). NOT COMPLETE YET.
+// The 41 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Metrowerks CodeWarrior for PS2 (decomp.me: mwcps2-3.0.1b103-040528, or the build a block names: docs/PS2.md says why there are two).
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -17,5 +17,36 @@
 int Zero()
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] ActiveAirplaneObject::vfunc_03 (0x003C2C00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x003C2C00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_003C00D0();                            /* extern */
+
+void func_003C2C00(void) {
+    func_003C00D0();
 }
 

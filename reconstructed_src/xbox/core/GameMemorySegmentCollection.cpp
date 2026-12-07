@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/GameMemorySegmentCollection.cpp (12 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/GameMemorySegmentCollection.cpp (13 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 12 of 15 functions matched (80.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 13 of 15 functions matched (86.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -307,6 +307,42 @@ int GameMemorySegmentCollection::vfunc_14()
 
     t2 = m_Field10;
     return sub_00250E80(m_Field14 << 3, m_Field1C) + t2;
+}
+
+// ============================================================================
+// [VERIFIED] GameMemorySegmentCollection::vfunc_15 (0x00026CA0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00026CA0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00026CA0 (0x00026CA0, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl sub_00250E80(int, int);
+
+class Class_00026CA0
+{
+public:
+    int sub_00026CA0();
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+    int m_Field14; // +0x14
+    int m_Field18; // +0x18
+    int m_Field1C; // +0x1C
+};
+
+int Class_00026CA0::sub_00026CA0()
+{
+    int t1, t2;
+
+    t1 = m_Field10;
+    t2 = sub_00250E80(m_Field14 << 3, m_Field1C);
+    return (m_Field18 * m_Field14) + t2 + t1;
 }
 
 // ============================================================================

@@ -1,13 +1,32 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GlobalFunctions.cpp (8809 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GlobalFunctions.cpp (9267 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8,809 of 15,444 functions matched (57.04%). NOT COMPLETE YET.
-// The 6,635 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 9,267 of 15,452 functions matched (59.97%). NOT COMPLETE YET.
+// The 6,185 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] sub_00011000 (0x00011000, 5 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00011000
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00011000 (0x00011000, 5 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_002427B0(void);
+
+void __cdecl sub_00011000(void)
+{
+    sub_002427B0();
+}
 
 // ============================================================================
 // [VERIFIED] sub_00011180 = Script::LOSSetBehaviourTypeGroup (0x00011180, 24 B)
@@ -207,6 +226,34 @@ void __cdecl sub_00011620(int a1, int a2, int a3, int a4, int a5, int a6)
         object = 0;
     }
     sub_0006FB10(a1, a2, object, a6, a4, a5);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00011690 (0x00011690, 123 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00011690
+// tool: Claude Haiku
+
+extern "C" void sub_00011540(int a0, int a1, int a2, int a3, int a4, int a5);
+extern "C" void sub_000115B0(int a0, int a1, int a2, int a3, int a4, int a5);
+extern "C" void sub_00011620(int a0, int a1, int a2, int a3, int a4, int a5);
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_004194D4[];
+extern "C" char DAT_004194B4[];
+extern "C" char DAT_00419498[];
+extern "C" char DAT_00419474[];
+extern "C" char sub_00016890[];
+extern "C" char sub_00013690[];
+extern "C" char sub_00012FE0[];
+extern "C" char sub_00013030[];
+
+void sub_00011690() {
+    sub_00011540((int)DAT_004194D4, (int)DAT_0039D520, (int)sub_00016890, 2, 2, (int)DAT_0039D520);
+    sub_000115B0((int)DAT_004194B4, (int)DAT_0039D520, (int)sub_00013690, 3, 3, (int)DAT_0039D520);
+    sub_000115B0((int)DAT_00419498, (int)DAT_0039D520, (int)sub_00012FE0, 3, 3, (int)DAT_0039D520);
+    sub_00011620((int)DAT_00419474, (int)DAT_0039D520, (int)sub_00013030, 2, 2, (int)DAT_0039D520);
 }
 
 // ============================================================================
@@ -710,6 +757,50 @@ bool __cdecl sub_00011FB0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00011FD0 (0x00011FD0, 81 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00011FD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00011FD0 (0x00011FD0, 81 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0046C014;
+extern "C" char DAT_0046B438[];
+extern "C" int __cdecl NameKey(int, int);
+
+int __cdecl sub_00011FD0(int a1)
+{
+    int r_eax, r_ebx, r_edi, r_esi;
+
+    r_eax = a1;
+    if (a1) {
+        r_eax = NameKey(a1, 0);
+        r_ebx = r_eax;
+        r_eax = DAT_0046C014;
+        r_esi = 0;
+        if (r_eax <= 0) goto L_44;
+        r_edi = (int)DAT_0046B438;
+        do {
+            r_eax = NameKey(r_edi, 0);
+            if (r_ebx == r_eax) goto L_4B;
+            r_eax = DAT_0046C014;
+            r_esi += 1;
+            r_edi += 32;
+        } while (r_esi < r_eax);
+    }
+L_44:
+    r_eax |= -1;
+    return r_eax;
+L_4B:
+    r_eax = r_esi;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00012030 (0x00012030, 93 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Stores a value in a 56 by 56 lookup table for a pair of looked-up indices, only when neither that slot nor its mirrored slot is already set.
@@ -1184,6 +1275,65 @@ extern "C" bool __fastcall sub_000126E0(char* value, int unused, int obj)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000127D0 (0x000127D0, 74 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000127D0.cpp --va 0x000127D0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000127D0
+// tool: Claude Haiku
+
+struct Vec3 { int x, y, z; };
+
+struct Dst {
+    Vec3 a;
+    Vec3 b;
+    float f18;
+    float f1c;
+};
+
+extern "C" Dst* __fastcall sub_000127D0(Dst* self, int junk, Vec3* a1, Vec3* a2, float a3, float a4) {
+    self->a = *a1;
+    self->b = *a2;
+    self->f18 = a3;
+    self->f1c = a4;
+    return self;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000129F0 (0x000129F0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000129F0
+// tool: Claude Haiku
+
+struct Inner000129F0
+{
+    char m_pad00[0x10];
+    int m_Field10;
+    int m_Field14;
+    unsigned char m_Field18;
+};
+
+class Class_000129F0
+{
+public:
+    int sub_000129F0(unsigned short a1);
+    char m_pad00[0x1C];
+    Inner000129F0* m_Field1C;
+};
+
+int Class_000129F0::sub_000129F0(unsigned short a1)
+{
+    Inner000129F0* p = m_Field1C;
+    if (p->m_Field18) {
+        return ((int)a1 << 4) + p->m_Field10;
+    }
+    return p->m_Field10 + (int)a1 * 8;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00012A40 = GameSet::GetCount (0x00012A40, 5 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -1368,6 +1518,45 @@ extern "C" void* __cdecl sub_00013650(int index)
         result = part;
     }
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000137F0 (0x000137F0, 75 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000137F0
+// tool: Claude Haiku
+
+extern "C" int DAT_0046C00C;
+extern "C" char DAT_0046C040[];
+extern "C" char DAT_0039D5DC[];
+
+struct X137F0 {
+    void sub_00098B90(void* p);
+};
+
+class C137F0 {
+public:
+    C137F0* sub_000137F0(int a, int b);
+    void sub_0002BEE0(int a, int b);
+    char m_pad00[0x80];
+    int m_80;
+    unsigned char m_84;
+};
+
+C137F0* C137F0::sub_000137F0(int a, int b)
+{
+    sub_0002BEE0(a, b);
+    m_80 = 0;
+    m_84 = 0;
+    int c = DAT_0046C00C;
+    *(int*)this = (int)DAT_0039D5DC;
+    if (c < 0x20) {
+        ((X137F0*)(DAT_0046C040 + c * 4))->sub_00098B90(this);
+        DAT_0046C00C = DAT_0046C00C + 1;
+    }
+    return this;
 }
 
 // ============================================================================
@@ -2221,6 +2410,62 @@ int __cdecl sub_000179A0(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00017B40 (0x00017B40, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00017B40
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D7C4[];
+extern "C" int DAT_0046C158;
+extern "C" int DAT_004197B4;
+extern "C" int DAT_004197B0;
+extern "C" int DAT_004197B8;
+extern "C" int DAT_0046C164;
+extern "C" int __cdecl AllocateInHeap(int, int);
+
+void __cdecl sub_00017B40(void)
+{
+    int p = AllocateInHeap(4, 12);
+    if (p) {
+        *(int*)p = (int)DAT_0039D7C4;
+        DAT_0046C158 = 12;
+        DAT_004197B4 = -1;
+        DAT_004197B0 = -1;
+        DAT_004197B8 = -1;
+    } else {
+        p = 0;
+    }
+    DAT_0046C164 = p;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000184A0 (0x000184A0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000184A0.cpp --va 0x000184A0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000184A0
+// tool: Claude Haiku
+
+struct Class_000184A0 {
+    int m_00;
+    int m_04;
+    int m_08;
+    unsigned char m_0C;
+    Class_000184A0* sub_000184A0(int a1, int a2, int a3, unsigned char f);
+};
+
+Class_000184A0* Class_000184A0::sub_000184A0(int a1, int a2, int a3, unsigned char f) {
+    m_00 = a3;
+    m_04 = f ? a2 : a1;
+    m_08 = f ? a1 : a2;
+    m_0C = f;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000184E0 (0x000184E0, 21 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -2376,6 +2621,46 @@ Class_000187A0* Class_000187A0::sub_000187A0(int a1, int a2, bool a3)
     m_Field04 = a1;
     m_Field08 = a3;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000187C0 (0x000187C0, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000187C0.cpp --va 0x000187C0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000187C0
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_000187C0(float* a, float* b)
+{
+    float r;
+    if (*b > *a) {
+        r = *a;
+    } else {
+        r = *b;
+    }
+    return r;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000187F0 (0x000187F0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000187F0.cpp --va 0x000187F0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000187F0
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_000187F0(float* a1, float* a2)
+{
+    float r;
+    if (*a2 > *a1) {
+        r = *a2;
+    } else {
+        r = *a1;
+    }
+    return r;
 }
 
 // ============================================================================
@@ -2820,6 +3105,63 @@ Class_00019040* Class_00019040::sub_00019040(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000190D0 (0x000190D0, 78 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000190D0.cpp --va 0x000190D0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000190D0
+// tool: Claude Haiku
+
+extern "C" char DAT_0047116C[];
+extern "C" char DAT_00471170[];
+extern "C" char DAT_0039D804[];
+extern "C" char DAT_0039D810[];
+extern "C" int __cdecl NameKey(int a, int b);
+extern "C" int __cdecl sub_0009A220(int v);
+extern "C" void __cdecl sub_00070470(char* a, int b, char* c, char* d, int e);
+
+extern "C" void __cdecl sub_000190D0(int unused, char* p) {
+    if (*(unsigned char*)DAT_0047116C) {
+        return;
+    }
+    int key = NameKey(*(int*)(p + 8), 0);
+    if (key == *(int*)DAT_00471170) {
+        int v = *(int*)(p + 0x10);
+        *(unsigned char*)DAT_0047116C = 1;
+        int r = sub_0009A220(v);
+        sub_00070470(p, 3, DAT_0039D804, DAT_0039D810, r);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_00019950 (0x00019950, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00019950.cpp --va 0x00019950 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00019950
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_00019100 (Proto 0x00019100), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: 
+
+// sub_00019950 (Proto 0x00019950, 53 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+int __cdecl sub_00019950(float a1, float a2, float a3)
+{
+    *(float*)&a1 = a1 - a2;
+    *(int*)&a1 = *(int*)&a1 & 0x7FFFFFFF;
+    if (a3 >= *(float*)&a1) {
+        return 1;
+    }
+    return 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0001BFB0 (0x0001BFB0, 10 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -2889,6 +3231,59 @@ extern "C" int DAT_00492EE0;
 void __cdecl sub_0001CE60(int a1, int a2)
 {
     ((Object*)DAT_00492EE0)->sub_0001CDF0(a1, a2);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0001DF50 = ActionMap::Pop (0x0001DF50, 75 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0001DF50
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// ActionMap::Pop (0x0001DF50, 75 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00471468;
+extern "C" void __cdecl sub_0001EEB0(void);
+
+class ActionMap
+{
+public:
+    void Pop();
+    char m_pad00[0x20];
+    int m_Field20; // +0x20
+    int m_Field24; // +0x24
+    char m_pad28[0x2];
+    bool m_Field2A; // +0x2A
+};
+
+void ActionMap::Pop()
+{
+    int t1, t2;
+
+    if (m_Field2A) {
+        t1 = m_Field24;
+        if (m_Field24) {
+            *(int*)(t1 + 32) = m_Field20;
+        }
+        t2 = m_Field20;
+        if (m_Field20) {
+            *(int*)(t2 + 36) = m_Field24;
+            m_Field24 = 0;
+            m_Field20 = 0;
+            m_Field2A = false;
+            sub_0001EEB0();
+            return;
+        }
+        DAT_00471468 = m_Field24;
+        m_Field24 = 0;
+        m_Field20 = 0;
+        m_Field2A = false;
+        sub_0001EEB0();
+        return;
+    }
 }
 
 // ============================================================================
@@ -3554,6 +3949,35 @@ extern "C" bool DAT_004714F6;
 bool __cdecl sub_0001EEC0(void)
 {
     return DAT_004714F6;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0001EED0 (0x0001EED0, 86 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0001EED0.cpp --va 0x0001EED0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0001EED0
+// tool: Claude Haiku
+
+extern "C" float DAT_004714FC;
+extern "C" float DAT_00471500;
+extern "C" float DAT_0039D580;
+extern "C" float DAT_0039D664;
+extern "C" unsigned char DAT_00471510;
+extern "C" unsigned char DAT_00471511;
+
+float __cdecl sub_0001EED0(unsigned char flag)
+{
+    volatile float t = 0.0f;
+    if (DAT_004714FC > DAT_0039D580 || DAT_00471500 > DAT_0039D580) {
+        t = DAT_0039D664;
+        if (flag != 0) {
+            DAT_00471510 = 1;
+            DAT_00471511 = 1;
+        }
+    }
+    return t;
 }
 
 // ============================================================================
@@ -4248,6 +4672,27 @@ void __cdecl sub_00020AC0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00020AE0 (0x00020AE0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00020AE0
+// tool: Claude Haiku
+
+extern "C" int DAT_0041A084;
+extern "C" int DAT_0041A088;
+extern "C" int __cdecl sub_00028810(int, int, int, int);
+
+void __cdecl sub_00020AE0(int a1)
+{
+    int a = a1;
+    if (a == -1) {
+        a = 14;
+    }
+    DAT_0041A084 = sub_00028810(DAT_0041A088, 16384, a, 16);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00020B10 (0x00020B10, 25 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -4675,6 +5120,33 @@ float Class_00021390::sub_00021390(const math::Vector& point)
         return m_Field5C->sub_00021710((float)sqrt(dx * dx + dy * dy + dz * dz));
     }
     return 0.0f;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00021570 (0x00021570, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00021570.cpp --va 0x00021570 --bin xb --match 'sub_00021570'
+// bin: xb
+// va: 0x00021570
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_0042E3F0 (PC 0x0042E3F0), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: A script type setter: with no value it returns the constant at 0x0039D584; otherwise it goes on to 0x00021390 with the value plus 100.
+// how: twin
+// unit: byte twin of xb 0x00021570 (xb_00021570): its verified C++ with the addresses renamed (portal/scripts/port_twins.py)
+
+extern "C" const float DAT_0039D584;
+extern "C" float __stdcall sub_00021390(int a1);
+
+float __stdcall sub_00021570(int a1)
+{
+    if (!a1) {
+        return DAT_0039D584;
+    }
+    a1 += 100;
+    return sub_00021390(a1);
 }
 
 // ============================================================================
@@ -7906,6 +8378,43 @@ unsigned char Class_00025760::sub_00025760()
 #pragma optimize("", on)
 
 // ============================================================================
+// [VERIFIED] sub_00025AD0 (0x00025AD0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00025AD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00025AD0 (0x00025AD0, 36 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+int __cdecl sub_00025AD0(int a1, int a2, int a3)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a1;
+    r_edx = a2;
+    r_ecx = *(int*)r_eax;
+    r_edx = *(int*)r_edx;
+    r_eax = a3;
+    if (r_ecx >= r_edx) {
+        if (r_ecx > *(int*)r_eax) goto L_1B;
+        r_eax = r_ecx;
+        return r_eax;
+    }
+L_1B:
+    r_eax = *(int*)r_eax;
+    if (r_ecx > r_eax) {
+        return r_eax;
+    }
+    r_eax = r_edx;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000266B0 (0x000266B0, 32 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -8768,6 +9277,33 @@ Class_00027720* Class_00027720::sub_00027720(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00028860 (0x00028860, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00028860
+// tool: Claude Haiku
+
+extern "C" char DAT_0039F29C[];
+extern "C" void __cdecl sub_00027770(int a1, void* p, int a2, int a3, int a4);
+
+struct Obj_00028860
+{
+    void* vptr;
+    int a;
+    int b;
+};
+
+extern "C" void __cdecl sub_00028860(int a1, int a2, int a3, int a4, int a5)
+{
+    Obj_00028860 L;
+    L.vptr = (void*)DAT_0039F29C;
+    L.a = a2;
+    L.b = a3;
+    sub_00027770(a1, &L, -1, a4, a5);
+}
+
+// ============================================================================
 // [VERIFIED] sub_000288D0 (0x000288D0, 65 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -9477,6 +10013,74 @@ void Class_00029F90::sub_00029F90()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0002A040 (0x0002A040, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002A040
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0002A040 (0x0002A040, 43 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_000121C0(int, int);
+
+class Class_0002A040
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+    virtual void vfunc_24();
+    virtual void vfunc_25();
+    virtual void vfunc_26();
+    virtual void vfunc_27();
+    virtual void vfunc_28();
+    virtual void vfunc_29();
+    virtual void vfunc_30();
+    virtual void vfunc_31();
+    virtual void vfunc_32();
+    virtual void vfunc_33();
+    virtual void vfunc_34();
+    virtual void vfunc_35();
+    virtual void vfunc_36();
+    virtual void vfunc_37();
+    virtual void vfunc_38();
+    virtual void vfunc_39();
+    virtual int vfunc_40();
+    void sub_0002A040(int a1);
+};
+
+void Class_0002A040::sub_0002A040(int a1)
+{
+    if (vfunc_40()) {
+        sub_000121C0(vfunc_40(), a1);
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_0002A140 (0x0002A140, 30 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Returns a copy of the three-number vector at +0x74.
@@ -9541,6 +10145,74 @@ public:
 int Class_0002A170::sub_0002A170()
 {
     return m_Field90;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002A180 = GameSimObject::FadeIn (0x0002A180, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002A180
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// GameSimObject::FadeIn (0x0002A180, 43 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl sub_000485A0(int, int);
+
+class GameSimObject
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+    virtual void vfunc_24();
+    virtual void vfunc_25();
+    virtual void vfunc_26();
+    virtual void vfunc_27();
+    virtual void vfunc_28();
+    virtual void vfunc_29();
+    virtual void vfunc_30();
+    virtual void vfunc_31();
+    virtual void vfunc_32();
+    virtual void vfunc_33();
+    virtual void vfunc_34();
+    virtual void vfunc_35();
+    virtual void vfunc_36();
+    virtual void vfunc_37();
+    virtual void vfunc_38();
+    virtual void vfunc_39(int);
+    virtual int vfunc_39();
+    void FadeIn(int a1);
+};
+
+void GameSimObject::FadeIn(int a1)
+{
+    if (vfunc_39()) {
+        sub_000485A0(vfunc_39(), a1);
+    }
 }
 
 // ============================================================================
@@ -10500,6 +11172,70 @@ void __cdecl sub_0002C810(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0002C8A0 (0x0002C8A0, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002C8A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0002C8A0 (0x0002C8A0, 51 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+    virtual void vfunc_24();
+    virtual void vfunc_25();
+    virtual void vfunc_26();
+    virtual void vfunc_27();
+    virtual void vfunc_28();
+    virtual void vfunc_29();
+    virtual void vfunc_30(int);
+};
+
+extern "C" int DAT_004740DC;
+
+void __cdecl sub_0002C8A0(int a1, int a2)
+{
+    int r_edi;
+    unsigned short t1;
+
+    t1 = *(unsigned short*)a2;
+    if (*(unsigned short*)a2 != 65535) {
+        r_edi = a1;
+        do {
+            ((Object*)*(int*)(DAT_004740DC + (((unsigned short)t1) * 8)))->vfunc_30(r_edi);
+            t1 = *(unsigned short*)a2;
+        } while (t1 != 65535);
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_0002C8E0 (0x0002C8E0, 34 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -10529,6 +11265,26 @@ extern "C" int __cdecl sub_0002C8E0(int a4, int a8)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0002C910 (0x0002C910, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002C910
+// tool: Claude Haiku
+
+extern "C" int DAT_004740DC;
+extern "C" char DAT_004740E8[];
+
+int __cdecl sub_0002C910(int a1, int a2)
+{
+    unsigned int t = ((unsigned short*)a2)[a1];
+    if (t != 0xffff) {
+        return DAT_004740DC + t * 8 + 4;
+    }
+    return (int)DAT_004740E8;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0002C9E0 (0x0002C9E0, 30 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -10549,6 +11305,42 @@ int __cdecl sub_0002C9E0(int a1)
     }
     *(int*)a1 = 0;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002CA00 (0x0002CA00, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002CA00
+// tool: Claude Haiku
+
+void __cdecl sub_0002CA00(int a1, unsigned char* a2, unsigned short* arr, unsigned short n)
+{
+    int cnt = n;
+    for (int i = 0; i < cnt; i++) {
+        if (arr[i] == 0xffff) {
+            unsigned short v = *(unsigned short*)(a2 + 0x10);
+            arr[i] = (unsigned short)(v & 0x3fff);
+            return;
+        }
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002CA90 (0x0002CA90, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002CA90
+// tool: GLM
+
+unsigned char sub_0002CA90(void* a1, unsigned short* a2, unsigned short a3) {
+    unsigned short v = ((unsigned short*)a1)[8] & 0x3fff;
+    for (int i = 0; i < a3; i++) {
+        if (a2[i] == v) return 1;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -12138,6 +12930,33 @@ int Class_0002E680::sub_0002E680()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0002E7C0 (0x0002E7C0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002E7C0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Registers 3 fields of a class with the script system (sub_0006FAF0), e.g. names and types of its properties.
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_0039FF44[];
+extern "C" char DAT_0039FF54[];
+extern "C" char DAT_0039FF64[];
+extern "C" char DAT_0041C040[];
+extern "C" char DAT_00474730[];
+extern "C" char DAT_00474731[];
+extern "C" void __cdecl sub_0006FAF0(int, int, int);
+
+void __cdecl sub_0002E7C0(void)
+{
+    sub_0006FAF0((int)DAT_0039FF64, 4, (int)DAT_00474730);
+    sub_0006FAF0((int)DAT_0039FF54, 4, (int)DAT_0041C040);
+    sub_0006FAF0((int)DAT_0039FF44, 4, (int)DAT_00474731);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0002E870 (0x0002E870, 180 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -12997,6 +13816,117 @@ L_21:
 }
 
 // ============================================================================
+// [VERIFIED] sub_0002F500 (0x0002F500, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002F500
+// tool: Claude Haiku
+
+class Class_0002F500
+{
+public:
+    bool sub_0002F500(int* pidx);
+    char m_pad00[0x1C];
+    char* m_Field1C; // +0x1C
+    char* m_Field20; // +0x20
+    char m_pad24[0x6];
+    unsigned short m_Field2A; // +0x2A
+};
+
+bool Class_0002F500::sub_0002F500(int* pidx)
+{
+    int idx = *pidx;
+    if (idx < 0 || idx >= (int)m_Field2A) {
+        return false;
+    }
+    unsigned short key = *(unsigned short*)(m_Field20 + idx * 16 + 4);
+    unsigned char f = (unsigned char)(m_Field1C[key * 4 + 3] & 0x7f);
+    return f != 0x7f;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002F540 (0x0002F540, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002F540
+// tool: Claude Haiku
+
+class Class_0002F540
+{
+public:
+    char m_pad00[0x20];
+    char* m_Field20;
+    char m_pad24[0x2A - 0x24];
+    unsigned short m_Field2A;
+
+    int sub_0002F540(short a1);
+};
+
+int Class_0002F540::sub_0002F540(short a1)
+{
+    int n = m_Field2A;
+    int i = 0;
+    if (n > 0) {
+        char* p = m_Field20 + 6;
+        do {
+            if (*(short*)(p - 2) == a1) {
+                return i;
+            }
+            if (*(short*)p == a1) {
+                return i;
+            }
+            i++;
+            p += 0x10;
+        } while (i < n);
+    }
+    return -1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002F570 (0x0002F570, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002F570
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0002F570 (0x0002F570, 55 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_0002F570
+{
+public:
+    int sub_0002F570(int a1);
+    char m_pad00[0x20];
+    int m_Field20; // +0x20
+};
+
+int Class_0002F570::sub_0002F570(int a1)
+{
+    int r_eax, r_edx;
+
+    r_edx = (unsigned char)a1;
+    r_eax = 0;
+    r_edx <<= 3;
+    if (*(short*)(m_Field20 + (r_edx * 2) + 8) >= 0) {
+        r_eax = 1;
+    }
+    if (*(short*)(m_Field20 + (r_edx * 2) + 10) >= 0) {
+        r_eax += 1;
+    }
+    if (*(short*)(m_Field20 + (r_edx * 2) + 12) >= 0) {
+        r_eax += 1;
+    }
+    if (*(short*)(m_Field20 + (r_edx * 2) + 14) >= 0) {
+        r_eax += 1;
+    }
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0002F6A0 (0x0002F6A0, 34 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -13058,6 +13988,41 @@ extern "C" bool __fastcall sub_0002F780(char* value, int unused, int value2, int
         return (bool)true;
     }
     return (bool)false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0002F810 (0x0002F810, 86 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0002F810
+// tool: Claude Haiku
+
+struct Rec_0002F810 { char m_pad00[6]; unsigned char m_Field06; unsigned char m_Field07; };
+
+class Class_0002F810 {
+public:
+    char m_pad00[0x1c];
+    unsigned char* m_Field1C;
+    char m_pad20[0x10];
+    Rec_0002F810* m_Field30;
+    void sub_0002F810(unsigned short a1, int a2);
+};
+
+void Class_0002F810::sub_0002F810(unsigned short a1, int a2)
+{
+    unsigned int t = m_Field1C[a1 * 4 + 3] & 0x7f;
+    Rec_0002F810* r = (Rec_0002F810*)((char*)m_Field30 + t * 8);
+    unsigned char al = r->m_Field06;
+    if ((al & 0x30) != 0x30) {
+        if ((int)(al & 3) == a2) {
+            r->m_Field07 = r->m_Field07 | 3;
+            r->m_Field06 = al | 0x30;
+            return;
+        }
+    }
+    r->m_Field07 = r->m_Field07 | 0x0c;
+    r->m_Field06 = al | 0xc0;
 }
 
 // ============================================================================
@@ -13362,6 +14327,74 @@ extern "C" void __fastcall sub_00030090(char* value, int unused, int value2, int
 }
 
 // ============================================================================
+// [VERIFIED] sub_000302C0 (0x000302C0, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000302C0
+// tool: Claude Haiku
+
+class Class_000302C0
+{
+public:
+    void sub_000302C0(unsigned short a1);
+    char m_pad00[0x14];
+    unsigned int* m_Field14; // +0x14
+};
+
+void Class_000302C0::sub_000302C0(unsigned short a1)
+{
+    m_Field14[(a1 >> 5) + 1] |= 1u << (a1 & 31);
+}
+
+// ============================================================================
+// [VERIFIED] sub_000302F0 (0x000302F0, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000302F0
+// tool: Claude Haiku
+
+class Class_000302F0
+{
+public:
+    void sub_000302F0(unsigned short a1);
+    char m_pad00[0x14];
+    int* m_Field14; // +0x14
+};
+
+void Class_000302F0::sub_000302F0(unsigned short a1)
+{
+    int* base = m_Field14;
+    int* p = base + (a1 >> 5) + 1;
+    *p = *p & ~(1 << (a1 & 31));
+}
+
+// ============================================================================
+// [VERIFIED] sub_00030320 (0x00030320, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00030320
+// tool: Claude Haiku
+
+class Class30320
+{
+public:
+    int sub_00030320(unsigned short idx);
+    char m_pad00[0x14];
+    unsigned int* m_Field14;
+};
+
+int Class30320::sub_00030320(unsigned short idx)
+{
+    unsigned int* p = m_Field14;
+    unsigned int bit = (unsigned int)idx;
+    unsigned int word = p[(bit >> 5) + 1];
+    return (word & (1u << (bit & 31))) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000304E0 (0x000304E0, 15 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -13383,6 +14416,42 @@ Class_000304E0* Class_000304E0::sub_000304E0()
     m_Field04 = 0;
     m_Field00 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000304F0 (0x000304F0, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000304F0
+// tool: Claude Haiku
+
+struct Ret_000304F0
+{
+    int a;
+    int b;
+    int c;
+};
+
+class Helper_0002FFB0
+{
+public:
+    void sub_0002FFB0(unsigned short a1, Ret_000304F0* out);
+};
+
+class Class_000304F0
+{
+public:
+    Ret_000304F0 sub_000304F0();
+    unsigned short m_Field00; // +0x00
+    int m_Field04;            // +0x04
+};
+
+Ret_000304F0 Class_000304F0::sub_000304F0()
+{
+    Ret_000304F0 L;
+    ((Helper_0002FFB0*)m_Field04)->sub_0002FFB0(m_Field00, &L);
+    return L;
 }
 
 // ============================================================================
@@ -13899,6 +14968,42 @@ int Class_00034A90::sub_00034A90(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00034DB0 (0x00034DB0, 95 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00034DB0.cpp --va 0x00034DB0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00034DB0
+// tool: Claude Haiku
+
+struct T34DB0 { int a, b, c; };
+
+class C34DB0 {
+public:
+    C34DB0* sub_00034DB0(T34DB0* a1, int a2, short a3, T34DB0* a4, float a5, unsigned char a6);
+    int m_00;
+    T34DB0 m_04;
+    short m_10;
+    unsigned char m_12;
+    char m_13;
+    T34DB0 m_14;
+    float m_20;
+    unsigned char m_24;
+};
+
+C34DB0* C34DB0::sub_00034DB0(T34DB0* a1, int a2, short a3, T34DB0* a4, float a5, unsigned char a6)
+{
+    m_00 = a2;
+    m_04 = *a1;
+    m_12 = (unsigned char)(m_12 & 0xfe);
+    m_10 = a3;
+    m_14 = *a4;
+    m_20 = a5;
+    m_24 = a6;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00034F40 (0x00034F40, 27 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -14311,6 +15416,40 @@ unsigned int ChunkFile::sub_0003AEF0()
     unsigned int value;
     stream->sub_00240570(&value, 1, 4, 1);
     return value;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0003AF10 (0x0003AF10, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0003AF10.cpp --va 0x0003AF10 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0003AF10
+// tool: Claude Haiku
+
+class Class_0003AF10
+{
+public:
+    void sub_0003AF10(float a1, float a2, float a3, float a4, bool a5);
+    char m_pad00[0x18];
+    volatile bool m_Field18; // +0x18
+    char m_pad19[0x3];
+    volatile float m_Field1C; // +0x1C
+    volatile float m_Field20; // +0x20
+    volatile float m_Field24; // +0x24
+    volatile float m_Field28; // +0x28
+    char m_pad2C[0x24B];
+    volatile bool m_Field277; // +0x277
+};
+
+void Class_0003AF10::sub_0003AF10(float a1, float a2, float a3, float a4, bool a5)
+{
+    m_Field1C = a4;
+    m_Field18 = true;
+    m_Field277 = a5;
+    m_Field20 = a1;
+    m_Field24 = a2;
+    m_Field28 = a3;
 }
 
 // ============================================================================
@@ -19951,6 +21090,28 @@ extern "C" int __cdecl sub_000481E0(int value, int value2, int value3, int value
 }
 
 // ============================================================================
+// [VERIFIED] sub_00048260 (0x00048260, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00048260
+// tool: Claude Haiku
+
+struct Block32
+{
+    int v[8];
+};
+
+extern "C" char* DAT_00475768;
+
+extern "C" void* __cdecl sub_00048260(void* a1)
+{
+    char* p = *(char**)(DAT_00475768 + 0x1c);
+    *(Block32*)a1 = *(Block32*)(p + 0xac);
+    return a1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000482C0 (0x000482C0, 38 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -20094,6 +21255,32 @@ extern "C" bool DAT_00475648;
 bool __cdecl sub_00048370(void)
 {
     return DAT_00475648;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00048380 (0x00048380, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00048380
+// tool: Claude Haiku
+
+extern "C" char DAT_00475768[];
+extern "C" char DAT_0041CA78[];
+
+struct S48380 { int d[7]; };
+
+struct Callee48380
+{
+    void sub_0003E850(S48380 s);
+};
+
+void __cdecl sub_00048380(S48380 s)
+{
+    *(S48380*)DAT_0041CA78 = s;
+    int obj = *(int*)DAT_00475768;
+    Callee48380* c = (Callee48380*)(*(int*)(obj + 0x10));
+    c->sub_0003E850(s);
 }
 
 // ============================================================================
@@ -20354,6 +21541,58 @@ int __cdecl sub_00048600(int a1, int a2)
     }
 L_21:
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00048630 (0x00048630, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00048630.cpp --va 0x00048630 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00048630
+// tool: x86-msvc71-r001 (our fine-tuned local model); readability pass by Claude Haiku (same bytes)
+
+// what:
+
+extern "C" float DAT_0039D664;
+
+struct Unk_00048630 {
+    char pad_00[4]; /* off 0x0 */
+    void *unk04;    /* off 0x4 */
+    int unk08;      /* off 0x8 */
+};
+
+struct Unk_00048630_2 {
+    char pad_00[0x64]; /* off 0x0 */
+    int unk64;         /* off 0x64 */
+    char pad_68[4];    /* off 0x68 */
+    float unk6C;       /* off 0x6C */
+    float unk70;       /* off 0x70 */
+    char pad_74[0xC];  /* off 0x74 */
+    int unk80;         /* off 0x80 */
+};
+
+bool __cdecl sub_00048630(int arg0) {
+    Unk_00048630 *ptr;
+    Unk_00048630_2 *obj;
+
+    if (arg0) {
+        ptr = (Unk_00048630 *)arg0;
+        obj = (Unk_00048630_2 *)ptr->unk04;
+        if (!obj)
+            goto L_3F;
+        if (obj->unk64 != ptr->unk08)
+            goto L_3F;
+        if (obj->unk80 & 4) {
+            if (obj->unk6C >= DAT_0039D664)
+                goto L_3F;
+        }
+        if (obj->unk70 >= DAT_0039D664)
+            goto L_3F;
+        return false;
+    }
+L_3F:
+    return true;
 }
 
 // ============================================================================
@@ -21280,6 +22519,32 @@ void __cdecl sub_000493E0(int a1)
     ((Object*)(int)(&local_4))->sub_00026EC0(((Object*)DAT_00475768)->sub_0004C2C0(11));
     ((Object*)DAT_00475764)->sub_00045F90(a1);
     ((Object*)(int)(&local_4))->sub_00026EE0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00049420 (0x00049420, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00049420
+// tool: Claude Haiku
+
+extern "C" int DAT_00475764;
+
+struct S64_00045FB0
+{
+    int v[16];
+};
+
+class Obj_00045FB0
+{
+public:
+    void sub_00045FB0(int a1, S64_00045FB0 s);
+};
+
+extern "C" void __cdecl sub_00049420(int a1, S64_00045FB0 s)
+{
+    ((Obj_00045FB0*)DAT_00475764)->sub_00045FB0(a1, s);
 }
 
 // ============================================================================
@@ -22596,6 +23861,46 @@ public:
 bool Class_0004C360::sub_0004C360()
 {
     return m_Field40;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0004C370 (0x0004C370, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0004C370
+// tool: Claude Haiku
+
+struct Obj_00255720_0004C370 { void sub_00255720(); };
+
+struct Iface_0004C370 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5(void* p);
+};
+
+extern "C" void sub_0003E9A0(void* p);
+extern "C" Iface_0004C370* DAT_00492EFC;
+
+struct Class_0004C370 {
+    char m_pad00[0x41];
+    unsigned char m_Field41;
+    void sub_0004C370(unsigned char a1);
+};
+
+void Class_0004C370::sub_0004C370(unsigned char a1) {
+    unsigned char cur = m_Field41;
+    if (cur == a1) {
+        return;
+    }
+    m_Field41 = a1;
+    char buf[0x34];
+    ((Obj_00255720_0004C370*)buf)->sub_00255720();
+    sub_0003E9A0(buf);
+    DAT_00492EFC->v5(buf);
 }
 
 // ============================================================================
@@ -24569,6 +25874,30 @@ void DrawableContainer::sub_00052450(float value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000533D0 (0x000533D0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000533D0
+// tool: Claude Haiku
+
+struct Obj533
+{
+    void sub_00051710(int a, int b);
+};
+
+void __fastcall sub_000533D0(char* self, int unused, int* a1, int a2)
+{
+    int x = *a1;
+    if (x >= 0) {
+        char* e = *(char**)(self + 0x84);
+        char* o = *(char**)(e + 0x44);
+        ((Obj533*)(*(int*)o))->sub_00051710(x, a2);
+        *a1 = -1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00053400 (0x00053400, 16 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Dereferences the pointer chain at +0x84 -> +0x44 -> +0x00 and calls sub_00051780 with the argument.
@@ -24725,6 +26054,38 @@ extern "C" int __stdcall sub_00058900(int);
 void __cdecl sub_00054690(void)
 {
     ((Object*)*(int*)*(int*)(sub_00058900(0) + 68))->sub_00053E50();
+}
+
+// ============================================================================
+// [VERIFIED] sub_000546B0 (0x000546B0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000546B0
+// tool: Claude Haiku
+
+extern "C" char DAT_004BC1E4[];
+extern "C" void* __stdcall sub_00058900(int);
+
+class Helper_002419F0
+{
+public:
+    void sub_002419F0(int a1);
+};
+
+class Helper_002419B0
+{
+public:
+    void sub_002419B0(int a1);
+};
+
+extern "C" void __stdcall sub_000546B0(int a1)
+{
+    char* p = (char*)sub_00058900(0);
+    char* q = *(char**)(p + 0x44);
+    char* v = *(char**)(*(char**)q + 0x78);
+    ((Helper_002419F0*)(v + 4))->sub_002419F0(a1);
+    ((Helper_002419B0*)DAT_004BC1E4)->sub_002419B0(a1);
 }
 
 // ============================================================================
@@ -25814,6 +27175,48 @@ void Class_00058390::sub_00058390(float a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000583D0 (0x000583D0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000583D0.cpp --va 0x000583D0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000583D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_000583D0 (0x000583D0, 53 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000583D0
+{
+public:
+    void sub_000583D0(float a1, float a2);
+    char m_pad00[0x68];
+    float m_Field68; // +0x68
+    float m_Field6C; // +0x6C
+    char m_pad70[0x4];
+    float m_Field74; // +0x74
+    char m_pad78[0x8];
+    unsigned char m_Field80; // +0x80
+};
+
+void Class_000583D0::sub_000583D0(float a1, float a2)
+{
+    float t1;
+    unsigned char t2;
+
+    t1 = m_Field6C;
+    if (m_Field6C > a2) {
+        t2 = m_Field80 & 251;
+        m_Field80 = (unsigned char)(m_Field80 & 251);
+        m_Field74 = a2;
+        m_Field68 = (t1 - a2) * a1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00058410 (0x00058410, 50 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -26069,6 +27472,35 @@ public:
 int Class_00058920::sub_00058920()
 {
     return m_End - m_Begin;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00058990 (0x00058990, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00058990.cpp --va 0x00058990 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00058990
+// tool: Claude Haiku
+
+extern "C" float __stdcall sub_000586A0(int);
+
+class Class_00058990
+{
+public:
+    void sub_00058990(char* a1);
+    char m_pad00[0x78];
+    float m_Field78; // +0x78
+    char m_pad7C[0x4];
+    unsigned char m_Field80; // +0x80
+};
+
+void Class_00058990::sub_00058990(char* a1)
+{
+    m_Field78 = *(float*)(a1 + 8) + m_Field78;
+    if (m_Field80 & 2) {
+        sub_000586A0(*(int*)(a1 + 12));
+    }
 }
 
 // ============================================================================
@@ -26620,6 +28052,37 @@ void Class_0005C790::sub_0005C790()
     vfunc_08(1);
     sub_00058660(0);
     sub_00058350(0x437A0000);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0005C7C0 (0x0005C7C0, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0005C7C0
+// tool: Claude Haiku
+
+class Class_0005C7C0
+{
+public:
+    void sub_0005C7C0(bool a1);
+    char m_pad00[0x80];
+    unsigned char m_Field80; // +0x80
+    char m_pad81[0xF];
+    bool m_Field90; // +0x90
+    bool m_Field91; // +0x91
+};
+
+void Class_0005C7C0::sub_0005C7C0(bool a1)
+{
+    m_Field90 = a1;
+    if (a1) {
+        if (m_Field91) {
+            m_Field80 = (unsigned char)(m_Field80 & 0xFD);
+            return;
+        }
+        m_Field80 = (unsigned char)(m_Field80 | 2);
+    }
 }
 
 // ============================================================================
@@ -28354,6 +29817,30 @@ int __cdecl sub_000615C0(short index)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000615E0 (0x000615E0, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000615E0
+// tool: GLM
+
+extern "C" char DAT_00475EC8[];
+extern "C" char DAT_004762C8[];
+
+extern "C" short sub_000615E0(int v)
+{
+    int i = 0;
+    int* p = (int*)DAT_00475EC8;
+    do {
+        if (v == *p)
+            return i;
+        i++;
+        p++;
+    } while ((unsigned)p < (unsigned)(int*)DAT_004762C8);
+    return -1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00061630 (0x00061630, 3 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Always returns 0.
@@ -28367,6 +29854,34 @@ int __cdecl sub_000615C0(short index)
 int __cdecl sub_00061630(void)
 {
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00061760 (0x00061760, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00061760
+// tool: Claude Haiku
+
+struct ObjV61
+{
+    virtual void f0() = 0;
+    virtual void f1() = 0;
+};
+
+extern "C" unsigned short DAT_0041DECC;
+extern "C" int DAT_00475EC8[];
+
+void __cdecl sub_00061760(short a1)
+{
+    if (a1 >= 0 && a1 < (short)DAT_0041DECC) {
+        int obj = DAT_00475EC8[a1];
+        if (obj) {
+            ((ObjV61*)obj)->f1();
+            DAT_00475EC8[a1] = 0;
+        }
+    }
 }
 
 // ============================================================================
@@ -28442,6 +29957,31 @@ void Class_00061980::sub_00061980(bool a1)
     }
 L_2E:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000619C0 (0x000619C0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000619C0
+// tool: GLM
+
+class C619C0
+{
+public:
+    char d[255];
+    C619C0* sub_000619C0(const C619C0* src);
+};
+
+C619C0* C619C0::sub_000619C0(const C619C0* src)
+{
+    if (src)
+    {
+        *this = *src;
+        return this;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -28965,6 +30505,47 @@ void Class_00063250::sub_00063250()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00063260 (0x00063260, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00063260
+// tool: Claude Haiku
+
+extern "C" void* __stdcall sub_000618E0(int a, int b, int c);
+
+class VO63260 {
+public:
+  virtual void f0();
+  virtual void f1();
+};
+
+class O63260 : public VO63260 {
+public:
+  char m_04[0x45 - 4];
+  unsigned char m_45;
+  void sub_00061980(int a);
+  void sub_00061D60();
+};
+
+class X63260 {
+public:
+  O63260* sub_00062050();
+};
+
+extern "C" void __cdecl sub_00063260(int a) {
+  X63260* x = (X63260*)sub_000618E0(0xffff, 0, 6);
+  O63260* o = x->sub_00062050();
+  if (o != 0) {
+    o->f0();
+    o->m_45 = 0xff;
+    o->sub_00061980(a);
+    o->sub_00061D60();
+    o->f1();
+  }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00063620 (0x00063620, 104 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Checks and advances the state of one 180-byte slot in a global table, returning true only when it is in state 3.
@@ -29104,6 +30685,27 @@ extern "C" void __cdecl sub_00063980(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00063A00 (0x00063A00, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00063A00
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_000273D0(int);
+extern "C" int __cdecl sub_000616E0(int, int, int);
+
+int __cdecl sub_00063A00(int a1, int a2, int a3)
+{
+    int r = 0;
+    if ((short)a1 >= 0) {
+        int t = sub_000273D0(a2);
+        r = sub_000616E0(a1, t, a3);
+    }
+    return r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00063A30 (0x00063A30, 36 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -29137,6 +30739,39 @@ void __cdecl sub_00063BA0(int a1, int a2)
 {
     a2 = sub_00061610(a2);
     sub_00063A60(a1, a2);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00063BC0 (0x00063BC0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00063BC0
+// tool: Claude Haiku
+
+extern "C" int DAT_0041E0B0;
+extern "C" int DAT_0041E0B4;
+
+char* __cdecl sub_000925B0(char* s, int n);
+
+class LoadPackage {
+public:
+    void ReloadPackage();
+};
+
+void __cdecl sub_00063BC0(char* s)
+{
+    if (s == 0) return;
+    if (s[0] == 0) return;
+    char* r = sub_000925B0(s, 4);
+    if (r == 0) return;
+    char* p = *(char**)(r + 4);
+    if (p == 0) return;
+    char* q = p - 0x40;
+    if (q == 0) return;
+    DAT_0041E0B0 = (int)q;
+    DAT_0041E0B4 = 1;
+    ((LoadPackage*)q)->ReloadPackage();
 }
 
 // ============================================================================
@@ -29335,6 +30970,50 @@ void __cdecl sub_00064510(void)
     }
 L_41:
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000648D0 (0x000648D0, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000648D0
+// tool: Claude Haiku
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual int vfunc_19(int);
+};
+
+extern "C" unsigned short DAT_0041E008;
+extern "C" int DAT_00476320;
+extern "C" void __fastcall sub_00064690(int);
+
+void __cdecl sub_000648D0(unsigned short a1)
+{
+    if (DAT_0041E008 & (1 << a1)) {
+        int t = ((Object*)DAT_00476320)->vfunc_19(a1);
+        if (t) return sub_00064690(t);
+    }
 }
 
 // ============================================================================
@@ -30499,6 +32178,37 @@ void Class_00066A00::sub_00066A00()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00066A30 (0x00066A30, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00066A30
+// tool: Claude Haiku
+
+struct Elem_00066A30 {
+    void sub_002CE560();
+};
+
+class Obj_00066A30 {
+public:
+    char* m_00;
+    char* m_04;
+    void sub_00066A30();
+};
+
+void Obj_00066A30::sub_00066A30() {
+    char* p = m_00;
+    char* end = m_04;
+    if (p != end) {
+        do {
+            ((Elem_00066A30*)p)->sub_002CE560();
+            p += 12;
+        } while (p != end);
+    }
+    m_04 = m_00;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00066AD0 (0x00066AD0, 74 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -31201,6 +32911,64 @@ void __cdecl sub_000670D0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000671C0 (0x000671C0, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000671C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A2170[];
+
+extern "C" void* sub_000631A0(int a);
+
+struct Tmp_000671C0 { unsigned vptr; };
+
+struct R_000671C0 {
+    virtual void d0();
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual int s4(Tmp_000671C0* t, int a);
+};
+
+extern "C" int sub_000671C0(int a1, int a2)
+{
+    int esi = 0;
+    R_000671C0* r = (R_000671C0*)sub_000631A0(a2);
+    if (r != 0) {
+        Tmp_000671C0 t;
+        t.vptr = (unsigned)DAT_003A2170;
+        esi = r->s4(&t, a1);
+    }
+    return esi;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00067630 (0x00067630, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00067630
+// tool: Claude Haiku
+
+extern "C" short DAT_0041E840;
+extern "C" int DAT_00476420[];
+extern "C" unsigned char DAT_00476A38;
+extern "C" int __cdecl sub_000CBA20(int);
+
+void __cdecl sub_00067630(int a1)
+{
+    short n = (short)(DAT_0041E840 + 1);
+    DAT_0041E840 = n;
+    if (n < 3) {
+        int r = sub_000CBA20(a1);
+        DAT_00476420[DAT_0041E840] = r;
+        DAT_00476A38 = 1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00067670 (0x00067670, 8 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -31458,6 +33226,46 @@ bool __cdecl sub_00068430(int a1, int a2)
     r_eax = 0;
     return r_eax;
 L_29:
+    r_eax = 1;
+    return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00068460 (0x00068460, 60 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00068460
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00068460 (0x00068460, 60 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00476A44;
+extern "C" int DAT_00476A48;
+extern "C" bool __cdecl sub_00068430(int, int);
+
+bool __cdecl sub_00068460(int a1)
+{
+    int r_eax, r_edx, t1;
+
+    r_eax = *(int*)DAT_00476A48;
+    r_edx = *(int*)(DAT_00476A48 + 4);
+    if (r_eax != r_edx) {
+        do {
+            t1 = *(int*)r_eax;
+            if (*(int*)*(int*)r_eax == a1) {
+                if (!(*(unsigned char*)(t1 + 16) & 2)) goto L_38;
+            }
+            r_eax += 4;
+        } while (r_eax != r_edx);
+    }
+    r_eax = DAT_00476A44;
+    return sub_00068430(r_eax, a1);
+L_38:
     r_eax = 1;
     return r_eax;
 }
@@ -32273,6 +34081,36 @@ Class_0006BB00* Class_0006BB00::sub_0006BB00()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0006BC60 (0x0006BC60, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006BC60
+// tool: Claude Haiku
+
+extern "C" int DAT_004795B4;
+extern "C" void __fastcall sub_0006BB80(int);
+
+void __fastcall sub_0006BC60(int obj)
+{
+    int* link = &DAT_004795B4;
+    if (DAT_004795B4 == 0) {
+        return;
+    }
+    do {
+        int cur = *link;
+        if (cur == obj) {
+            *link = *(int*)(obj + 0x30);
+            if (*(int*)(obj + 0x24)) {
+                sub_0006BB80(obj);
+            }
+            return;
+        }
+        link = (int*)(cur + 0x30);
+    } while (*link != 0);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0006BC90 (0x0006BC90, 4 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Adds one to the counter at offset 0x1C (e.g. a reference count).
@@ -32333,6 +34171,31 @@ extern "C" int __fastcall sub_0006BCA0(char* value, int unused, float x)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0006BD50 (0x0006BD50, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006BD50
+// tool: Claude Haiku
+
+class Node_0006BD50
+{
+public:
+    void sub_0006BD50(int a1);
+    char m_pad00[0x4];
+    Node_0006BD50* m_Next; // +0x04
+};
+
+void Node_0006BD50::sub_0006BD50(int a1)
+{
+    Node_0006BD50* n = this;
+    while (n->m_Next) {
+        n = n->m_Next;
+    }
+    n->m_Next = (Node_0006BD50*)a1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0006DCA0 (0x0006DCA0, 39 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -32358,6 +34221,97 @@ void __cdecl sub_0006DCA0(void)
         sub_00027600(t1);
     }
     DAT_004795AC = 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0006DCD0 (0x0006DCD0, 72 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006DCD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0006DCD0 (0x0006DCD0, 72 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_0006BC60(void);
+extern "C" void __cdecl OperatorDelete(int);
+
+class Class_0006DCD0
+{
+public:
+    void sub_0006DCD0();
+    unsigned int m_Field00; // +0x00
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+    int m_Field0C; // +0x0C
+    int m_Field10; // +0x10
+    char m_pad14[0x4];
+    int m_Field18; // +0x18
+    char m_pad1C[0x10];
+    int m_Field2C; // +0x2C
+};
+
+void Class_0006DCD0::sub_0006DCD0()
+{
+    if (m_Field00 > 0) {
+        sub_0006BC60();
+    }
+    OperatorDelete(m_Field04);
+    OperatorDelete(m_Field08);
+    OperatorDelete(m_Field0C);
+    OperatorDelete(m_Field10);
+    OperatorDelete(m_Field18);
+    OperatorDelete(m_Field2C);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0006E0F0 (0x0006E0F0, 83 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006E0F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0006E0F0 (0x0006E0F0, 83 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_0006BC60(void);
+extern "C" void __cdecl OperatorDelete(int);
+
+class Class_0006E0F0
+{
+public:
+    void sub_0006E0F0();
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+    int m_Field0C; // +0x0C
+    int m_Field10; // +0x10
+    char m_pad14[0x4];
+    int m_Field18; // +0x18
+    int m_Field1C; // +0x1C
+    char m_pad20[0xC];
+    int m_Field2C; // +0x2C
+};
+
+void Class_0006E0F0::sub_0006E0F0()
+{
+    m_Field1C -= 1;
+    if (!m_Field1C) {
+        if ((unsigned int)m_Field00 > (unsigned int)0) {
+            sub_0006BC60();
+        }
+        OperatorDelete(m_Field04);
+        OperatorDelete(m_Field08);
+        OperatorDelete(m_Field0C);
+        OperatorDelete(m_Field10);
+        OperatorDelete(m_Field18);
+        OperatorDelete(m_Field2C);
+        OperatorDelete((int)this);
+    }
 }
 
 // ============================================================================
@@ -32828,6 +34782,40 @@ Made* __cdecl sub_0006F120(int value)
     }
     made->m_value = value;
     return made;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0006F170 (0x0006F170, 87 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006F170
+// tool: Claude Haiku
+
+extern "C" char DAT_004795AC[];
+extern "C" char DAT_003A24DC[];
+extern "C" char DAT_003A26E8[];
+extern "C" int sub_000758D0();
+extern "C" int sub_000758E0();
+
+struct Mgr_0006F170 {
+    void* sub_000745F0(int size);
+};
+
+void* sub_0006F170(int a1, unsigned char a2, int a3, int a4) {
+    int* o = (int*)((Mgr_0006F170*)*(void**)DAT_004795AC)->sub_000745F0(0x24);
+    if (o != 0) {
+        *(int*)o = (int)DAT_003A24DC;
+        o[1] = 0;
+        o[2] = sub_000758D0();
+        o[3] = sub_000758E0();
+        *(int*)o = (int)DAT_003A26E8;
+    }
+    o[4] = a1;
+    *(unsigned char*)((char*)o + 0x14) = a2;
+    o[6] = a4;
+    o[7] = a3;
+    return o;
 }
 
 // ============================================================================
@@ -33378,6 +35366,34 @@ bool __cdecl sub_0006FAF0(int a1, int a2, int a3)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0006FB10 = RegisterTypedFunction (0x0006FB10, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006FB10
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as RegisterScriptFunction (0x0006F7C0), which was matched first;
+// its addresses and names were swapped for this function's.
+// RegisterTypedFunction (0x0006FB10, 54 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl StringToKey(int, int);
+extern "C" int __cdecl GetGlobalNamespace(void);
+
+class Namespace
+{
+public:
+    void AddTypedCommand(int, int, int, int, int, int);
+};
+
+void __cdecl RegisterTypedFunction(int a1, int a2, int a3, int a4, int a5, int a6)
+{
+    ((Namespace*)GetGlobalNamespace())->AddTypedCommand(StringToKey(a1, 0), a2, a3, a4, a5, a6);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0006FB50 (0x0006FB50, 121 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Formats a line of text and runs it through a newly created script object, returning the result.
@@ -33438,6 +35454,28 @@ extern "C" int __cdecl sub_0006BAE0(int);
 int __cdecl sub_0006FDB0(int a1)
 {
     return sub_0006BAE0(a1) != 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0006FE50 = LookupNamespace (0x0006FE50, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0006FE50
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Looks up a namespace by name; a null name gives the global namespace.
+// LookupNamespace (0x0006FE50, 33 bytes)
+extern "C" void* __cdecl GetGlobalNamespace();
+extern "C" unsigned int __cdecl StringToKey(const char* name, int a2);
+extern "C" void* __cdecl FindOrCreateNamespace(unsigned int key);
+
+void* __cdecl LookupNamespace(const char* name)
+{
+    if (!name) {
+        return GetGlobalNamespace();
+    }
+    return FindOrCreateNamespace(StringToKey(name, 0));
 }
 
 // ============================================================================
@@ -33631,6 +35669,22 @@ extern "C" Object DAT_0047AAC0;
 void __cdecl sub_00070510(int a1)
 {
     DAT_0047AAC0.sub_00098B90(a1);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00070590 (0x00070590, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00070590
+// tool: GLM
+
+extern "C" int DAT_0047A0B8[];
+extern "C" void (__cdecl* DAT_00479EB8[])(int, int, int, int);
+
+extern "C" void __cdecl sub_00070590(int a1, int a2, int a3, int a4, int a5, int a6)
+{
+    DAT_00479EB8[a1](DAT_0047A0B8[a1] * a3 + a2, a4, a5, a6);
 }
 
 // ============================================================================
@@ -34296,6 +36350,73 @@ extern "C" int __fastcall sub_00071D20(char* value, int unused, int value2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00071D60 (0x00071D60, 85 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00071D60
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+
+class Node {
+public:
+    int m_00;
+    int m_04;
+    Node* m_08;
+    int m_0C;
+    int sub_00068DB0();
+};
+
+class Table {
+public:
+    int m_00;
+    char pad0[0x108 - 4];
+    Node* m_108;
+    void* sub_00071D60(int key, unsigned char* out);
+};
+
+void* Table::sub_00071D60(int key, unsigned char* out) {
+    int idx = (int)((unsigned)key >> 2) % m_00;
+    Node* b = (Node*)((char*)m_108 + idx * 16);
+    if (b != 0) {
+        do {
+            if (b->m_00 == key) {
+                if (out != 0) *out = 1;
+                return (void*)b->sub_00068DB0();
+            }
+            b = b->m_08;
+        } while (b != 0);
+    }
+    if (out != 0) *out = 0;
+    return DAT_0039D520;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00071DC0 (0x00071DC0, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00071DC0
+// tool: Claude Haiku
+
+extern "C" int DAT_0047B36C;
+extern "C" int DAT_0041F0CC;
+extern "C" char DAT_0047B368[];
+extern "C" char DAT_003A2A54[];
+extern "C" char DAT_003A2A3C[];
+extern "C" int __cdecl sub_00028810(int, int, int, int);
+extern "C" void __cdecl CreateMemoryPool(int, int, int, int, int, int, int, int);
+
+void __cdecl sub_00071DC0()
+{
+    int v = DAT_0047B36C;
+    int r = sub_00028810((int)DAT_003A2A54, v, 3, 8);
+    DAT_0041F0CC = r;
+    CreateMemoryPool((int)DAT_0047B368, 0x10, 0x1af7, 0, 3, (int)DAT_003A2A3C, 4, 0);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00071E00 (0x00071E00, 46 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -34385,6 +36506,34 @@ L_65:
     if (r_ebx < t4) goto L_11;
 L_71:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00072070 (0x00072070, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00072070
+// tool: Claude Haiku
+
+extern "C" int DAT_0041F0D4;
+extern "C" char DAT_0047B370[];
+
+class Class_00072070
+{
+public:
+    char* sub_00072070(int a1, int a2, int a3);
+};
+
+char* Class_00072070::sub_00072070(int a1, int a2, int a3)
+{
+    int idx = DAT_0041F0D4 + 1;
+    DAT_0041F0D4 = idx;
+    char* e = DAT_0047B370 + idx * 288;
+    *(int*)(e + 0x10C) = (int)this;
+    *(int*)(e + 0x110) = a1;
+    *(int*)(e + 0x114) = a2;
+    return e;
 }
 
 // ============================================================================
@@ -35028,6 +37177,38 @@ void __cdecl sub_00073800(int a1, int a2, int a3)
         return;
     }
     sub_0006F9C0((int)DAT_003A2DA0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00073830 (0x00073830, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00073830
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00073830 (0x00073830, 69 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_003A1BF8[];
+extern "C" int __cdecl GetReturnBuffer(int);
+extern "C" int __cdecl KeyToStxString(int);
+extern "C" int __cdecl sprintf(int, int, ...);
+
+int __cdecl sub_00073830(int a1)
+{
+    int r_esi, t1;
+
+    r_esi = GetReturnBuffer(256);
+    t1 = *(int*)a1;
+    if (!*(int*)a1) {
+        sprintf(r_esi, (int)DAT_0039D520);
+        return r_esi;
+    }
+    sprintf(r_esi, (int)DAT_003A1BF8, KeyToStxString(t1));
+    return r_esi;
 }
 
 // ============================================================================
@@ -35802,6 +37983,34 @@ extern "C" bool DAT_00480AD8;
 void __cdecl sub_000766C0(void)
 {
     DAT_00480AD8 = false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000767E0 = StringToKey (0x000767E0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000767E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as StringToKey (0x004355E0), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: Converts a name to its key, with a fallback for empty strings.
+
+extern "C" unsigned int __cdecl StxStringToKey(const char* name);
+extern "C" unsigned int __cdecl NameKey(const char* name, int a2);
+extern "C" unsigned int __cdecl NameKeyCaseSensitive(const char* name, int a2);
+
+unsigned int __cdecl StringToKey(const char* name, bool caseSensitive)
+{
+    unsigned int key = StxStringToKey(name);
+    if (key) {
+        return key;
+    }
+    if (caseSensitive) {
+        return NameKeyCaseSensitive(name, 0);
+    }
+    return NameKey(name, 0);
 }
 
 // ============================================================================
@@ -36707,6 +38916,25 @@ public:
 void Class_00077740::sub_00077740()
 {
     sub_002D16F0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00077750 (0x00077750, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00077750
+// tool: Claude Haiku
+
+struct V3_00077750 { float x; float y; float z; };
+
+extern "C" void __cdecl sub_002D16A0(V3_00077750* a, V3_00077750* b);
+
+void __cdecl sub_00077750(V3_00077750* a1, V3_00077750* a2)
+{
+    V3_00077750 x = *a1;
+    V3_00077750 y = *a2;
+    sub_002D16A0(&x, &y);
 }
 
 // ============================================================================
@@ -38518,6 +40746,83 @@ int Class_0007DF60::sub_0007DF60(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0007E010 (0x0007E010, 92 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0007E010
+// tool: Claude Haiku
+
+extern "C" char DAT_00480FF8[];
+extern "C" void sub_000782B0(int a, int b, int c, int d);
+
+struct Helper_0007E010 {
+    void sub_00082210(int a, int b, int c);
+};
+
+class Obj_0007E010 {
+public:
+    char m_00[0x2c];
+    void* m_2c;
+    int m_30;
+    int m_34;
+    int m_38;
+    float m_3c;
+    float m_40;
+};
+
+void sub_0007E010(Obj_0007E010* p) {
+    if (p == 0) {
+        return;
+    }
+    p->m_30 = 0;
+    p->m_34 = 0;
+    if (p != (Obj_0007E010*)DAT_00480FF8) {
+        ((Helper_0007E010*)p->m_2c)->sub_00082210(0, 0, 0);
+    }
+    int edi = p->m_38;
+    if (edi != 0) {
+        int a = (int)p->m_3c;
+        int b = (int)p->m_40;
+        sub_000782B0(edi, a, b, 0);
+        p->m_38 = 0;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_0007E070 (0x0007E070, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0007E070
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_000782B0(int a, int b, int c, int d);
+
+class X7E070 { public: void sub_000819A0(int v); };
+
+class C7E070 {
+public:
+  char m_00[0x2c];
+  X7E070* m_2c;
+  char m_30[0x38 - 0x30];
+  int m_38;
+  float m_3c;
+  float m_40;
+};
+
+extern "C" void __cdecl sub_0007E070(C7E070* o) {
+  if (o == 0) {
+    return;
+  }
+  if (o->m_38 != 0) {
+    sub_000782B0(o->m_38, (int)o->m_3c, (int)o->m_40, 0);
+    o->m_38 = 0;
+  }
+  o->m_2c->sub_000819A0(0xc8);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0007E180 (0x0007E180, 15 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Returns how many entries the pointer list the global 0x00480FEC points to holds.
@@ -38689,6 +40994,35 @@ Object* __cdecl sub_0007F120(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0007F4E0 (0x0007F4E0, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0007F4E0
+// tool: Claude Haiku
+
+extern "C" unsigned int DAT_0048110C;
+extern "C" char DAT_004810FC[];
+extern "C" unsigned int DAT_00481108;
+
+class Helper_0007F0B0
+{
+public:
+    void sub_0007F0B0();
+};
+
+extern "C" bool __cdecl sub_0007F4E0(unsigned int idx)
+{
+    if ((DAT_0048110C & 1) == 0) {
+        DAT_0048110C = DAT_0048110C | 1;
+        ((Helper_0007F0B0*)DAT_004810FC)->sub_0007F0B0();
+    }
+    unsigned int word = *(unsigned int*)(DAT_00481108 + (idx >> 5) * 4 + 4);
+    unsigned int bit = 1u << (idx & 31);
+    return (word & bit) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0007F600 (0x0007F600, 203 B)
 // By: lemiur | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 | 4 external relocation(s) unchecked
 // What it does: Sorts an array of 4-byte records by their unsigned key, the standard library's quicksort loop.
@@ -38807,6 +41141,29 @@ void Class_0007F8E0::sub_0007F8E0(int a1)
 {
     a1 = (int)DAT_004227E8;
     sub_002CF960(a1);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0007F8F0 (0x0007F8F0, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0007F8F0
+// tool: Claude Haiku
+
+extern "C" int DAT_00481110;
+
+extern "C" int __cdecl sub_0007F8F0(void)
+{
+    int r = 2;
+    char* g = (char*)DAT_00481110;
+    if (g) {
+        unsigned int v = *(unsigned int*)(*(unsigned int*)(g + 0x17c) + 0x2c);
+        if ((v & 0xf) == 1) {
+            r = *(int*)(g + 0x210);
+        }
+    }
+    return r;
 }
 
 // ============================================================================
@@ -39973,6 +42330,39 @@ extern "C" int DAT_00481150;
 int __cdecl sub_000827B0(void)
 {
     return DAT_00481150;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000827C0 (0x000827C0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000827C0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000827C0 (0x000827C0, 36 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00481150;
+
+bool __cdecl sub_000827C0(void)
+{
+    int r_eax, r_ecx;
+
+    r_ecx = DAT_00481150;
+    r_eax = 0;
+    r_ecx += 32;
+L_10:
+    if (!*(int*)r_ecx) {
+        r_eax += 1;
+        r_ecx += 8;
+        if ((unsigned int)r_eax < (unsigned int)5) goto L_10;
+        r_eax = 1;
+        return r_eax;
+    }
+    r_eax = 0;
+    return r_eax;
 }
 
 // ============================================================================
@@ -41147,6 +43537,38 @@ Class_00087470* Class_00087470::sub_00087470()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000874B0 (0x000874B0, 25 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000874B0.cpp --va 0x000874B0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000874B0
+// tool: decomp-permuter search from a Claude Opus draft; readability pass by Claude Haiku (same bytes)
+
+// sub_000874B0 (Proto 0x000874B0, 25 bytes)
+// Same machine code as sub_0007D190 (Proto 0x0007D190), which was matched first;
+// its addresses and names were swapped for this function's.
+
+extern "C" float DAT_0039D850;
+
+class Class_000874B0 {
+  public:
+    char m_pad00[0x18];
+    void sub_000874B0();
+    float m_Field18; // +0x18
+    float m_Field1C; // +0x1C
+};
+
+void Class_000874B0::sub_000874B0() {
+    float value;
+
+    value = m_Field18;
+    if (m_Field1C <= m_Field18) {
+        m_Field1C = value + DAT_0039D850;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00087500 (0x00087500, 20 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -42038,6 +44460,32 @@ void Class_00087F70::sub_00087F70(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00087FA0 (0x00087FA0, 89 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00087FA0
+// tool: Claude Haiku
+
+extern "C" int DAT_00422EDC;
+extern "C" int DAT_00422ED8;
+extern "C" int DAT_00422EE0;
+extern "C" int DAT_00422EE4;
+extern "C" char DAT_00481170[];
+extern "C" int CreateMemoryPool(int, int, int, int, int, int, int, int);
+extern "C" int sub_00028810(int, int, int, int);
+extern "C" void sub_00020AE0(int);
+
+extern "C" void sub_00087FA0(int a) {
+    int t = DAT_00422EDC;
+    DAT_00422ED8 = 0xe;
+    CreateMemoryPool((int)DAT_00481170, 0x154, 0x2e, 0, 0xe, t, 4, 0);
+    DAT_00422EE0 = sub_00028810(DAT_00422EE4, 0x4000, DAT_00422ED8, 0x10);
+    a = DAT_00422ED8;
+    sub_00020AE0(a);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00088000 (0x00088000, 60 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -42436,6 +44884,43 @@ float Class_000881E0::sub_000881E0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000881F0 (0x000881F0, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000881F0.cpp --va 0x000881F0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000881F0
+// tool: Claude Haiku
+
+extern "C" float DAT_0039D584;
+
+struct VZ881F
+{
+    virtual void f0() = 0;
+    virtual void f1() = 0;
+    virtual void f2() = 0;
+    virtual void f3() = 0;
+    virtual void f4() = 0;
+    virtual void f5(int a) = 0;
+};
+
+void __fastcall sub_000881F0(char* self)
+{
+    int c = *(int*)(self + 0xC0);
+    if (c != 0) {
+        ((VZ881F*)c)->f5((int)self);
+    }
+    int b = *(int*)(self + 0xBC);
+    float x = *(float*)(b + 0xCC);
+    if (x >= DAT_0039D584) {
+        *(float*)(self + 0x140) = x;
+        *(unsigned char*)(self + 0x150) |= 0x14;
+    } else {
+        *(float*)(self + 0x140) = x;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00088230 (0x00088230, 11 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -42485,6 +44970,44 @@ public:
 void Class_00088240::sub_00088240()
 {
     ((Object*)(int)this + 208)->sub_0017EC80();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00088250 (0x00088250, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00088250
+// tool: Claude Haiku
+
+class Class_000B9700
+{
+public:
+    void sub_000B9700();
+};
+
+class Class_00088250
+{
+public:
+    void sub_00088250();
+    char m_pad00[0xD0];
+    int m_FieldD0; // +0xD0
+    char m_padD4[0x30];
+    bool m_Field104; // +0x104
+    char m_pad105[0x4B];
+    unsigned char m_Field150; // +0x150
+};
+
+void Class_00088250::sub_00088250()
+{
+    ((Class_000B9700*)((char*)this + 0xD0))->sub_000B9700();
+    unsigned char a = m_Field150;
+    if (!(a & 8)) {
+        if (!m_Field104) {
+            return;
+        }
+    }
+    m_Field150 = a | 8;
 }
 
 // ============================================================================
@@ -42649,6 +45172,33 @@ public:
 void Class_000884A0::sub_000884A0()
 {
     ((Object*)(int)this + 184)->sub_00098B90();
+}
+
+// ============================================================================
+// [VERIFIED] sub_000884B0 (0x000884B0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000884B0
+// tool: GLM
+
+extern "C" int __cdecl sub_00048830(int);
+
+struct C {
+    char pad[0xC8];
+    int m_F;
+    int get();
+};
+
+int C::get() {
+    int x = m_F;
+    int r = -1;
+    if (x != 0) {
+        int y = sub_00048830(x);
+        if (y != 0)
+            r = *(int*)((char*)y + 0x3c);
+    }
+    return r;
 }
 
 // ============================================================================
@@ -42965,6 +45515,37 @@ public:
 void Class_00088720::sub_00088720()
 {
     ((Object*)(int)this + 24)->sub_000B7F90();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00088730 (0x00088730, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00088730
+// tool: Claude Haiku
+
+extern "C" void __stdcall sub_000882D0(int);
+
+class Class_00088730
+{
+public:
+    void sub_00088730(unsigned char a1);
+    char m_pad00[0x148];
+    int m_Field148;
+    unsigned char m_Field14C_pad[4];
+    unsigned char m_Field150;
+};
+
+void Class_00088730::sub_00088730(unsigned char a1)
+{
+    unsigned char f = m_Field150;
+    if ((unsigned char)(((f >> 5) & 1)) != a1) {
+        unsigned char x = (unsigned char)(((unsigned char)(a1 << 5) ^ f) & 0x20);
+        x = (unsigned char)(x ^ f);
+        m_Field150 = x;
+        sub_000882D0(m_Field148);
+    }
 }
 
 // ============================================================================
@@ -43459,6 +46040,34 @@ L_44:
 }
 
 // ============================================================================
+// [VERIFIED] sub_0008A7B0 (0x0008A7B0, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0008A7B0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0008A7B0 (0x0008A7B0, 56 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00481490;
+extern "C" char DAT_00481188[];
+
+int __stdcall sub_0008A7B0(int a1)
+{
+    int t1;
+
+    t1 = (DAT_00481490 + (DAT_00481490 * 2)) * 4 + (int)DAT_00481188;
+    DAT_00481490 = DAT_00481490 + 1;
+    *(unsigned short*)t1 = *(unsigned short*)(a1 + 4);
+    *(unsigned short*)(t1 + 2) = *(unsigned short*)(a1 + 8);
+    *(int*)(t1 + 4) = *(int*)a1;
+    *(unsigned short*)(t1 + 8) = 2;
+    return t1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0008A7F0 (0x0008A7F0, 130 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -43680,6 +46289,31 @@ void __stdcall sub_0008AA40(int a1, int a2, int a3)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0008AAF0 (0x0008AAF0, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0008AAF0.cpp --va 0x0008AAF0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0008AAF0
+// tool: Claude Haiku
+
+extern "C" float DAT_0039D664;
+extern "C" float DAT_003A3F04;
+
+float __stdcall sub_0008AAF0(int a1)
+{
+    int v = (int)((*(unsigned int*)(a1 + 16) >> 22) & 15u);
+    volatile float r;
+    if (v == 0) {
+        r = DAT_0039D664;
+    } else {
+        float f = (float)v;
+        r = f * DAT_003A3F04;
+    }
+    return r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0008AB30 (0x0008AB30, 67 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -43820,6 +46454,32 @@ int Class_0008AC20::sub_0008AC20()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0008AC70 (0x0008AC70, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0008AC70.cpp --va 0x0008AC70 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0008AC70
+// tool: GLM
+
+extern "C" float DAT_0039D664;
+extern "C" float DAT_003D1058;
+extern "C" float DAT_004814A0;
+extern "C" float DAT_004814A4;
+
+int __cdecl sub_0008AC70(void)
+{
+    float x = *(volatile float*)&DAT_004814A4 + DAT_0039D664;
+    DAT_004814A4 = x;
+    x = x / DAT_004814A0;
+    float m = DAT_003D1058;
+    x = x * m;
+    if (m > x)
+        return (int)x;
+    return 100;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0008B890 (0x0008B890, 63 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -43927,6 +46587,30 @@ int Class_0008C770::sub_0008C770()
     *(int*)(r_edi + 4) = *(int*)r_edi;
     *(int*)(r_edi + 9600) = 0;
     return t2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0008C7B0 (0x0008C7B0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0008C7B0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A4148[];
+extern "C" int DAT_004814AC;
+extern "C" int __cdecl AllocateInHeap(int, int);
+
+int __cdecl sub_0008C7B0(void)
+{
+    int p = AllocateInHeap(4, 9);
+    if (p) {
+        *(int*)p = (int)DAT_003A4148;
+    } else {
+        p = 0;
+    }
+    DAT_004814AC = p;
+    return p;
 }
 
 // ============================================================================
@@ -44154,6 +46838,42 @@ public:
 void Class_0008F8C0::sub_0008F8C0()
 {
     ((Object*)(int)this + 8)->sub_00098B90();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0008FAC0 (0x0008FAC0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0008FAC0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A42A8[];
+
+class Base_00087E60
+{
+public:
+    void sub_00087E60();
+};
+
+class Class_0008FAC0
+{
+public:
+    Class_0008FAC0* sub_0008FAC0(int a1);
+    volatile int m_Field00;
+    volatile int m_Field04;
+    volatile int m_Field08;
+    volatile int m_Field0C;
+};
+
+Class_0008FAC0* Class_0008FAC0::sub_0008FAC0(int a1)
+{
+    ((Base_00087E60*)this)->sub_00087E60();
+    m_Field04 = a1;
+    m_Field00 = (int)DAT_003A42A8;
+    m_Field08 = 0;
+    m_Field0C = 0;
+    return this;
 }
 
 // ============================================================================
@@ -44472,6 +47192,36 @@ bool __cdecl sub_0008FD50(bool a1)
 {
     DAT_004232FC = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0008FD60 (0x0008FD60, 11 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0008FD60
+// tool: GLM
+
+extern "C" unsigned char DAT_004232FC;
+
+unsigned char __cdecl sub_0008FD60(void)
+{
+    return (unsigned char)(DAT_004232FC + 5);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0008FD70 (0x0008FD70, 11 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0008FD70
+// tool: GLM
+
+extern "C" unsigned char DAT_004232FC;
+
+unsigned char __cdecl sub_0008FD70(void)
+{
+    return (unsigned char)(DAT_004232FC + 5) - 1;
 }
 
 // ============================================================================
@@ -45445,6 +48195,53 @@ L_37:
 }
 
 // ============================================================================
+// [VERIFIED] sub_00091AF0 (0x00091AF0, 78 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00091AF0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00091AF0 (0x00091AF0, 78 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00481B0C;
+extern "C" int DAT_00481B10;
+extern "C" void __cdecl sub_00091A90(void);
+extern "C" int __cdecl sub_000934A0(int);
+
+void __cdecl sub_00091AF0(void)
+{
+    int r_eax, r_ecx, r_edi, r_edx, r_esi;
+
+    r_eax = DAT_00481B10;
+    if (r_eax) {
+        r_esi = *(int*)r_eax;
+        r_edi = *(int*)(r_eax + 4);
+        if (r_esi != r_edi) {
+            do {
+                r_eax = *(int*)r_esi;
+                r_eax = sub_000934A0(r_eax);
+                if (r_eax) {
+                    r_edx = DAT_00481B0C;
+                    r_ecx = *(int*)(r_edx + 4);
+                    if ((unsigned int)r_ecx < (unsigned int)*(int*)(r_edx + 8)) {
+                        *(int*)(r_edx + 4) = r_ecx + 4;
+                        if (!r_ecx) goto L_3E;
+                        *(int*)r_ecx = r_eax;
+                    }
+                }
+L_3E:
+                r_esi += 4;
+            } while (r_esi != r_edi);
+        }
+        sub_00091A90();
+        return;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00091B40 (0x00091B40, 6 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -45622,6 +48419,44 @@ extern "C" int __fastcall sub_00091F30(char* value, int unused, int value2)
         }
     }
     return (int)value;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00092400 (0x00092400, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00092400
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00092400 (0x00092400, 53 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00481B44;
+extern "C" int __cdecl sub_000903D0(int);
+
+class Class_00092400
+{
+public:
+    int sub_00092400();
+    char m_pad00[0x1A];
+    unsigned short m_Field1A; // +0x1A
+    char m_pad1C[0x8];
+    bool m_Field24; // +0x24
+};
+
+int Class_00092400::sub_00092400()
+{
+    unsigned short t1;
+
+    t1 = m_Field1A;
+    if (m_Field1A == 65535) {
+        return (m_Field24 & 1) ? 0 : DAT_00481B44;
+    }
+    return *(int*)(*(int*)sub_000903D0(1) + (((unsigned short)t1) * 4));
 }
 
 // ============================================================================
@@ -46580,6 +49415,44 @@ int Class_00096830::sub_00096830()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00096850 (0x00096850, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00096850
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00096850 (0x00096850, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_00096850
+{
+public:
+    void sub_00096850(bool a1);
+    char m_pad00[0x24];
+    int m_Field24; // +0x24
+};
+
+void Class_00096850::sub_00096850(bool a1)
+{
+    int r_eax;
+
+    r_eax = a1;
+    if (!a1) {
+        r_eax = 2;
+        if (m_Field24 == 2) goto L_27;
+        m_Field24 = 2;
+        return;
+    }
+    if (m_Field24 == 2) {
+        m_Field24 = 0;
+    }
+L_27:
+    ;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00096880 (0x00096880, 20 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -47223,6 +50096,40 @@ L_46:
     }
 L_5C:
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00097AC0 (0x00097AC0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00097AC0
+// tool: Claude Haiku
+
+class C97AC0 {
+public:
+    bool sub_00097AC0();
+    int m_00[4];
+    int m_10[4];
+};
+
+bool C97AC0::sub_00097AC0()
+{
+    bool r = false;
+    for (int i = 0; i < 4; i++) {
+        int v = m_00[i];
+        if (v == 2 || v == 3) {
+            r = true;
+            break;
+        }
+        if (v != 4) {
+            if (m_10[i] != 0) {
+                r = true;
+                break;
+            }
+        }
+    }
+    return r;
 }
 
 // ============================================================================
@@ -47927,6 +50834,27 @@ int __cdecl Floor(int a1, int argc, const char** argv)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00098C10 = Script::Ceiling (0x00098C10, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00098C10.cpp --va 0x00098C10 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00098C10
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_00099E50(int);
+
+int __cdecl sub_00098C10(int a1, int a2, int a3)
+{
+    float f = sub_00099E50(*(int*)(a3 + 4));
+    int t = (int)f;
+    if (f > (float)t) {
+        t += 1;
+    }
+    return t;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00098C40 = Script::VectorMultiply (0x00098C40, 81 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Script command VectorMultiply: multiplies argument 1 as a vector by argument 2 as a float and returns it as text.
@@ -47960,6 +50888,32 @@ const char* __cdecl VectorMultiply(void* object, int argc, const char** argv)
     return sub_0009A780(value);
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] sub_00098D10 = VectorNormalize (0x00098D10, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00098D10
+// tool: GLM
+
+extern "C" double __cdecl sqrt(double);
+#pragma intrinsic(sqrt)
+
+namespace math {
+class Vector
+{
+public:
+    float NormalizeSafe();
+    float x, y, z;
+};
+}
+
+math::Vector VectorNormalize(math::Vector in)
+{
+    in.NormalizeSafe();
+    return in;
 }
 
 // ============================================================================
@@ -48147,6 +51101,26 @@ struct Vector_00098E40
 float __cdecl VectorDot(Vector_00098E40 a, Vector_00098E40 b)
 {
     return a.x * b.x + a.y * b.y + a.z * b.z;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00098EC0 = VectorSubtract (0x00098EC0, 85 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00098EC0.cpp --va 0x00098EC0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00098EC0
+// tool: Claude Haiku
+
+struct V3_00098EC0 { float x, y, z; };
+
+V3_00098EC0 __cdecl sub_00098EC0(V3_00098EC0 a, V3_00098EC0 b)
+{
+    V3_00098EC0 r;
+    r.x = a.x - b.x;
+    r.y = a.y - b.y;
+    r.z = a.z - b.z;
+    return r;
 }
 
 // ============================================================================
@@ -48750,6 +51724,27 @@ extern "C" char DAT_0039E2B8[];
 const char* __cdecl sub_00099C10(bool value)
 {
     return value ? DAT_003A40CC : DAT_0039E2B8;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00099FA0 (0x00099FA0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00099FA0
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_00099FA0(int n)
+{
+    if (n < 0)
+        n = -n;
+    int c = 0;
+    do
+    {
+        n = n / 10;
+        c++;
+    } while (n > 0);
+    return c;
 }
 
 // ============================================================================
@@ -50505,6 +53500,40 @@ int Class_0009CB60::sub_0009CB60()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0009CC80 (0x0009CC80, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0009CC80
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_0009CC80 (0x0009CC80, 36 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_0009CC80
+{
+public:
+    bool sub_0009CC80(int a1);
+    char m_pad00[0xC];
+    int m_Field0C; // +0x0C
+    int m_Field10; // +0x10
+};
+
+bool Class_0009CC80::sub_0009CC80(int a1)
+{
+    bool t1;
+
+    t1 = false;
+    if (a1 < m_Field0C) {
+        t1 = *(bool*)((a1 * 548) + m_Field10 + 138) & 1;
+    }
+    return t1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0009CD80 (0x0009CD80, 44 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Returns a value from the given 548-byte entry of the object's list, or 0 when the index is past the end.
@@ -50809,6 +53838,37 @@ Class_0009E460* Class_0009E460::sub_0009E460()
     m_Field18 = t3;
     m_Field1C = t3;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0009E4B0 (0x0009E4B0, 87 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0009E4B0.cpp --va 0x0009E4B0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0009E4B0
+// tool: Claude Haiku
+
+struct Class_0009E4B0 {
+    char m_pad00[0x30];
+    float m_30;
+    float m_34;
+    float m_38;
+    float m_3C;
+    float sub_0009E4B0(float a1, float a2);
+};
+
+float Class_0009E4B0::sub_0009E4B0(float a1, float a2) {
+    float r;
+    if (a1 >= 0.0f) {
+        r = m_30;
+    } else if (0.0f - m_3C > a1) {
+        r = (0.0f - m_34) - a2;
+    } else {
+        r = m_34;
+    }
+    a1 = r;
+    return a1;
 }
 
 // ============================================================================
@@ -52304,6 +55364,39 @@ Class_000A3460* Class_000A3460::sub_000A3460()
     m_Field04 = false;
     m_Field08 = 0.0f;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000A37A0 (0x000A37A0, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000A37A0.cpp --va 0x000A37A0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000A37A0
+// tool: Claude Haiku
+
+struct Class_000A37A0 {
+    char m_pad00[0x74];
+    int m_Field74;
+    int sub_000A37A0(float a1);
+};
+
+int Class_000A37A0::sub_000A37A0(float a1) {
+    int r = -1;
+    int n = m_Field74;
+    int i = 0;
+    if (n > 0) {
+        char* p = (char*)this;
+        do {
+            if (*(float*)p > a1) {
+                r = i;
+                break;
+            }
+            i++;
+            p += 0x14;
+        } while (i < n);
+    }
+    return r;
 }
 
 // ============================================================================
@@ -54683,6 +57776,35 @@ extern "C" int __fastcall sub_000A78A0(char* value, int unused, float x)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000A79E0 (0x000A79E0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000A79E0.cpp --va 0x000A79E0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000A79E0
+// tool: Claude Haiku
+
+class Class_000A79E0
+{
+public:
+    void sub_000A79E0();
+    char m_pad00[0x24];
+    volatile float m_Field24;
+    volatile float m_Field28;
+    char m_pad2C[0x38];
+    volatile float m_Field64;
+    volatile float m_Field68;
+};
+
+void Class_000A79E0::sub_000A79E0()
+{
+    float a = m_Field24;
+    m_Field28 = a * a;
+    float b = m_Field64;
+    m_Field68 = b * b;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000A7D00 (0x000A7D00, 41 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -55074,6 +58196,46 @@ Class_000A7FE0* Class_000A7FE0::sub_000A7FE0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000A8010 (0x000A8010, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000A8010.cpp --va 0x000A8010 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000A8010
+// tool: Claude Haiku
+
+extern "C" float DAT_003A48F0;
+extern "C" float DAT_003D1058;
+
+class Class_000A8010
+{
+public:
+    void sub_000A8010();
+    float m_Field00;
+    float m_Field04;
+    float m_Field08;
+};
+
+void Class_000A8010::sub_000A8010()
+{
+    float r;
+    if (m_Field00 >= 0.0f) {
+        if (m_Field04 >= DAT_003A48F0) {
+            float t = DAT_003D1058;
+            if (DAT_003D1058 > m_Field00) {
+                t = m_Field00;
+            }
+            r = t / m_Field04;
+        } else {
+            r = 0.0f;
+        }
+    } else {
+        r = 0.0f;
+    }
+    m_Field08 = r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000A82E0 (0x000A82E0, 14 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Computes the cosine of the angle in degrees at +0x00 and stores it at +0x04.
@@ -55097,6 +58259,52 @@ public:
 void Class_000A82E0::sub_000A82E0()
 {
     m_CosAngle = (float)cos(m_AngleDeg * 0.017453292f);
+}
+
+// ============================================================================
+// [VERIFIED] sub_000A8E80 (0x000A8E80, 82 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000A8E80.cpp --va 0x000A8E80 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000A8E80
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_000A8E80 (0x000A8E80, 82 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000A8E80
+{
+public:
+    int sub_000A8E80(float a1, int a2, int a3);
+    char m_pad00[0x4];
+    float m_Field04; // +0x04
+    char m_pad08[0x10];
+    float m_Field18; // +0x18
+    float m_Field1C; // +0x1C
+    float m_Field20; // +0x20
+};
+
+int Class_000A8E80::sub_000A8E80(float a1, int a2, int a3)
+{
+    float t1, t2;
+
+    t1 = a1 - m_Field04;
+    if ((a1 - m_Field04) >= 0.0f) {
+        if (m_Field18 >= t1) goto L_2D;
+    }
+    if (t1 > m_Field18) {
+        t1 = m_Field18;
+        goto L_2D;
+    }
+    t1 = 0.0f;
+L_2D:
+    *(float*)a2 = m_Field1C * t1;
+    *(float*)a3 = m_Field20 * t1;
+    return a2;
 }
 
 // ============================================================================
@@ -56556,6 +59764,36 @@ L_17:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000AB3E0 (0x000AB3E0, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000AB3E0
+// tool: Claude Haiku
+
+struct Obj_000A7820_000AB3E0 { void sub_000A7820(int a); };
+struct Node_000AB3E0 { Node_000AB3E0* m_00; };
+
+struct Class_000AB3E0 {
+    char m_pad00[0x0C];
+    Node_000AB3E0* m_Field0C;
+    bool sub_000AB3E0(int a1);
+};
+
+bool Class_000AB3E0::sub_000AB3E0(int a1) {
+    Node_000AB3E0* p = m_Field0C;
+    if (p == 0) return false;
+    p = p->m_00;
+    if (p == 0) return false;
+    p = p->m_00;
+    if (p == 0) return false;
+    char* q = (char*)p + 0x38;
+    if (q == 0) return false;
+    ((Obj_000A7820_000AB3E0*)q)->sub_000A7820(a1);
+    return true;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000AB410 (0x000AB410, 17 B)
 // By: lemiur | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // What it does: Stores one number in an object.
@@ -56978,6 +60216,39 @@ extern "C" int __fastcall sub_000AB5B0(char* value, int unused, int value2)
         }
     }
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000AB5F0 (0x000AB5F0, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000AB5F0.cpp --va 0x000AB5F0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000AB5F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Returns the number at +0x47C of this object selected by the index argument, or 0 when the index is out of range.
+// sub_000AB5F0 (0x000AB5F0, 47 bytes)
+
+class Class_000AB5F0
+{
+public:
+    float sub_000AB5F0(int index);
+    char m_pad00[0x47C];
+    float m_Field47C[4]; // +0x47C
+};
+
+// Out of range gives 0; the value is returned through a hidden float parameter (the Xbox SDK's
+// __thiscall float * form, as the compiler builds it).
+float Class_000AB5F0::sub_000AB5F0(int index)
+{
+    float result;
+    if (index < 4) {
+        result = m_Field47C[index];
+    } else {
+        result = 0.0f;
+    }
+    return result;
 }
 
 // ============================================================================
@@ -57981,6 +61252,76 @@ L_25:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000ACD10 (0x000ACD10, 30 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000ACD10
+// tool: Claude Haiku
+
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_00219730
+{
+public:
+    int sub_00219730();
+};
+
+class Class_000ACD10
+{
+public:
+    int sub_000ACD10();
+    char m_pad00[0x8];
+    int m_Field08; // +0x08
+};
+
+int Class_000ACD10::sub_000ACD10()
+{
+    int h = LookUpHandle(m_Field08);
+    int r = ((Class_00219730*)h)->sub_00219730();
+    if (r) {
+        return r;
+    }
+    return h;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000ACD30 (0x000ACD30, 70 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000ACD30
+// tool: Claude Haiku
+
+extern "C" void __cdecl OperatorDelete(void* p);
+
+class Sub
+{
+public:
+    void sub_000B9F40();
+};
+
+class Obj
+{
+public:
+    void sub_000ACD30(Sub* v);
+    char p0[0x504];
+    Sub* m504;
+};
+
+void Obj::sub_000ACD30(Sub* v)
+{
+    Sub* old = m504;
+    if (old != 0)
+    {
+        old->sub_000B9F40();
+        OperatorDelete(old);
+        m504 = 0;
+    }
+    m504 = v;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000AD800 (0x000AD800, 79 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Gets a matrix from the object and sets up one of its parts with it, using scales of 1.
@@ -58858,6 +62199,35 @@ void Class_000B5E30::sub_000B5E30()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000B5F30 (0x000B5F30, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000B5F30.cpp --va 0x000B5F30 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000B5F30
+// tool: Claude Haiku
+
+class Class_000B5F30
+{
+public:
+    float sub_000B5F30();
+    char m_pad00[0x6C];
+    float m_Field6C; // +0x6C
+    float m_Field70; // +0x70
+};
+
+float Class_000B5F30::sub_000B5F30()
+{
+    float r;
+    if (m_Field70 > m_Field6C) {
+        r = m_Field70;
+    } else {
+        r = m_Field6C;
+    }
+    return r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000B6070 (0x000B6070, 75 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -58982,6 +62352,39 @@ void Class_000B68C0::sub_000B68C0()
         m_Field34 = 0;
     }
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000B6A90 (0x000B6A90, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B6A90
+// tool: Claude Haiku
+
+extern "C" char DAT_003A502C[];
+
+class Class_000B6A90
+{
+public:
+    Class_000B6A90* sub_000B6A90();
+    void sub_000AACB0();
+    volatile int m_Field00;
+    volatile int m_Field04;
+    volatile int m_Field08;
+    volatile int m_Field0C;
+    volatile int m_Field10;
+};
+
+Class_000B6A90* Class_000B6A90::sub_000B6A90()
+{
+    sub_000AACB0();
+    m_Field00 = (int)DAT_003A502C;
+    m_Field04 = 0;
+    m_Field08 = 0;
+    m_Field0C = 0;
+    m_Field10 = 0;
+    return this;
 }
 
 // ============================================================================
@@ -59328,6 +62731,53 @@ L_44:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000B8030 (0x000B8030, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B8030
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000B8030 (0x000B8030, 67 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000B8030
+{
+public:
+    virtual int vfunc_00(int);
+    virtual void vfunc_01(int, int);
+    void sub_000B8030();
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+    int m_Field0C; // +0x0C
+};
+
+void Class_000B8030::sub_000B8030()
+{
+    int r_edi, t1, t2, t3;
+
+    r_edi = 0;
+    if (m_Field08 > 0) {
+        do {
+            t1 = vfunc_00(r_edi);
+            if (t1) {
+                t2 = m_Field04 + r_edi;
+                if (!*(unsigned char*)(m_Field04 + r_edi)) {
+                    vfunc_01(r_edi, 0);
+                    m_Field0C -= 1;
+                    goto L_38;
+                }
+                *(unsigned char*)t2 = 0;
+            }
+L_38:
+            t3 = m_Field08;
+            r_edi += 1;
+        } while (r_edi < t3);
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_000B80B0 (0x000B80B0, 58 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -59491,6 +62941,27 @@ Class_000B81B0* Class_000B81B0::sub_000B81B0()
     m_Field24 = 0;
     m_Field28 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000B81F0 (0x000B81F0, 26 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B81F0
+// tool: Claude Haiku
+
+int __fastcall sub_000B81F0(char* self)
+{
+    int base = *(int*)(self + 0x14);
+    if (base == 0) {
+        return -1;
+    }
+    int i = *(int*)(self + 4);
+    if (i < 0) {
+        return -1;
+    }
+    return *(int*)(base + i * 20 + 12);
 }
 
 // ============================================================================
@@ -60005,6 +63476,36 @@ L_1C:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000B8600 (0x000B8600, 24 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B8600
+// tool: Claude Haiku
+
+extern "C" bool __cdecl sub_000487E0(int);
+
+class Class_000B8600
+{
+public:
+    bool sub_000B8600();
+    int m_Field00;
+    int m_Field04;
+};
+
+bool Class_000B8600::sub_000B8600()
+{
+    bool r = false;
+    int t1 = m_Field04;
+    if (t1) {
+        if (!m_Field00) goto L_17;
+        r = sub_000487E0(t1);
+    }
+L_17:
+    return r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000B8620 (0x000B8620, 29 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -60496,6 +63997,39 @@ void Class_000B8E10::sub_000B8E10()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000B8F70 (0x000B8F70, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000B8F70
+// tool: Claude Haiku
+
+struct S24_000B8F70
+{
+    int d[6];
+};
+
+class Base_002ECE60
+{
+public:
+    void sub_002ECE60();
+};
+
+class Class_000B8F70
+{
+public:
+    void sub_000B8F70(S24_000B8F70* a1);
+    char m_pad00[0x7C];
+    S24_000B8F70 m_Blk7C;
+};
+
+void Class_000B8F70::sub_000B8F70(S24_000B8F70* a1)
+{
+    m_Blk7C = *a1;
+    ((Base_002ECE60*)this)->sub_002ECE60();
+}
+
+// ============================================================================
 // [VERIFIED] sub_000B8FB0 (0x000B8FB0, 19 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -60721,6 +64255,43 @@ Class_000B91A0* Class_000B91A0::sub_000B91A0()
     m_Field08 = 0.0f;
     m_Field0C = 0.0f;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000B9220 (0x000B9220, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000B9220.cpp --va 0x000B9220 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000B9220
+// tool: Claude Haiku
+
+extern "C" float DAT_0039D664;
+
+struct V9220 {
+    virtual void f0() = 0;
+};
+
+class C9220 {
+public:
+    void sub_000B9220(float v, unsigned char flag);
+    float m_00;
+    char m_pad04[0x18];
+    V9220* m_1c;
+};
+
+void C9220::sub_000B9220(float v, unsigned char flag)
+{
+    float old = m_00;
+    float f = v;
+    if (!(v > 0.0f)) f = 0.0f;
+    m_00 = f;
+    if (flag == 0) {
+        if (old >= DAT_0039D664 && DAT_0039D664 > f) {
+            V9220* o = m_1c;
+            if (o != 0) o->f0();
+        }
+    }
 }
 
 // ============================================================================
@@ -63725,6 +67296,30 @@ Class_000C30C0* Class_000C30C0::sub_000C30C0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000C3110 (0x000C3110, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000C3110.cpp --va 0x000C3110 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000C3110
+// tool: Claude Haiku
+
+extern "C" float DAT_0039D664;
+
+class Class_000C3110
+{
+public:
+    void sub_000C3110();
+    char m_pad00[0x14];
+    float m_Field14; // +0x14
+};
+
+void Class_000C3110::sub_000C3110()
+{
+    m_Field14 = (m_Field14 > DAT_0039D664) ? m_Field14 : DAT_0039D664;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000C3150 (0x000C3150, 37 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -65204,6 +68799,36 @@ void __cdecl sub_000C5840(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000C5860 (0x000C5860, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000C5860
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000C5860 (0x000C5860, 48 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003A5378[];
+extern "C" int __cdecl strtok(int, int);
+extern "C" void __cdecl sub_0002E800(int);
+
+void __cdecl sub_000C5860(int a1)
+{
+    int r_eax;
+
+    r_eax = a1;
+    r_eax = strtok(a1, (int)DAT_003A5378);
+    if (r_eax) {
+        do {
+            sub_0002E800(r_eax);
+            r_eax = strtok(0, (int)DAT_003A5378);
+        } while (r_eax);
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_000C5890 (0x000C5890, 33 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -66323,6 +69948,47 @@ void Class_000C6D30::sub_000C6D30()
     }
 L_38:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000C6D70 (0x000C6D70, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000C6D70
+// tool: Claude Haiku
+
+class Obj_000C6D70 {
+public:
+    bool sub_000C5990(int a1);
+    int sub_000C59B0(int a1);
+    void sub_000C5890();
+};
+
+class Class_000C6D70 {
+public:
+    char m_pad00[0x5c];
+    Obj_000C6D70* m_Field5C;
+    int m_Field60;
+    char m_pad64[8];
+    int m_Field6C;
+    signed char m_Field70;
+    void sub_000C6D70();
+    void sub_000C6A60();
+};
+
+void Class_000C6D70::sub_000C6D70()
+{
+    if (m_Field5C->sub_000C5990((int)m_Field70)) {
+        m_Field60 = 0;
+        int r = m_Field5C->sub_000C59B0((int)m_Field70);
+        m_Field6C = r;
+        if (r == 0) {
+            sub_000C6A60();
+        } else {
+            m_Field5C->sub_000C5890();
+        }
+    }
 }
 
 // ============================================================================
@@ -67987,6 +71653,34 @@ int Class_000CA330::sub_000CA330()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000CA340 (0x000CA340, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CA340
+// tool: Claude Haiku
+
+struct Vec3 { int x, y, z; };
+
+struct Src {
+    char pad[0x54];
+    Vec3 b54;
+    char pad2[4];
+    Vec3 b64;
+};
+
+struct Dst {
+    Vec3 a;
+    Vec3 b;
+};
+
+extern "C" Dst* __fastcall sub_000CA340(Dst* self, int junk, Src* src) {
+    self->a = src->b64;
+    self->b = src->b54;
+    return self;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000CA580 (0x000CA580, 27 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -68461,6 +72155,48 @@ L_12:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000CBBC0 (0x000CBBC0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CBBC0
+// tool: Claude Haiku
+
+class Ev
+{
+public:
+    virtual void v0();
+};
+
+struct Slot
+{
+    int key;
+    Ev* p;
+};
+
+class Obj
+{
+public:
+    void sub_000CBBC0(Ev* a1, int a2);
+    char p0[0xd4];
+    Slot slots[4];
+};
+
+void Obj::sub_000CBBC0(Ev* a1, int a2)
+{
+    for (unsigned i = 0; i < 4; i++)
+    {
+        if (slots[i].p == 0)
+        {
+            slots[i].key = a2;
+            slots[i].p = a1;
+            a1->v0();
+            return;
+        }
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_000CBC00 (0x000CBC00, 10 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -68532,6 +72268,36 @@ public:
 void* Class_000CBC30::sub_000CBC30()
 {
     return &m_FieldF4;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000CBC40 (0x000CBC40, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CBC40
+// tool: GLM
+
+class Class_000CE130 { public: void sub_000CE130(); };
+class Class_000CBC40 {
+public:
+    void sub_000CBC40();
+    char pad0[0xAC];
+    Class_000CE130* m_FieldAC;
+    char padB0[0x1BC];
+    struct {
+        unsigned b0 : 1;
+        unsigned b1 : 1;
+        unsigned b2 : 1;
+        unsigned b3 : 1;
+    } m_Flags;
+};
+void Class_000CBC40::sub_000CBC40()
+{
+    m_FieldAC->sub_000CE130();
+    m_Flags.b1 = 1;
+    if (m_Flags.b0 == 0)
+        m_Flags.b3 = 1;
 }
 
 // ============================================================================
@@ -69118,6 +72884,35 @@ extern "C" int __fastcall sub_000CD900(char* value, int unused)
     }
     return (int)((C_00080430*)(int)value)->sub_00080430();
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000CD920 (0x000CD920, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CD920
+// tool: GLM
+
+class Class_000CD920
+{
+public:
+    int sub_000CD920();
+    char pad[0x88];
+    unsigned int m_Field88;
+    unsigned int m_Field8C;
+};
+
+int Class_000CD920::sub_000CD920()
+{
+    if (m_Field8C > 0)
+        goto ret1;
+    if (m_Field88 > 0)
+    {
+    ret1:
+        return 1;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -70429,6 +74224,38 @@ int Class_000CF660::sub_000CF660()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000CF680 (0x000CF680, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CF680
+// tool: Claude Haiku
+
+extern "C" int DAT_0042F57C;
+
+struct Callee0CF680
+{
+    int sub_000D8A00();
+};
+
+class Class_000CF680
+{
+public:
+    bool sub_000CF680();
+    char m_pad00[0x178];
+    int m_Field178;
+};
+
+bool Class_000CF680::sub_000CF680()
+{
+    int r = 1000;
+    if (m_Field178 != 0) {
+        r = ((Callee0CF680*)m_Field178)->sub_000D8A00();
+    }
+    return r >= DAT_0042F57C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000CF6B0 (0x000CF6B0, 20 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -71405,6 +75232,69 @@ void Class_000CFE00::sub_000CFE00(bool value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000CFE20 (0x000CFE20, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CFE20
+// tool: Claude Haiku
+
+unsigned char __cdecl sub_000988B0(int x);
+
+class CCFE20 {
+public:
+    void sub_000CFE20(int x);
+    char m_pad00[0x198];
+    signed char m_198;
+    unsigned char m_199;
+    unsigned char m_19a;
+    unsigned char m_19b;
+    int m_19c;
+    unsigned char m_1a0;
+    char m_pad1a1[0x1b0 - 0x1a1];
+    int m_1b0;
+};
+
+void CCFE20::sub_000CFE20(int x)
+{
+    unsigned char f = (unsigned char)m_198;
+    if ((f & 0x80) != 0 || sub_000988B0(x) == 0) {
+        m_1a0 |= 1;
+    }
+    unsigned char g = (unsigned char)m_198;
+    if ((g & 0x80) != 0 || m_1b0 != 0) {
+        m_19c |= 3;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_000CFE70 (0x000CFE70, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000CFE70
+// tool: GLM
+
+class Class_000CFE70
+{
+public:
+    void sub_000CFE70(int a1);
+    char m_pad00[0x198];
+    char m_Field198;
+    char m_pad199[0x3];
+    int m_Field19C;
+    char m_pad1A0[0x10];
+    int m_Field1B0;
+};
+
+void Class_000CFE70::sub_000CFE70(int a1)
+{
+    if ((*(char*)((char*)this + 0x1A0) & 1) || m_Field1B0 || (m_Field198 & 0x80))
+        m_Field19C |= 3;
+    m_Field1B0 = a1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000CFEB0 (0x000CFEB0, 65 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -71633,6 +75523,45 @@ public:
 int Class_000D0050::sub_000D0050(int a1)
 {
     return *(int*)(*(int*)(*(int*)(*(int*)*(int*)(m_Field178 + 12) + 8) + 32) + (a1 * 4));
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D0070 (0x000D0070, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D0070
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_000D0070 (0x000D0070, 51 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000D0070
+{
+public:
+    void sub_000D0070(int a1);
+    char m_pad00[0x90];
+    int m_Field90; // +0x90
+    int m_Field94; // +0x94
+    int m_Field98; // +0x98
+    char m_pad9C[0xFC];
+    unsigned char m_Field198; // +0x198
+};
+
+void Class_000D0070::sub_000D0070(int a1)
+{
+    int t1;
+
+    m_Field90 = *(int*)a1;
+    m_Field94 = *(int*)(a1 + 4);
+    t1 = *(int*)(a1 + 8);
+    m_Field98 = *(int*)(a1 + 8);
+    if (!(m_Field198 & 2)) {
+        m_Field198 = (unsigned char)(m_Field198 & 254);
+    }
 }
 
 // ============================================================================
@@ -72193,6 +76122,48 @@ L_4C:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000D3C00 (0x000D3C00, 60 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D3C00
+// tool: Claude Haiku
+
+#include <math.h>
+
+extern "C" float DAT_0039D584;
+
+class Vec_000D3C00
+{
+public:
+    char m_pad00[0x10c];
+    float m_Field10C;
+    float m_Field110;
+    float m_Field114;
+};
+
+class Class_000D3C00
+{
+public:
+    char m_pad00[0x178];
+    Vec_000D3C00* m_Field178;
+
+    float sub_000D3C00();
+};
+
+float Class_000D3C00::sub_000D3C00()
+{
+    Vec_000D3C00* v = m_Field178;
+    if (v != 0) {
+        float z = v->m_Field114;
+        float y = v->m_Field110;
+        float x = v->m_Field10C;
+        return (float)sqrt((double)(x * x + y * y + z * z));
+    }
+    return DAT_0039D584;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000D3C40 (0x000D3C40, 64 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -72307,6 +76278,33 @@ void Class_000D6790::sub_000D6790()
         ((Object*)r_esi)->sub_002A9290();
         r_edi -= 1;
     } while (r_edi);
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D67B0 (0x000D67B0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D67B0
+// tool: Claude Haiku
+
+class Class_000D7830
+{
+public:
+    void sub_000D7830(int a);
+};
+
+class Class_000D67B0
+{
+public:
+    void sub_000D67B0(int a1);
+};
+
+void Class_000D67B0::sub_000D67B0(int a1)
+{
+    if (a1 >= 0 && a1 < 6) {
+        ((Class_000D7830*)((char*)this + a1 * 76))->sub_000D7830(0);
+    }
 }
 
 // ============================================================================
@@ -72781,6 +76779,35 @@ extern "C" void __cdecl sub_000D6E70(int value)
     ((C_000d7e20*)(int)&v_l12)->sub_000D7E20((unsigned int)DAT_004875E8);
     ((C_000d7f60*)(int)&v_l12)->sub_000D7F60();
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D7130 (0x000D7130, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D7130
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000D7130 (0x000D7130, 37 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00487520;
+
+int __cdecl sub_000D7130(int a1)
+{
+    int r_eax, t1;
+
+    r_eax = 0;
+    t1 = *(int*)a1;
+L_10:
+    if (*(int*)((r_eax * 4) + (int)&DAT_00487520) != t1) {
+        r_eax += 1;
+        if (r_eax < 42) goto L_10;
+        r_eax = 43;
+    }
+    return r_eax;
 }
 
 // ============================================================================
@@ -73414,6 +77441,29 @@ void Class_000D8020::sub_000D8020(int kind, unsigned char value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000D8030 (0x000D8030, 24 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D8030
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Returns true when the argument is 2 and the flag byte at +0x00 is set.
+class Class_000D8030
+{
+public:
+    bool sub_000D8030(int value);
+    bool m_Field00; // +0x00
+};
+
+bool Class_000D8030::sub_000D8030(int value)
+{
+    if (value == 2)
+        return m_Field00 != 0;
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000D8050 (0x000D8050, 19 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Stores the 16-bit second argument at +0x02 if the first argument equals 2.
@@ -73974,6 +78024,36 @@ L_57:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000D85E0 (0x000D85E0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D85E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000D85E0 (0x000D85E0, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000D85E0
+{
+public:
+    void sub_000D85E0(bool a1);
+    char m_pad00[0x22C];
+    unsigned char m_Field22C; // +0x22C
+};
+
+void Class_000D85E0::sub_000D85E0(bool a1)
+{
+    unsigned char t1;
+
+    t1 = m_Field22C;
+    if (a1 != ((unsigned char)(((unsigned char)(m_Field22C >> 1))) & 1)) {
+        m_Field22C = (unsigned char)(((unsigned char)(((unsigned char)(a1 << 1)) ^ t1)) & 2) ^ t1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_000D8610 (0x000D8610, 70 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -74154,6 +78234,55 @@ void Class_000D8750::sub_000D8750(bool a1)
     t1 = m_Field22C;
     if (((unsigned char)(m_Field22C >> 7)) != a1) {
         m_Field22C = (unsigned char)(((unsigned char)(t1 & 127)) | ((unsigned char)(a1 << 7)));
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D8780 (0x000D8780, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D8780
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000D8780 (0x000D8780, 41 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000D8780
+{
+public:
+    void sub_000D8780(bool a1);
+    char m_pad00[0x22D];
+    unsigned char m_Field22D; // +0x22D
+};
+
+void Class_000D8780::sub_000D8780(bool a1)
+{
+    unsigned char t1;
+
+    t1 = m_Field22D;
+    if ((unsigned char)(m_Field22D & 1) != a1) {
+        m_Field22D = (unsigned char)(((unsigned char)(((unsigned char)(t1 ^ a1)) & 1)) ^ t1);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D87B0 (0x000D87B0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D87B0
+// tool: Claude Haiku
+
+void __fastcall sub_000D87B0(char* self, int unused, unsigned char a)
+{
+    unsigned char v = *(unsigned char*)(self + 0x22D);
+    if (((v >> 1) & 1) != a) {
+        unsigned char t = (unsigned char)((a << 1) ^ v);
+        t = (unsigned char)(t & 2);
+        t = (unsigned char)(t ^ v);
+        *(unsigned char*)(self + 0x22D) = t;
     }
 }
 
@@ -74396,6 +78525,42 @@ void Class_000D8A10::sub_000D8A10(bool value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000D8A30 (0x000D8A30, 72 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D8A30
+// tool: Claude Haiku
+
+class Obj
+{
+public:
+    void sub_000D8A30(unsigned char v);
+    char p0[0x220];
+    int m220;
+    int m224;
+    unsigned char m228[4];
+    unsigned char m22c;
+};
+
+void Obj::sub_000D8A30(unsigned char v)
+{
+    unsigned char b = m22c;
+    if (((b >> 6) & 1) != v)
+    {
+        unsigned char nb = (unsigned char)((((unsigned char)(v << 6) ^ b) & 0x40) ^ b);
+        m22c = nb;
+        if (nb & 0x40)
+        {
+            m220 = 0;
+            return;
+        }
+        m224 = 0;
+        return;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_000D8A80 (0x000D8A80, 11 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -74414,6 +78579,27 @@ public:
 void Class_000D8A80::sub_000D8A80()
 {
     m_Field220 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000D8A90 (0x000D8A90, 15 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000D8A90
+// tool: GLM
+
+class Class_000D8A90
+{
+public:
+    int sub_000D8A90();
+    char m_pad00[0x220];
+    unsigned int m_Field220; // +0x220
+};
+
+int Class_000D8A90::sub_000D8A90()
+{
+    return m_Field220 < 300;
 }
 
 // ============================================================================
@@ -75342,6 +79528,40 @@ float Class_000DC610::sub_000DC610()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000DC620 (0x000DC620, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000DC620.cpp --va 0x000DC620 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000DC620
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_000D26F0 (Proto 0x000D26F0), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: 
+
+// sub_000DC620 (Proto 0x000DC620, 57 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" float DAT_003A6584;
+
+bool __stdcall sub_000DC620(float a1, float a2)
+{
+    float t1;
+
+    if (a2 > a1) {
+        t1 = a2 - a1;
+        if (DAT_003A6584 >= t1) goto L_34;
+        return false;
+    }
+    if ((a1 - a2) > DAT_003A6584) goto L_34;
+    return false;
+L_34:
+    return true;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000DC720 (0x000DC720, 40 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -75380,6 +79600,30 @@ extern "C" void __fastcall sub_000DC750(char* value, int unused, int value2)
 {
     *(float*)(int)value = (float)(double)sub_00098250((unsigned int)-1068953637, (unsigned int)1078530011, (unsigned int)value2);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000DC770 (0x000DC770, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000DC770
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_000983E0(int, int);
+extern "C" float __cdecl sub_00098250(float, float, float);
+
+class Class_000DC770
+{
+public:
+    void sub_000DC770(int* a1);
+    float m_Field00;
+};
+
+void Class_000DC770::sub_000DC770(int* a1)
+{
+    float v = sub_000983E0(a1[0], a1[2]);
+    m_Field00 = sub_00098250(-3.14159265f, 3.14159265f, v);
 }
 
 // ============================================================================
@@ -76956,6 +81200,45 @@ void Class_000E1230::sub_000E1230(const Class_000E1230& other)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000E12F0 (0x000E12F0, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000E12F0.cpp --va 0x000E12F0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000E12F0
+// tool: GLM
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05(int, int, int);
+};
+
+class Class_000E12F0
+{
+public:
+    void sub_000E12F0(int a1, int a2, float* a3);
+    char m_pad00[0x2C];
+    int m_Field2C; // +0x2C
+};
+
+void Class_000E12F0::sub_000E12F0(int a1, int a2, float* a3)
+{
+    if (m_Field2C) {
+        ((Object*)m_Field2C)->vfunc_05(a1, a2, (int)a3);
+    } else {
+        a3[2] = 0.0f;
+        a3[1] = 0.0f;
+        a3[0] = 0.0f;
+    }
+}
+// verify: python portal/verify.py x --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+
+// ============================================================================
 // [VERIFIED] sub_000E1320 (0x000E1320, 49 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -76998,6 +81281,80 @@ int Class_000E1320::sub_000E1320(int a1, int a2, int a3)
     *(float*)a3 = 0.0f;
     *(float*)(a3 + 12) = DAT_0039D664;
     return a3;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000E1590 (0x000E1590, 71 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000E1590.cpp --va 0x000E1590 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000E1590
+// tool: Claude Haiku
+
+extern "C" float sub_00098250(int a, int b, int c);
+
+float sub_000E1590(int a1, int a2, int a3, bool a4) {
+    if (a4) {
+        return sub_00098250(a2, a3, a1);
+    }
+    float f1 = *(float*)&a1;
+    float f2 = *(float*)&a2;
+    float f3 = *(float*)&a3;
+    if (f2 > f1) {
+        return f2;
+    }
+    if (f1 > f3) {
+        return f3;
+    }
+    return f1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000E21A0 (0x000E21A0, 80 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000E21A0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A7764[];
+extern "C" void __cdecl OperatorDelete(void* p);
+
+class Vb21A0 { public: virtual void f0(); virtual void f1(); };
+
+class CE21A0 {
+public:
+  volatile int m_00;
+  char m_04[4];
+  Vb21A0* volatile m_08;
+  char m_0c[0x10];
+  Vb21A0* m_1c;
+  char m_20[0xd0 - 0x20];
+  void* m_d0;
+  void* m_d4;
+  void sub_000217F0();
+  void sub_000E21A0();
+};
+
+void CE21A0::sub_000E21A0() {
+  m_00 = (int)DAT_003A7764;
+  Vb21A0* a = m_08;
+  if (a != 0) {
+    a->f1();
+    m_08 = 0;
+  }
+  Vb21A0* b = m_1c;
+  if (b != 0) {
+    b->f1();
+    m_1c = 0;
+  }
+  void* c = m_d0;
+  m_d4 = c;
+  if (c != 0) {
+    OperatorDelete(c);
+  }
+  sub_000217F0();
 }
 
 // ============================================================================
@@ -80226,6 +84583,58 @@ void __cdecl sub_000E9AE0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000E9B40 (0x000E9B40, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000E9B40
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000E9B40 (0x000E9B40, 46 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool DAT_00487994;
+extern "C" int DAT_00487990;
+extern "C" int __cdecl sub_000E9A60(void);
+extern "C" int __cdecl sub_0028E510(int);
+
+int __cdecl sub_000E9B40(void)
+{
+    if (!(1 & DAT_00487994)) {
+        *(int*)&DAT_00487994 |= 1;
+        DAT_00487990 = sub_0028E510(sub_000E9A60());
+    }
+    return (int)&DAT_00487990;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000E9B70 (0x000E9B70, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000E9B70
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000E9B70 (0x000E9B70, 46 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool DAT_0048799C;
+extern "C" int DAT_00487998;
+extern "C" int __cdecl sub_000E9AA0(void);
+extern "C" int __cdecl sub_0028E510(int);
+
+int __cdecl sub_000E9B70(void)
+{
+    if (!(1 & DAT_0048799C)) {
+        *(int*)&DAT_0048799C |= 1;
+        DAT_00487998 = sub_0028E510(sub_000E9AA0());
+    }
+    return (int)&DAT_00487998;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000E9BA0 (0x000E9BA0, 22 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -81467,6 +85876,102 @@ void Class_000EB6B0::sub_000EB6B0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000EB6C0 (0x000EB6C0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EB6C0
+// tool: Claude Haiku
+
+class Y_EB6C0 {
+public:
+    void sub_000ED9B0(int a, int b, int c);
+    void sub_000ED9D0(int a, int b, int c);
+};
+
+struct P_EB6C0 {
+    int m_00;
+    int m_04;
+    int m_08;
+};
+
+class C_EB6C0 {
+public:
+    void sub_000EB6C0(int a1, P_EB6C0* p);
+    char m_pad[0x14];
+    Y_EB6C0* m_14;
+};
+
+void C_EB6C0::sub_000EB6C0(int a1, P_EB6C0* p)
+{
+    switch (p->m_00) {
+    case 0:
+        m_14->sub_000ED9B0(a1, p->m_08, p->m_04);
+        break;
+    case 1:
+        m_14->sub_000ED9D0(a1, p->m_08, p->m_04);
+        break;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_000EB700 (0x000EB700, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EB700
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Compares the signed 32-bit fields at +0x10 of two objects, returning -1, 0 or 1.
+
+struct Item_000EB700
+{
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+};
+
+int __cdecl sub_000EB700(const Item_000EB700* a, const Item_000EB700* b)
+{
+    int av = a->m_Field10;
+    int bv = b->m_Field10;
+    if (av < bv)
+        return -1;
+    if (bv < av)
+        return 1;
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000EB720 (0x000EB720, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EB720
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_000EB720 (0x000EB720, 31 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+int __cdecl sub_000EB720(int a1, int a2)
+{
+    int r_eax, r_ecx;
+
+    r_eax = a1;
+    r_ecx = a2;
+    r_eax = *(int*)r_eax;
+    r_ecx = *(int*)(r_ecx + 16);
+    if (r_eax < r_ecx) {
+        r_eax |= -1;
+        return r_eax;
+    }
+    r_eax = r_ecx < r_eax;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000EB740 (0x000EB740, 18 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -81887,6 +86392,31 @@ void Class_000EBFC0::sub_000EBFC0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000EC240 (0x000EC240, 19 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EC240
+// tool: Claude Haiku
+
+// sub_000EC240 (0x000EC240, 19 bytes)
+class Class_000EC240
+{
+public:
+    Class_000EC240* sub_000EC240();
+    int m_Field00; // +0x00
+    unsigned char m_Field04; // +0x04
+};
+
+Class_000EC240* Class_000EC240::sub_000EC240()
+{
+    *(volatile int*)&m_Field00 = 0;
+    m_Field04 = 2;
+    *(volatile int*)&m_Field00 = 0;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000EC290 (0x000EC290, 238 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4 /arch:SSE
 // ============================================================================
@@ -82125,6 +86655,30 @@ extern "C" int __stdcall sub_000EB680(int, int);
 float __cdecl sub_000EC3D0(int a1, float a2)
 {
     return ((Object*)sub_000EB680(a1, 0))->sub_000EB6A0() / a2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000EC3F0 (0x000EC3F0, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EC3F0
+// tool: Claude Haiku
+
+int __stdcall sub_000EB680(int, int);
+
+struct Obj3F0
+{
+    float sub_000EB6A0();
+};
+
+float __cdecl sub_000EC3F0(int a1, int a2)
+{
+    Obj3F0* o = (Obj3F0*)sub_000EB680(a1, 0);
+    volatile float A = o->sub_000EB6A0();
+    Obj3F0* p = (Obj3F0*)sub_000EB680(a2, 0);
+    float B = p->sub_000EB6A0();
+    return A / B;
 }
 
 // ============================================================================
@@ -83207,6 +87761,37 @@ Class_000EDA20* Class_000EDA20::sub_000EDA20(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000EDAD0 (0x000EDAD0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EDAD0
+// tool: Claude Haiku
+
+class Elem_000EC3B0
+{
+public:
+    float sub_000EC3C0(int a1);
+    int sub_000EC3B0(int a1);
+};
+
+class Class_000EDAD0
+{
+public:
+    float sub_000EDAD0(int a1, int a2);
+};
+
+float Class_000EDAD0::sub_000EDAD0(int a1, int a2)
+{
+    unsigned char* base = (unsigned char*)this;
+    if (base[a1 * 8 + 8] == 1) {
+        return ((Elem_000EC3B0*)(base + a1 * 8 + 4))->sub_000EC3C0(a2);
+    }
+    int r = ((Elem_000EC3B0*)(base + a1 * 8 + 4))->sub_000EC3B0(a2);
+    return (float)r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000EE8A0 = Script::DBPostFloat (0x000EE8A0, 84 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Script command DBPostFloat: hands argument 1 as a number, 2 as a float, 3 as a number (else 0) to 0xEC140 of what 0xEB680 gives.
@@ -83945,6 +88530,35 @@ int Class_000EF290::sub_000EF290()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000EF2B0 (0x000EF2B0, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000EF2B0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000EF2B0 (0x000EF2B0, 39 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool DAT_00489474;
+extern "C" int DAT_00489470;
+extern "C" int __cdecl sub_00127B70(void);
+
+int __cdecl sub_000EF2B0(void)
+{
+    int t1;
+
+    if (!(1 & DAT_00489474)) {
+        *(int*)&DAT_00489474 |= 1;
+        t1 = sub_00127B70();
+        DAT_00489470 = t1 + 1;
+        return t1 + 1;
+    }
+    return DAT_00489470;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000EF2E0 (0x000EF2E0, 37 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -84483,6 +89097,34 @@ void Class_000F0520::sub_000F0520()
 }
 
 // ============================================================================
+// [VERIFIED] sub_000F0600 (0x000F0600, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000F0600.cpp --va 0x000F0600 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000F0600
+// tool: Claude Haiku
+
+class Class_000F0600 {
+public:
+    float m_00;
+    unsigned char m_04;
+    bool sub_000F0600(float a1);
+};
+
+bool Class_000F0600::sub_000F0600(float a1)
+{
+    float r;
+    if (m_04 != 0) {
+        r = (m_00 > a1) ? a1 : m_00;
+    } else {
+        r = (m_00 > a1) ? m_00 : a1;
+    }
+    m_00 = r;
+    return a1 == r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_000F0B80 (0x000F0B80, 89 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -84730,6 +89372,38 @@ public:
 bool Class_000F0E20::sub_000F0E20()
 {
     return m_Field54C;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000F0F00 (0x000F0F00, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000F0F00
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_000F0F00 (0x000F0F00, 33 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_000F0F00
+{
+public:
+    void sub_000F0F00(bool a1);
+    char m_pad00[0x555];
+    bool m_Field555; // +0x555
+    bool m_Field556; // +0x556
+};
+
+void Class_000F0F00::sub_000F0F00(bool a1)
+{
+    if (!a1) {
+        if (m_Field555) goto L_1E;
+    }
+    m_Field556 = false;
+    m_Field555 = false;
+L_1E:
+    ;
 }
 
 // ============================================================================
@@ -85316,6 +89990,33 @@ int Class_000F14E0::sub_000F14E0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_000F14F0 (0x000F14F0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000F14F0
+// tool: Claude Haiku
+
+extern "C" char* DAT_004879E8[];
+
+class Obj
+{
+public:
+    void sub_000F14F0(int a1, int a2, int a3);
+    float sub_0009A620();
+    void sub_0002C5E0(int a, int b, int c);
+};
+
+void Obj::sub_000F14F0(int a1, int a2, int a3)
+{
+    int e = *(int*)(*(char**)DAT_004879E8 + 0x2c);
+    float f = sub_0009A620();
+    int t = a3 - a2;
+    int r = (int)(f * (float)t + (float)a2);
+    sub_0002C5E0(a1, 0, r + e);
+}
+
+// ============================================================================
 // [VERIFIED] sub_000F1530 (0x000F1530, 15 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -85460,6 +90161,48 @@ public:
 int Class_000F15C0::sub_000F15C0()
 {
     return m_Field510;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000F1640 (0x000F1640, 71 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_000F1640.cpp --va 0x000F1640 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x000F1640
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_00099E50(int a);
+
+class X1640 {
+public:
+    int sub_0002A170();
+};
+
+class Y1640 {
+public:
+    int sub_0002B350(int a, int b);
+};
+
+class Z1640 {
+public:
+    Z1640();
+};
+
+extern "C" void __stdcall sub_000F1640(int a1, int a2, float a3, float* a4)
+{
+    int p = ((X1640*)a1)->sub_0002A170();
+    if (p != 0) {
+        int q = ((Y1640*)p)->sub_0002B350(a2, 0);
+        if (q != 0) {
+            if (*(char*)q != 0) {
+                float r = sub_00099E50(q);
+                *a4 = r;
+                return;
+            }
+        }
+    }
+    *a4 = a3;
 }
 
 // ============================================================================
@@ -86398,6 +91141,42 @@ L_3D:
 }
 
 // ============================================================================
+// [VERIFIED] sub_000F2860 (0x000F2860, 82 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000F2860
+// tool: Claude Haiku
+
+class CF2860 {
+public:
+    void sub_000F2860(int* src, unsigned char flag);
+    char m_pad00[0x1fc];
+    int m_1fc;
+    int m_200;
+    int m_204;
+    int m_208;
+    int m_20c;
+    char m_pad01[0x555 - 0x210];
+    unsigned char m_555;
+    unsigned char m_556;
+};
+
+void CF2860::sub_000F2860(int* src, unsigned char flag)
+{
+    if (flag == 0) {
+        if (m_555 != 0) return;
+    }
+    m_555 = flag;
+    m_556 = 1;
+    m_1fc = src[0];
+    m_200 = src[1];
+    m_204 = src[2];
+    m_208 = src[3];
+    m_20c = src[4];
+}
+
+// ============================================================================
 // [VERIFIED] sub_000F2990 (0x000F2990, 103 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -86632,6 +91411,33 @@ void Class_000F4E60::sub_000F4E60(bool a1)
             ((Object*)t2)->sub_00164210(0);
         }
     }
+}
+
+// ============================================================================
+// [VERIFIED] sub_000F4EA0 (0x000F4EA0, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000F4EA0
+// tool: Claude Haiku
+
+extern "C" void* FindObject(void* p, int t);
+
+struct Base_0002A170 { void* sub_0002A170(); };
+struct Base_0002B350 { void* sub_0002B350(int a, int b); };
+
+extern "C" void __stdcall sub_000F4EA0(int a, int b, unsigned int* out)
+{
+    void* r = ((Base_0002A170*)a)->sub_0002A170();
+    if (r != 0) {
+        void* q = ((Base_0002B350*)r)->sub_0002B350(b, 0);
+        void* obj = FindObject(q, 0);
+        if (obj != 0) {
+            *out = ((unsigned int*)obj)[4];
+            return;
+        }
+    }
+    *out = 0;
 }
 
 // ============================================================================
@@ -87019,6 +91825,32 @@ void Class_000F8790::sub_000F8790(int a1)
     }
 L_34:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_000F8CE0 (0x000F8CE0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x000F8CE0
+// tool: Claude Haiku
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00419818[];
+extern "C" void* __cdecl sub_0002ACC0(void*, int);
+
+class Class_000F8CE0
+{
+public:
+    void sub_000F8CE0(int a1);
+    void sub_000F5F90(int a1);
+};
+
+void Class_000F8CE0::sub_000F8CE0(int a1)
+{
+    void* p = sub_0002ACC0((void*)a1, 0);
+    void* r = __RTDynamicCast(p, 0, DAT_004195CC, DAT_00419818, 0);
+    sub_000F5F90((int)r);
 }
 
 // ============================================================================
@@ -88203,6 +93035,39 @@ L_39:
 }
 
 // ============================================================================
+// [VERIFIED] sub_00103C60 (0x00103C60, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00103C60
+// tool: Claude Haiku
+
+// sub_00103C60 (0x00103C60, 29 bytes)
+class Class_00103C60
+{
+public:
+    char m_pad00[0x8];
+    int sub_00103C60();
+    int m_Field08; // +0x08
+};
+
+int Class_00103C60::sub_00103C60()
+{
+    char *s = (char *)&m_Field08;
+    char *e = s + 1;
+    char *p = s;
+    char c;
+    int n;
+    volatile int len;
+    do {
+        c = *p++;
+    } while (c);
+    n = (int)(p - e);
+    len = n;
+    return n != 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00103D50 (0x00103D50, 48 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -88296,6 +93161,31 @@ public:
 bool Class_00104120::sub_00104120(int a1)
 {
     return *(int*)(*(int*)m_Field00 + 16) == a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00104790 (0x00104790, 17 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00104790
+// tool: Claude Haiku
+
+// sub_00104790 (0x00104790, 17 bytes)
+class Class_00104790
+{
+public:
+    void sub_00104790();
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+};
+
+void Class_00104790::sub_00104790()
+{
+    volatile int t = m_Field04;
+    m_Field00 = m_Field08;
+    m_Field04 = m_Field08;
 }
 
 // ============================================================================
@@ -88539,6 +93429,53 @@ public:
 int Class_00104FD0::sub_00104FD0()
 {
     return sub_0002AC90(m_Field24);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00104FE0 (0x00104FE0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00104FE0
+// tool: Claude Haiku
+
+extern "C" char DAT_003AB40C[];
+
+class Base_00104FE0 {
+public:
+    void sub_0002BEE0(int a1, int a2);
+};
+
+class Class_00104FE0 {
+public:
+    volatile unsigned int m_Field00;
+    char m_pad04[0x1c];
+    volatile int m_Field20;
+    void* volatile m_Field24;
+    volatile int m_Field28;
+    volatile int m_Field2C;
+    volatile int m_Field30;
+    unsigned char m_Field34;
+    unsigned char m_Field35;
+    unsigned char m_Field36;
+    unsigned char m_Field37;
+    Class_00104FE0* sub_00104FE0(int a1, int a2);
+};
+
+Class_00104FE0* Class_00104FE0::sub_00104FE0(int a1, int a2)
+{
+    ((Base_00104FE0*)this)->sub_0002BEE0(a1, a2);
+    m_Field00 = (unsigned int)DAT_003AB40C;
+    m_Field20 = 0;
+    m_Field24 = 0;
+    m_Field28 = 0;
+    m_Field2C = 0;
+    m_Field30 = 0;
+    m_Field34 = 0;
+    m_Field35 = 0;
+    m_Field36 = 0;
+    m_Field37 &= 0xfc;
+    return this;
 }
 
 // ============================================================================
@@ -88892,6 +93829,41 @@ L_18:
 }
 
 // ============================================================================
+// [VERIFIED] sub_00107170 (0x00107170, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00107170.cpp --va 0x00107170 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00107170
+// tool: Claude Haiku
+
+class Class_00107170
+{
+public:
+    void sub_00107170(int a1, float a2, float a3);
+    char m_pad00[0x4C];
+    int m_Field4C;
+    int m_Field50;
+    int m_Field54;
+    int m_Field58;
+    volatile int m_Field5C;
+    volatile float m_Field60;
+    float m_Field64;
+};
+
+void Class_00107170::sub_00107170(int a1, float a2, float a3)
+{
+    int* s = (int*)a1;
+    m_Field4C = s[0];
+    m_Field50 = s[1];
+    m_Field54 = s[2];
+    m_Field58 = s[3];
+    m_Field5C = s[4];
+    m_Field60 = a2;
+    m_Field64 = a3;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001079B0 (0x001079B0, 59 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -88923,6 +93895,28 @@ void Class_001079B0::sub_001079B0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00107B00 (0x00107B00, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00107B00
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_0009A620(void);
+
+int __cdecl sub_00107B00(int a, int b)
+{
+    float f = sub_0009A620();
+    int n = b - a + 1;
+    int r = (int)(f * (float)n);
+    int s = r + a;
+    if (b < s) {
+        return b;
+    }
+    return s;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00107BC0 (0x00107BC0, 18 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -88936,6 +93930,36 @@ bool __cdecl sub_00107BC0(int a1)
 {
     sub_002444F0(10, a1);
     return true;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00108AA0 (0x00108AA0, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00108AA0
+// tool: Claude Haiku
+
+extern "C" char DAT_00107BC0[];
+
+class Obj_00242120
+{
+public:
+    void sub_00242120(int a1, int a2);
+};
+
+class Class_00108AA0
+{
+public:
+    void sub_00108AA0();
+    char m_pad00[0x20];
+    int m_Field20;
+};
+
+void Class_00108AA0::sub_00108AA0()
+{
+    ((Obj_00242120*)((char*)this + 0x20))->sub_00242120((int)DAT_00107BC0, (int)((char*)this + 0x20));
+    ((Obj_00242120*)this)->sub_00242120((int)DAT_00107BC0, (int)this);
 }
 
 // ============================================================================
@@ -89244,6 +94268,32 @@ void Class_00109EF0::sub_00109EF0()
         DAT_00489658 = sub_000700C0((int)DAT_003AC0A0, 0);
     }
     m_Field64.sub_000CA300(DAT_0048965C, DAT_00489658);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0010A000 (0x0010A000, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0010A000
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Orders two entries by the unsigned 32-bit key at +0x10, returning -1, 0 or 1.
+// sub_0010A000 (0x0010A000, 27 bytes)
+
+struct Entry_0010A000
+{
+    char m_pad00[0x10];
+    unsigned int m_Key; // +0x10
+};
+
+int __cdecl sub_0010A000(const Entry_0010A000 *a, const Entry_0010A000 *b)
+{
+    if (a->m_Key < b->m_Key)
+        return -1;
+    if (a->m_Key > b->m_Key)
+        return 1;
+    return 0;
 }
 
 // ============================================================================
@@ -91310,6 +96360,41 @@ void Class_001101D0::sub_001101D0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00110620 (0x00110620, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00110620
+// tool: Claude Haiku
+
+extern "C" char DAT_0001631D[];
+
+class Target_00110000
+{
+public:
+    void sub_00110000(int a1, int a2, int a3);
+};
+
+class Class_00110620
+{
+public:
+    void sub_00110620(int a1, int a2);
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+    char m_pad14[0x70];
+    int m_Field84; // +0x84
+};
+
+void Class_00110620::sub_00110620(int a1, int a2)
+{
+    int r = a2;
+    if (a2 == (int)DAT_0001631D) {
+        r = *(int*)(*(int*)((char*)this + 0x84) + 0x4c);
+    }
+    ((Target_00110000*)a1)->sub_00110000(m_Field10, r, r);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00110AD0 (0x00110AD0, 82 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -91588,6 +96673,30 @@ Class_00111320* Class_00111320::sub_00111320()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00111410 (0x00111410, 81 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00111410
+// tool: Claude Haiku
+
+struct Q { int a, b, c, d; };
+
+class Part3 { public: void sub_00111390(int x); };
+
+class Obj {
+public:
+    Q m_Field00;
+    Q sub_00111410(int arg);
+};
+
+Q Obj::sub_00111410(int arg) {
+    Q L = m_Field00;
+    ((Part3*)&L.a)->sub_00111390(arg);
+    return L;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001114D0 (0x001114D0, 33 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Switches to the next of three slots, or reapplies the current slot when the mode is 0.
@@ -91706,6 +96815,56 @@ extern "C" int __fastcall sub_00111EE0(char* value, int unused, int obj, int obj
 }
 
 // ============================================================================
+// [VERIFIED] sub_00111F50 (0x00111F50, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00111F50
+// tool: Claude Haiku
+
+class Class_00111F50
+{
+public:
+    int sub_00111F50(int a1, int a2);
+    char m_pad00[0x4];
+    char* m_Field04; // +0x04
+};
+
+int Class_00111F50::sub_00111F50(int a1, int a2)
+{
+    unsigned int idx = (*(unsigned int*)(a1 + 0x74) >> 4) & 0x7F;
+    int v = *(int*)(m_Field04 + idx * 32);
+    return (v - *(int*)(a2 + 0x10)) == 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00111F80 (0x00111F80, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00111F80
+// tool: Claude Haiku
+
+class Class_00111F80
+{
+public:
+    int sub_00111F80(int a1, int a2);
+    char m_pad00[0x4];
+    char* m_Field04; // +0x04
+};
+
+int Class_00111F80::sub_00111F80(int a1, int a2)
+{
+    unsigned int idx = ((*(unsigned int*)(a1 + 116)) >> 4) & 127;
+    idx <<= 5;
+    int* slot = (int*)(m_Field04 + idx);
+    if (*slot == *(int*)(a2 + 16)) {
+        *slot = 0;
+    }
+    return (int)slot;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00111FB0 (0x00111FB0, 38 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -91732,6 +96891,30 @@ int Class_00111FB0::sub_00111FB0(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00112010 (0x00112010, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00112010.cpp --va 0x00112010 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00112010
+// tool: Claude Haiku
+
+class Class_00112010
+{
+public:
+    void sub_00112010(int a1, float a2);
+    char m_pad00[0x4];
+    int m_Field04; // +0x04
+};
+
+void Class_00112010::sub_00112010(int a1, float a2)
+{
+    unsigned int v = *(unsigned int*)(a1 + 0x74);
+    unsigned int idx = (v >> 4) & 0x7F;
+    *(float*)((char*)m_Field04 + (idx << 5) + 0x18) = a2;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00112040 (0x00112040, 26 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Returns a float from the table entry picked by bits of the given object's value at +0x74.
@@ -91745,6 +96928,30 @@ int Class_00111FB0::sub_00111FB0(int a1, int a2)
 extern "C" float __fastcall sub_00112040(char* value, int unused, int obj)
 {
     return *(float*)((char*)(((int)((unsigned int)*(int*)((char*)obj + 0x74) >> 4) & 127) << 5) + *(int*)((char*)(int)value + 4) + 24);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00112060 (0x00112060, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00112060.cpp --va 0x00112060 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00112060
+// tool: Claude Haiku
+
+class Class_00112060
+{
+public:
+    void sub_00112060(int a1, float a2);
+    char m_pad00[0x4];
+    char* m_Field04; // +0x04
+};
+
+void Class_00112060::sub_00112060(int a1, float a2)
+{
+    unsigned int idx = ((*(unsigned int*)(a1 + 116)) >> 4) & 127;
+    idx <<= 5;
+    *(float*)(m_Field04 + idx + 28) = a2;
 }
 
 // ============================================================================
@@ -92402,6 +97609,32 @@ int Class_00113450::sub_00113450(float a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00113490 (0x00113490, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00113490
+// tool: Claude Haiku
+
+extern "C" int DAT_004897F0;
+extern "C" float DAT_0039D658;
+
+struct Obj9
+{
+    float sub_00112090(int a);
+};
+
+extern "C" double sqrt(double);
+
+float __fastcall sub_00113490(char* self)
+{
+    if ((*(int*)(self + 0x74) & 0x7f0) != 0x7f0) {
+        return (float)sqrt(((Obj9*)DAT_004897F0)->sub_00112090((int)self));
+    }
+    return DAT_0039D658;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001134C0 (0x001134C0, 53 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -92847,6 +98080,35 @@ extern "C" int __fastcall sub_00114D10(char* value, int unused, int value2, int 
 }
 
 // ============================================================================
+// [VERIFIED] sub_00114DB0 (0x00114DB0, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00114DB0
+// tool: Claude Haiku
+
+extern "C" void sub_002444F0(int a, int b);
+
+struct Class_00114DB0 {
+    char m_pad00[0x40];
+    void sub_00114DB0();
+};
+
+void Class_00114DB0::sub_00114DB0() {
+    int* p = (int*)((char*)this + 0x40);
+    int n = 4;
+    do {
+        p -= 4;
+        int v = p[0];
+        p[1] = v;
+        if (v != 0) {
+            sub_002444F0(10, v);
+        }
+        n--;
+    } while (n != 0);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001151F0 (0x001151F0, 43 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -92922,6 +98184,174 @@ extern "C" int DAT_004898B8;
 int __cdecl sub_00115320(void)
 {
     return *(int*)(DAT_004898B8 + 8);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00115A10 (0x00115A10, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00115A10
+// tool: Claude Haiku
+
+struct Base_00162640 { void sub_00162640(int a); };
+struct Base_00162AE0 { void sub_00162AE0(int a); };
+
+class Class_00115A10 {
+public:
+    void* m_00;
+    char m_04[8];
+    signed char m_0C;
+    bool sub_00115A10(int a1, int a2, int a3);
+};
+
+bool Class_00115A10::sub_00115A10(int a1, int a2, int a3)
+{
+    int v = (signed char)((signed char*)this)[a1 + 4];
+    int c = m_0C;
+    if (v > c) {
+        m_0C = (signed char)v;
+        ((Base_00162640*)m_00)->sub_00162640(a2);
+        ((Base_00162AE0*)m_00)->sub_00162AE0(a3);
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00115A50 (0x00115A50, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00115A50
+// tool: Claude Haiku
+
+class Class_001628C0
+{
+public:
+    void sub_001628C0(int a1);
+};
+
+class Class_00115A50
+{
+public:
+    bool sub_00115A50(int a1, int a2);
+    int m_Field00; // +0x00
+    char m_pad04[0x9];
+    signed char m_Field0D; // +0x0D
+};
+
+bool Class_00115A50::sub_00115A50(int a1, int a2)
+{
+    int v = *(signed char*)((char*)this + a1 + 4);
+    if (v >= (int)m_Field0D) {
+        m_Field0D = (signed char)v;
+        ((Class_001628C0*)m_Field00)->sub_001628C0(a2);
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00115A80 (0x00115A80, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00115A80
+// tool: GLM
+
+struct Sub_00162610
+{
+    void sub_00162610();
+};
+
+class Class_00115A80
+{
+public:
+    Sub_00162610* m_Field00;
+    signed char m_arr[9];
+    volatile signed char m_Field0D;
+    bool sub_00115A80(int a1);
+};
+
+bool Class_00115A80::sub_00115A80(int a1)
+{
+    int x = m_arr[a1];
+    int d = m_Field0D;
+    if (x > d) {
+        m_Field0D = (signed char)x;
+        m_Field00->sub_00162610();
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00115AB0 (0x00115AB0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00115AB0
+// tool: Claude Haiku
+
+class Class_00162500
+{
+public:
+    void sub_00162500(int a);
+};
+
+class Class_00115AB0
+{
+public:
+    bool sub_00115AB0(int a1, int a2);
+    int m_Field00; // +0x00
+    char m_pad04[0xA];
+    signed char m_Field0E; // +0x0E
+};
+
+bool Class_00115AB0::sub_00115AB0(int a1, int a2)
+{
+    int v = (int)*(signed char*)((char*)this + a1 + 4);
+    if (v > (int)m_Field0E) {
+        m_Field0E = (signed char)v;
+        ((Class_00162500*)m_Field00)->sub_00162500(a2);
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00115B10 (0x00115B10, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00115B10
+// tool: Claude Haiku
+
+class Helper_00162520
+{
+public:
+    void sub_00162520(char* a1, int a2);
+};
+
+class Class_00115B10
+{
+public:
+    bool sub_00115B10(char* a1, char* a2, int a3);
+};
+
+bool Class_00115B10::sub_00115B10(char* a1, char* a2, int a3)
+{
+    int t = (int)this;
+    int x = *(signed char*)(a1 + t + 4);
+    int y = *(signed char*)(a2 + t + 0x10);
+    if (x > y) {
+        *(signed char*)(a2 + t + 0x10) = (signed char)x;
+        Helper_00162520* obj = *(Helper_00162520**)this;
+        obj->sub_00162520(a2, a3);
+        return true;
+    }
+    return false;
 }
 
 // ============================================================================
@@ -93093,6 +98523,35 @@ public:
 void* Class_001161D0::sub_001161D0()
 {
     return &m_Field30;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00116230 (0x00116230, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00116230
+// tool: Claude Haiku
+
+class Obj_000CA300
+{
+public:
+    void sub_000CA300(int a1, int a2);
+};
+
+class Class_00116230
+{
+public:
+    void sub_00116230();
+    char m_pad00[0x50];
+    int m_Field50;
+};
+
+void Class_00116230::sub_00116230()
+{
+    int t = ((m_Field50 - 1) != 0) ? 6 : 0;
+    t += 1;
+    ((Obj_000CA300*)((char*)this + 0x14))->sub_000CA300(t * 0xbb8, t * 0x1770);
 }
 
 // ============================================================================
@@ -93353,6 +98812,31 @@ void Class_001177F0::sub_001177F0(int a1)
 {
     sub_001173F0(a1);
     sub_00117490();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00117AC0 (0x00117AC0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00117AC0
+// tool: GLM
+
+extern "C" void OperatorDelete(void*);
+struct S {
+  int m0; volatile int m4; int m8;
+  char pad[0x81-0xC];
+  unsigned char f81;
+  void sub_001175E0(int);
+};
+void __fastcall sub_00117AC0(S* self){
+  self->sub_001175E0(3);
+  volatile int p = self->m4;
+  int q = self->m8;
+  self->f81 = 1;
+  self->m0 = q;
+  self->m4 = q;
+  if (q) OperatorDelete((void*)q);
 }
 
 // ============================================================================
@@ -93696,6 +99180,37 @@ void __cdecl AIStimulusTable_AddBasicEventWithReactData(Class_00104360* object, 
     object->sub_00104360(sub_002FC43E(argv[2]), sub_002FC43E(argv[3]), argv[4]);
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] sub_00119A80 (0x00119A80, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00119A80
+// tool: Claude Haiku
+
+extern "C" void* __cdecl sub_0002ACC0(int, int);
+extern "C" char DAT_00419818[];
+extern "C" char DAT_004195CC[];
+
+struct Callee119A80
+{
+    void sub_000F1990(int a);
+};
+
+struct Obj119A80
+{
+    char m_pad00[0x28];
+    int m_Field28;
+};
+
+void __cdecl sub_00119A80(int a1)
+{
+    Obj119A80* o = (Obj119A80*)a1;
+    int v = (int)sub_0002ACC0(o->m_Field28, 0);
+    void* d = __RTDynamicCast((void*)v, 0, DAT_004195CC, DAT_00419818, 0);
+    ((Callee119A80*)a1)->sub_000F1990((int)d);
 }
 
 // ============================================================================
@@ -94705,6 +100220,53 @@ const char* __cdecl CoverObject_GetCharacterTargetPosition(Class_00113160* objec
 }
 
 // ============================================================================
+// [VERIFIED] sub_0011CC50 (0x0011CC50, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0011CC50
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+extern "C" int __fastcall sub_00113500(int);
+extern "C" void* __cdecl sub_0009A220(int);
+
+extern "C" void* __cdecl sub_0011CC50(int a1)
+{
+    int t1 = sub_00113500(a1);
+    if (!t1) {
+        return DAT_0039D520;
+    }
+    return sub_0009A220(*(int*)(t1 + 16));
+}
+
+// ============================================================================
+// [VERIFIED] sub_0011CCD0 (0x0011CCD0, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0011CCD0
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+extern "C" int __cdecl sub_0009A220(int);
+
+class Class_00113560
+{
+public:
+    char* sub_00113560();
+};
+
+extern "C" char* __cdecl sub_0011CCD0(int a1)
+{
+    char* r = ((Class_00113560*)a1)->sub_00113560();
+    if (!r) {
+        return DAT_0039D520;
+    }
+    return (char*)sub_0009A220(*(int*)(r + 16));
+}
+
+// ============================================================================
 // [VERIFIED] sub_0011CDA0 (0x0011CDA0, 202 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -95551,6 +101113,37 @@ L_2F:
 }
 
 // ============================================================================
+// [VERIFIED] sub_0011E000 (0x0011E000, 31 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0011E000
+// tool: Claude Haiku
+
+extern "C" char DAT_003AAAE0[];
+extern "C" char DAT_003AE820[];
+extern "C" char DAT_003AE828[];
+
+struct Ctor5
+{
+    int m_Field00;
+    int m_Field04;
+    int m_Field08;
+    unsigned char m_Field0C;
+};
+
+Ctor5* __fastcall sub_0011E000(Ctor5* self)
+{
+    volatile int* v = (volatile int*)self;
+    v[1] = (int)DAT_003AAAE0;
+    v[0] = (int)DAT_003AE820;
+    v[1] = (int)DAT_003AE828;
+    v[2] = 0;
+    *(volatile unsigned char*)&self->m_Field0C = 0;
+    return self;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0011E050 (0x0011E050, 37 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -95584,6 +101177,48 @@ int Class_0011E050::sub_0011E050(int a1)
     }
 L_20:
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0011E0E0 (0x0011E0E0, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0011E0E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_00102F60 (Proto 0x00102F60), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_0011E0E0 (Proto 0x0011E0E0, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003AAAE0[];
+extern "C" void __cdecl OperatorDelete(int);
+
+class Class_0011E0E0
+{
+public:
+    int sub_0011E0E0(int a1);
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+};
+
+int Class_0011E0E0::sub_0011E0E0(int a1)
+{
+    int r_eax;
+
+    if (this) {
+        r_eax = (int)(&m_Field04);
+    } else {
+        r_eax = 0;
+    }
+    *(int*)r_eax = (int)DAT_003AAAE0;
+    if (a1 & 1) {
+        OperatorDelete((int)this);
+    }
+    r_eax = (int)this;
+    return r_eax;
 }
 
 // ============================================================================
@@ -97243,6 +102878,48 @@ Class_00120D40* Class_00120D40::sub_00120D40(int a1, int a2, int a3)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00120D70 (0x00120D70, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00120D70
+// tool: Claude Haiku
+
+extern "C" char DAT_003AEA80[];
+
+class Base_0011E180
+{
+public:
+    void sub_0011E180();
+};
+
+class Sub_00120480
+{
+public:
+    void sub_00120480(int a1);
+    int m_Field00;
+};
+
+class Class_00120D70 : public Base_0011E180
+{
+public:
+    Class_00120D70* sub_00120D70(int a1, int a2);
+    int m_Field00; // +0x00
+    char m_pad04[0x4];
+    Sub_00120480 m_Sub08; // +0x08
+    int m_Field0C; // +0x0C
+};
+
+Class_00120D70* Class_00120D70::sub_00120D70(int a1, int a2)
+{
+    Base_0011E180::sub_0011E180();
+    m_Field00 = (int)DAT_003AEA80;
+    m_Sub08.sub_00120480(a1);
+    m_Field0C = a2;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00120F60 (0x00120F60, 25 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -97270,6 +102947,41 @@ Class_00120F60* Class_00120F60::sub_00120F60()
     m_Field08 = 0;
     m_Field00 = (int)DAT_003AEAB0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00121120 (0x00121120, 80 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00121120
+// tool: Claude Haiku
+
+class X_00121120 {
+public:
+    virtual void s0();
+    virtual void s1();
+    void sub_00121070(int a, int b, int c, int d);
+    void sub_0011E1B0();
+};
+
+struct Z_00121120 {
+    void sub_001204E0();
+};
+
+struct Y_00121120 {
+    void sub_002CE560();
+};
+
+void sub_00121120(int a1, int a2, int a3, int a4) {
+    char frame[0x3c];
+    X_00121120* x = (X_00121120*)&frame[0];
+    x->sub_00121070(a1, a2, a3, a4);
+    x->s1();
+    x->sub_0011E1B0();
+    ((Z_00121120*)&frame[0x38])->sub_001204E0();
+    ((Y_00121120*)&frame[0x18])->sub_002CE560();
+    ((Y_00121120*)&frame[0x8])->sub_002CE560();
 }
 
 // ============================================================================
@@ -98500,6 +104212,77 @@ void __cdecl sub_00125390(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00125880 (0x00125880, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00125880
+// tool: Claude Haiku
+
+extern "C" char DAT_003AAAF8[];
+extern "C" char DAT_003AF8A0[];
+extern "C" char DAT_003AF8AC[];
+
+class Class_00125880
+{
+public:
+    Class_00125880* sub_00125880(int a1, int a2);
+    void sub_00129790(int a1, int a2);
+    int m_Field00; // +0x00
+    char m_pad04[0x50];
+    volatile int m_Field54; // +0x54
+    int m_Field58; // +0x58
+};
+
+Class_00125880* Class_00125880::sub_00125880(int a1, int a2)
+{
+    sub_00129790(a1, a2);
+    m_Field54 = (int)DAT_003AAAF8;
+    m_Field58 = 0;
+    m_Field00 = (int)DAT_003AF8AC;
+    m_Field54 = (int)DAT_003AF8A0;
+    return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001258D0 (0x001258D0, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001258D0
+// tool: Claude Haiku
+
+extern "C" char DAT_003AAAF8[];
+extern "C" char DAT_003AAB00[];
+extern "C" char DAT_003AF9AC[];
+extern "C" char DAT_003AF9A0[];
+extern "C" char DAT_003AF98C[];
+
+class Class_001258D0
+{
+public:
+    Class_001258D0* sub_001258D0(int a1, int a2);
+    void sub_00129790(int a1, int a2);
+    volatile int m_vt0;
+    char m_pad04[0x50];
+    volatile int m_vt54;
+    volatile int m_f58;
+    volatile int m_vt5c;
+};
+
+Class_001258D0* Class_001258D0::sub_001258D0(int a1, int a2)
+{
+    sub_00129790(a1, a2);
+    m_vt54 = (int)DAT_003AAAF8;
+    m_f58 = 0;
+    m_vt5c = (int)DAT_003AAB00;
+    m_vt0 = (int)DAT_003AF9AC;
+    m_vt54 = (int)DAT_003AF9A0;
+    m_vt5c = (int)DAT_003AF98C;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00125940 (0x00125940, 39 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -98616,6 +104399,42 @@ L_4F:
 }
 
 // ============================================================================
+// [VERIFIED] sub_00126000 (0x00126000, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00126000
+// tool: Claude Haiku
+
+extern "C" char DAT_003AAAF8[];
+extern "C" char DAT_003AFB7C[];
+extern "C" char DAT_003AFB84[];
+
+class Base_00129790
+{
+public:
+    void sub_00129790(int a1, int a2);
+};
+
+class Class_00126000
+{
+public:
+    Class_00126000* sub_00126000(int a1, int a2);
+    int m_Field00; // +0x00
+    char m_pad04[0x50];
+    volatile int m_Field54; // +0x54
+};
+
+Class_00126000* Class_00126000::sub_00126000(int a1, int a2)
+{
+    ((Base_00129790*)this)->sub_00129790(a1, a2);
+    m_Field54 = (int)DAT_003AAAF8;
+    m_Field00 = (int)DAT_003AFB84;
+    m_Field54 = (int)DAT_003AFB7C;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00126130 (0x00126130, 6 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -98692,6 +104511,44 @@ void Class_00126EC0::sub_00126EC0()
     }
     m_Field44->vfunc_01();
     sub_0002C720();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00126EF0 (0x00126EF0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00126EF0
+// tool: Claude Haiku
+
+extern "C" char DAT_003AAAF0[];
+extern "C" char DAT_003AFD98[];
+extern "C" char DAT_003AFDA4[];
+
+class Class_00129790
+{
+public:
+    void sub_00129790(int a, int b);
+};
+
+class Class_00126EF0
+{
+public:
+    Class_00126EF0* sub_00126EF0(int a1, int a2);
+    volatile int m_Field00; // +0x00
+    char m_pad04[0x50];
+    volatile int m_Field54; // +0x54
+    volatile int m_Field58; // +0x58
+};
+
+Class_00126EF0* Class_00126EF0::sub_00126EF0(int a1, int a2)
+{
+    ((Class_00129790*)this)->sub_00129790(a1, a2);
+    m_Field54 = (int)DAT_003AAAF0;
+    m_Field00 = (int)DAT_003AFDA4;
+    m_Field54 = (int)DAT_003AFD98;
+    m_Field58 = 0;
+    return this;
 }
 
 // ============================================================================
@@ -98952,6 +104809,52 @@ extern "C" int DAT_00489F20;
 bool __cdecl sub_00128A70(void)
 {
     return DAT_00489F20 > 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00129340 (0x00129340, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00129340
+// tool: GLM
+
+extern "C" char DAT_003AAAE0[];
+extern "C" void __fastcall sub_0002C720(void*);
+
+struct Obj {
+    virtual void d0();
+    virtual void v4();
+    virtual void v8();
+    virtual void vc();
+    virtual void v10();
+    virtual void v14(int);
+    virtual void v18();
+};
+
+struct S129340 {
+    char pad0[0x38];
+    int a38;
+    int a3c;
+    int a40;
+    Obj* o44;
+    char pad2[0xc];
+    int x54;
+    int x58;
+
+    void m();
+};
+
+void S129340::m() {
+    int* t = &x54;
+    int* q = t ? t + 1 : (int*)0;
+    *q = (int)DAT_003AAAE0;
+    int v = a38;
+    a3c = v;
+    if (v)
+        o44->v14(v);
+    o44->v4();
+    sub_0002C720(this);
 }
 
 // ============================================================================
@@ -99574,6 +105477,43 @@ extern "C" int __stdcall sub_0012DF90(int value)
     *(int*)((char*)(value3 * 8) + 0x48a01c) = result;
     DAT_0048A010 = value3 + 1;
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0012E050 (0x0012E050, 84 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0012E050.cpp --va 0x0012E050 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0012E050
+// tool: Claude Haiku
+
+extern "C" int DAT_0048A010;
+extern "C" char DAT_0048A018[];
+
+struct Ent {
+    int type;
+    int val;
+};
+
+extern "C" int __stdcall sub_0012E050(int a) {
+    int i = a;
+    if (i < 0) {
+        i += DAT_0048A010;
+    }
+    Ent* e = (Ent*)DAT_0048A018 + i;
+    int t = e->type;
+    if (t == 1) {
+        return e->val;
+    }
+    if (t == 2) {
+        return (int)*(float*)&e->val;
+    }
+    if (t == 3) {
+        unsigned char b = *(unsigned char*)&e->val;
+        return b != 0;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -100240,6 +106180,26 @@ void Class_00131D10::sub_00131D10()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00132F10 (0x00132F10, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00132F10
+// tool: Claude Haiku
+
+void __fastcall sub_00132F10(char* self, int unused, int value)
+{
+    if (value == -1) {
+        self[0x5C4] = (char)value;
+        return;
+    }
+    if ((unsigned int)value > 0x7f) {
+        value = 0x7f;
+    }
+    self[0x5C4] = (char)value;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00132F40 (0x00132F40, 15 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -100295,6 +106255,46 @@ float Class_00132FA0::sub_00132FA0()
     t1 = DAT_004879E8;
     local_4 = *(int*)(DAT_004879E8 + 44) - m_Field5B4;
     return ((float)local_4) * DAT_003A48F0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001333B0 (0x001333B0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001333B0
+// tool: Claude Haiku
+
+extern "C" int LookUpHandle(int a);
+
+struct Iface_001333B0 {
+    virtual void d0();
+    virtual void d1();
+    virtual void d2();
+    virtual void d3();
+    virtual bool f4(void* self, int h);
+};
+
+struct Holder_001333B0 { Iface_001333B0* m_00; };
+
+struct Base_00131810 { Holder_001333B0* sub_00131810(); };
+
+class Class_001333B0 {
+public:
+    char m_pad00[0x20];
+    int m_20;
+    bool sub_001333B0();
+};
+
+bool Class_001333B0::sub_001333B0()
+{
+    Holder_001333B0* o = ((Base_00131810*)this)->sub_00131810();
+    if (o != 0) {
+        int h = LookUpHandle(m_20);
+        Iface_001333B0* inner = o->m_00;
+        return inner->f4(this, h);
+    }
+    return true;
 }
 
 // ============================================================================
@@ -100414,6 +106414,37 @@ extern "C" void __cdecl sub_00133D70(int obj, int value, int value2)
     int ptr = (int)((C_00167030*)obj)->sub_00167030((unsigned int)1, (unsigned int)1);
     ((C_00146970*)ptr)->sub_00146970((unsigned int)value, (unsigned int)value2);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00133DB0 (0x00133DB0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00133DB0
+// tool: Claude Haiku
+
+extern "C" int DAT_0048A0A0;
+
+class Base_00166F70
+{
+public:
+    void sub_00166F70(int, int);
+    int sub_00167030(int, int);
+};
+
+class Class_00146450
+{
+public:
+    void sub_00146450(bool);
+};
+
+void __cdecl sub_00133DB0(int a1, unsigned char a2)
+{
+    Base_00166F70* o = (Base_00166F70*)a1;
+    o->sub_00166F70(1, DAT_0048A0A0);
+    int r = o->sub_00167030(1, 1);
+    ((Class_00146450*)r)->sub_00146450(a2 == 0);
 }
 
 // ============================================================================
@@ -100763,6 +106794,32 @@ extern "C" void __cdecl sub_00134090(int obj, int value)
     }
     ((C_0013CB00*)ptr)->sub_0013CB00((unsigned int)value);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00134120 (0x00134120, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00134120
+// tool: Claude Haiku
+
+struct Ret_00134120;
+struct Obj_00134120 {
+    void sub_00166F70(int a, int b);
+    Ret_00134120* sub_00167030(int a, int b);
+};
+struct Ret_00134120 {
+    void sub_00149760(bool a);
+};
+
+extern "C" int DAT_0048A0A8;
+
+extern "C" void sub_00134120(Obj_00134120* p, bool a2) {
+    int d = DAT_0048A0A8;
+    p->sub_00166F70(3, d);
+    Ret_00134120* r = p->sub_00167030(3, 1);
+    r->sub_00149760(!a2);
 }
 
 // ============================================================================
@@ -101838,6 +107895,56 @@ Class_00135170* Class_00135170::sub_00135170(int a1)
     m_Field10 = 0.0f;
     m_Field0C = 0.0f;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00136140 (0x00136140, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00136140
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_0002E260();
+extern "C" int __cdecl sub_00119C40();
+extern "C" float __cdecl sub_0002D8A0();
+
+class Target { public: void f(int a, int b, int c, float d); };
+typedef void (Target::*FnT)(int a, int b, int c, float d);
+
+void __cdecl sub_00136140(Target* a1, int a2, FnT fp) {
+    int esi = sub_0002E260();
+    int edi = sub_00119C40();
+    int ebx = sub_00119C40();
+    float d = sub_0002D8A0();
+    (a1->*fp)(esi, edi, ebx, d);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001364A0 (0x001364A0, 83 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001364A0
+// tool: Claude Haiku
+
+extern "C" float __cdecl sub_0002D8A0();
+
+class Obj;
+typedef void (Obj::*FnT)(float a, float b, float c, float d, float e);
+
+class Obj {
+public:
+    void f(float a, float b, float c, float d, float e);
+};
+
+void __cdecl sub_001364A0(Obj* o, int unused, FnT fp) {
+    float f0 = sub_0002D8A0();
+    float f1 = sub_0002D8A0();
+    float f2 = sub_0002D8A0();
+    float f3 = sub_0002D8A0();
+    float f4 = sub_0002D8A0();
+    (o->*fp)(f0, f1, f2, f3, f4);
 }
 
 // ============================================================================
@@ -103943,6 +110050,34 @@ float Class_0013D010::sub_0013D010()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0013D020 (0x0013D020, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0013D020.cpp --va 0x0013D020 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0013D020
+// tool: GLM
+
+class Class_00033D20 { public: bool sub_00033D20(); };
+class Class_0013D020 {
+public:
+    int sub_0013D020();
+    char pad0[0x34];
+    Class_00033D20 m_Sub34;
+    char pad[0x2C];
+    int m_Field64;
+    int m_Field68;
+};
+int Class_0013D020::sub_0013D020()
+{
+    if (m_Sub34.sub_00033D20()) {
+        int a = m_Field68, b = m_Field64;
+        return b < a ? b : a;
+    }
+    return -1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0013D050 (0x0013D050, 22 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Says whether sub_0002AC90 gives a nonzero result for the value at +0xCC.
@@ -104046,6 +110181,35 @@ void Class_0013DC70::sub_0013DC70()
 {
     ResultObj_0013DC70* obj = m_Field94->sub_00217380();
     obj->sub_00218050(0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0013DF20 (0x0013DF20, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0013DF20
+// tool: Claude Haiku
+
+extern "C" char* DAT_004879E8;
+
+class Class_0013DF20
+{
+public:
+    void sub_0013DF20(int a1);
+    char m_pad00[0x140];
+    int m_Field140; // +0x140
+};
+
+void Class_0013DF20::sub_0013DF20(int a1)
+{
+    int t1 = *(int*)(DAT_004879E8 + 0x2c) + a1;
+    int t2 = *(volatile int*)&m_Field140;
+    if (t2 < t1) {
+        m_Field140 = t1;
+        return;
+    }
+    m_Field140 = t2;
 }
 
 // ============================================================================
@@ -104371,6 +110535,48 @@ void Class_001464B0::sub_001464B0()
     m_Field7C = 0.0f;
     m_Field80 = 0.0f;
     m_Field84 = 0.0f;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001468D0 (0x001468D0, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001468D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001468D0 (Proto 0x001468D0, 59 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_001468D0
+{
+public:
+    void sub_001468D0(int a1);
+    char m_pad00[0x28];
+    int m_Field28; // +0x28
+    char m_pad2C[0x28];
+    int m_Field54; // +0x54
+    char m_pad58[0xC];
+    int m_Field64; // +0x64
+};
+
+void Class_001468D0::sub_001468D0(int a1)
+{
+    int t2, t3;
+
+    m_Field64 = a1;
+    t2 = LookUpHandle(m_Field28);
+    t3 = LookUpHandle(m_Field54);
+    if (t3) {
+        if (!t2) goto L_35;
+        if (a1 < 0) goto L_35;
+        *(int*)(t2 + 192) = a1;
+    }
+L_35:
+    ;
 }
 
 // ============================================================================
@@ -104851,6 +111057,49 @@ void Class_00149AA0::sub_00149AA0(float a1)
     t2 = sub_0002AC90(m_Field2C);
     if (t2) {
         *(float*)(t2 + 40) = a1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_00149AD0 (0x00149AD0, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00149AD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00149AD0 (0x00149AD0, 68 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_00149AD0
+{
+public:
+    void sub_00149AD0(int a1);
+    char m_pad00[0x2C];
+    int m_Field2C; // +0x2C
+    char m_pad30[0x18];
+    int m_Field48; // +0x48
+    char m_pad4C[0x13];
+    bool m_Field5F; // +0x5F
+};
+
+void Class_00149AD0::sub_00149AD0(int a1)
+{
+    int r_edi;
+
+    if (!m_Field5F) {
+        r_edi = LookUpHandle(m_Field2C);
+        if (!LookUpHandle(m_Field48)) {
+            *(int*)(r_edi + 48) = 1;
+            m_Field5F = true;
+            return;
+        }
+        m_Field5F = *(bool*)(r_edi + 105) & 1;
     }
 }
 
@@ -106470,6 +112719,49 @@ void Class_001522E0::sub_001522E0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001522F0 (0x001522F0, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001522F0
+// tool: Claude Haiku
+
+extern "C" char DAT_003B3080[];
+extern "C" char DAT_003B308C[];
+extern "C" void __fastcall sub_00029F90(void* self);
+
+struct Object_001522F0
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+};
+
+class Class_001522F0
+{
+public:
+    void sub_001522F0();
+    int m_Field00;
+    char m_pad04[0x80];
+    int m_Field84;
+    char m_pad88[0x24];
+    int m_FieldAC;
+};
+
+void Class_001522F0::sub_001522F0()
+{
+    m_Field00 = (int)DAT_003B308C;
+    ((Object_001522F0*)m_Field84)->vfunc_01();
+    char* p = (char*)this + 0xac;
+    int n = 2;
+    do {
+        p -= 0x10;
+        n -= 1;
+        *(int*)p = (int)DAT_003B3080;
+    } while (n);
+    return sub_00029F90(this);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00152350 (0x00152350, 59 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -106620,6 +112912,55 @@ public:
 float CameraObject_001527E0::sub_001527E0()
 {
     return m_Field84->m_Field10 * 57.295776f;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00153630 (0x00153630, 92 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00153630
+// tool: Claude Haiku
+
+extern "C" char DAT_003B31BC[];
+
+struct Base_00152810 { void sub_00152810(int a, int b); };
+
+class Class_00153630 {
+public:
+    volatile unsigned m_vptr;
+    char m_pad04[0x7C];
+    volatile int m_80;
+    char m_pad84[0x28];
+    volatile int m_AC;
+    volatile int m_B0;
+    char m_padB4[0xC];
+    volatile int m_C0;
+    char m_padC4[0xC];
+    volatile int m_D0;
+    char m_padD4[0xC];
+    volatile int m_E0;
+    char m_padE4[0x1C];
+    volatile int m_100;
+    volatile int m_104;
+    volatile unsigned char m_108;
+    Class_00153630* sub_00153630(int a1, int a2);
+};
+
+Class_00153630* Class_00153630::sub_00153630(int a1, int a2)
+{
+    ((Base_00152810*)this)->sub_00152810(a1, a2);
+    m_AC = 0;
+    m_100 = 0;
+    m_104 = 0;
+    m_108 = 0;
+    m_vptr = (unsigned)DAT_003B31BC;
+    m_80 = 5;
+    m_B0 = 0;
+    m_C0 = 0;
+    m_D0 = 0;
+    m_E0 = 0;
+    return this;
 }
 
 // ============================================================================
@@ -106872,6 +113213,50 @@ void __cdecl sub_00155790(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00156810 (0x00156810, 91 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00156810.cpp --va 0x00156810 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00156810
+// tool: Claude Haiku
+
+extern "C" char DAT_003B334C[];
+
+struct V3_00156810 { float x; float y; float z; };
+
+struct Out_00156810 {
+    float x;
+    float y;
+    float z;
+    char pad0C[8];
+    float m14;
+    unsigned char b18;
+    unsigned char b19;
+    unsigned char b1A;
+};
+
+class Class_00156810 {
+public:
+    char m_pad00[0x54];
+    V3_00156810 m_54;
+    void sub_00156810(Out_00156810* out, int a2);
+};
+
+void Class_00156810::sub_00156810(Out_00156810* out, int a2)
+{
+    V3_00156810 t = m_54;
+    out->x = t.x;
+    out->y = t.y;
+    out->z = t.z;
+    float k = *(float*)DAT_003B334C;
+    out->b18 = 1;
+    out->b19 = 0;
+    out->m14 = k;
+    out->b1A = 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00157FE0 (0x00157FE0, 17 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -107012,6 +113397,114 @@ bool Class_0015A660::sub_0015A660(bool a1)
 {
     m_FieldBB = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0015A6A0 (0x0015A6A0, 92 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0015A6A0
+// tool: Claude Haiku
+
+extern "C" char DAT_003B345C[];
+
+class Vb15A6A0 { public: virtual void f0(); virtual void f1(); };
+
+class C15A6A0 {
+public:
+  volatile int m_00;
+  char m_04[0x1fc];
+  void* volatile m_200;
+  Vb15A6A0* m_204;
+  Vb15A6A0* m_208;
+  void sub_001522F0();
+  void dtor();
+};
+
+void C15A6A0::dtor() {
+  m_00 = (int)DAT_003B345C;
+  Vb15A6A0* p = (Vb15A6A0*)m_200;
+  if (p) { p->f1(); m_200 = 0; }
+  if (m_204) { m_204->f1(); m_204 = 0; }
+  if (m_208) { m_208->f1(); m_208 = 0; }
+  sub_001522F0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0015A720 (0x0015A720, 81 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0015A720.cpp --va 0x0015A720 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0015A720
+// tool: Claude Haiku
+
+struct Vec3I {
+    int x;
+    int y;
+    int z;
+};
+
+struct Sub {
+    unsigned char b0;
+    char p1[0x1b];
+    int v1c;
+    int v20;
+    int v24;
+};
+
+extern "C" bool __fastcall sub_0015A720(char* self, int junk, Vec3I* src) {
+    Sub* s;
+    if (*(unsigned char*)(self + 0xb8)) {
+        s = (Sub*)(self + 0x164);
+    } else {
+        s = (Sub*)(self + 0xcc);
+    }
+    s->v1c = src->x;
+    s->v20 = src->y;
+    s->v24 = src->z;
+    s->b0 = 0;
+    *(int*)(self + 0xb4) |= (*(unsigned char*)(self + 0xb8) != 0) ? 4 : 1;
+    return true;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0015A780 (0x0015A780, 84 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0015A780
+// tool: Claude Haiku
+
+struct Sub {
+    char pad0[0x28];
+    unsigned char m_28;
+    char pad1[0x44 - 0x29];
+    int m_44;
+    int m_48;
+    int m_4C;
+};
+
+class Obj {
+public:
+    char pad0[0xb4];
+    unsigned m_B4;
+    unsigned char m_B8;
+    char pad1[0xcc - 0xb9];
+    bool sub_0015A780(int* v);
+};
+
+bool Obj::sub_0015A780(int* v) {
+    Sub* p;
+    if (m_B8 != 0) p = (Sub*)((char*)this + 0x164);
+    else p = (Sub*)((char*)this + 0xcc);
+    p->m_44 = v[0];
+    p->m_48 = v[1];
+    p->m_4C = v[2];
+    p->m_28 = 0;
+    m_B4 |= (m_B8 != 0) ? 8 : 2;
+    return true;
 }
 
 // ============================================================================
@@ -109134,6 +115627,46 @@ Class_0015FCB0* Class_0015FCB0::sub_0015FCB0(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0015FD10 (0x0015FD10, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0015FD10.cpp --va 0x0015FD10 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0015FD10
+// tool: Claude Haiku
+
+extern "C" unsigned char DAT_0048AE38;
+extern "C" int DAT_0048A9D8;
+extern "C" float DAT_0039D850;
+
+class X15FD10 {
+public:
+    bool sub_00164BA0();
+};
+
+class C15FD10 {
+public:
+    bool sub_0015FD10();
+    char m_pad[0x30];
+    float m_30;
+    char m_pad2[0x3c - 0x34];
+    float m_3c;
+};
+
+bool C15FD10::sub_0015FD10()
+{
+    if (DAT_0048AE38 != 0) {
+        return true;
+    }
+    bool r = ((X15FD10*)DAT_0048A9D8)->sub_00164BA0();
+    float f = m_30;
+    if (r) {
+        return f > DAT_0039D850;
+    }
+    return f > m_3c;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0015FD80 (0x0015FD80, 17 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -109609,6 +116142,43 @@ int Class_001623E0::sub_001623E0(int a1)
         m_FieldB9 |= 1;
     }
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00162400 (0x00162400, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00162400.cpp --va 0x00162400 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00162400
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00162400 (0x00162400, 58 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" float DAT_0039D584;
+
+int __stdcall sub_00162400(float a1, int a2)
+{
+    int r_eax;
+
+    r_eax = 0;
+    if (a1 > DAT_0039D584) {
+        do {
+            if (*(float*)(a2 + (r_eax * 4)) >= a1) goto L_2D;
+            r_eax += 1;
+        } while (r_eax < 4);
+        r_eax = 3;
+        return r_eax;
+    }
+L_2D:
+    if (r_eax >= 4) {
+        r_eax = 3;
+    }
+    return r_eax;
 }
 
 // ============================================================================
@@ -110554,6 +117124,39 @@ extern "C" bool __fastcall sub_00163620(char* value, int unused, int value2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001636C0 (0x001636C0, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001636C0
+// tool: Claude Haiku
+
+extern "C" int g_mainCharacter;
+extern "C" int __cdecl sub_001F6910(void);
+
+class Class_001F62E0
+{
+public:
+    bool sub_001F62E0();
+};
+
+class Class_001636C0
+{
+public:
+    bool sub_001636C0();
+    char m_pad00[0x18B];
+    bool m_Field18B;
+};
+
+bool Class_001636C0::sub_001636C0()
+{
+    if (g_mainCharacter != 0 && (int)this == g_mainCharacter) {
+        return ((Class_001F62E0*)sub_001F6910())->sub_001F62E0();
+    }
+    return m_Field18B;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001636E0 (0x001636E0, 26 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -111388,6 +117991,91 @@ int Class_00163EE0::sub_00163EE0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00163F00 (0x00163F00, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00163F00.cpp --va 0x00163F00 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00163F00
+// tool: Claude Haiku
+
+extern "C" int DAT_0048AAB0;
+extern "C" float DAT_0048AAA4;
+extern "C" float DAT_0048AAA8;
+extern "C" float DAT_0048AAAC;
+
+class Class_000D0040
+{
+public:
+    int sub_000D0040(int a1);
+};
+
+class Class_00163F00
+{
+public:
+    int sub_00163F00(int a1);
+    char m_pad00[0x1AC];
+    int m_Field1AC;
+};
+
+int Class_00163F00::sub_00163F00(int a1)
+{
+    if (!(DAT_0048AAB0 & 1)) {
+        DAT_0048AAB0 |= 1;
+        DAT_0048AAA4 = 0.0f;
+        DAT_0048AAA8 = 0.0f;
+        DAT_0048AAAC = 0.0f;
+    }
+    int x = m_Field1AC;
+    if (x) {
+        return ((Class_000D0040*)x)->sub_000D0040(a1);
+    }
+    return (int)&DAT_0048AAA4;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00163F50 (0x00163F50, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00163F50.cpp --va 0x00163F50 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00163F50
+// tool: Claude Haiku
+
+extern "C" char DAT_0048AAC0[];
+extern "C" char DAT_0048AAB4[];
+
+struct Obj163F50
+{
+    int sub_000D1E90(int a);
+};
+
+class Class_00163F50
+{
+public:
+    int* sub_00163F50(int a1);
+    char m_pad00[0x1AC];
+    int m_Field1AC;
+};
+
+int* Class_00163F50::sub_00163F50(int a1)
+{
+    unsigned char f = *(unsigned char*)DAT_0048AAC0;
+    if ((f & 1) == 0) {
+        int v = *(int*)DAT_0048AAC0;
+        *(int*)DAT_0048AAC0 = v | 1;
+        float z = 0.0f;
+        *(float*)(DAT_0048AAB4 + 0) = z;
+        *(float*)(DAT_0048AAB4 + 4) = z;
+        *(float*)(DAT_0048AAB4 + 8) = z;
+    }
+    if (m_Field1AC != 0) {
+        return (int*)((Obj163F50*)m_Field1AC)->sub_000D1E90(a1);
+    }
+    return (int*)DAT_0048AAB4;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00163FA0 (0x00163FA0, 10 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -111427,6 +118115,39 @@ extern "C" Object DAT_0048AA38;
 void __cdecl sub_00163FB0(void)
 {
     DAT_0048AA38.sub_0016FE30();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00163FC0 (0x00163FC0, 24 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00163FC0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00163FC0 (0x00163FC0, 24 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_00163FC0
+{
+public:
+    int sub_00163FC0();
+    char m_pad00[0xE0];
+    int m_FieldE0; // +0xE0
+};
+
+int Class_00163FC0::sub_00163FC0()
+{
+    int t2;
+
+    t2 = LookUpHandle(m_FieldE0);
+    if (!t2) {
+        return 0;
+    }
+    return *(int*)(t2 + 40);
 }
 
 // ============================================================================
@@ -112184,6 +118905,37 @@ public:
 void Class_001642C0::sub_001642C0()
 {
     ((Object*)(int)this + 896)->sub_00171230();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001642D0 = CharacterObject::IsDoingLoopedConversationAnim (0x001642D0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001642D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 1 at +0x423 from a bool and, when the bit is set, calls sub_000CA330 on the embedded object at +0x3AC.
+struct Object_001642D0
+{
+    void sub_000CA330();
+};
+
+class Class_001642D0
+{
+public:
+    void sub_001642D0(bool value);
+    char m_pad00[0x423];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+};
+
+void Class_001642D0::sub_001642D0(bool value)
+{
+    m_Flag1 = value;
+    if (m_Flag1) {
+        ((Object_001642D0*)(int)this + 0x3AC)->sub_000CA330();
+    }
 }
 
 // ============================================================================
@@ -112974,6 +119726,37 @@ void Class_00164880::sub_00164880()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00164890 (0x00164890, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00164890
+// tool: Claude Haiku
+
+extern "C" int g_mainCharacter;
+extern "C" int __cdecl sub_0015D970(void);
+
+class Class_0015D500
+{
+public:
+    bool sub_0015D500();
+};
+
+class Class_00164890
+{
+public:
+    bool sub_00164890();
+};
+
+bool Class_00164890::sub_00164890()
+{
+    if (g_mainCharacter != 0 && (int)this == g_mainCharacter) {
+        return ((Class_0015D500*)sub_0015D970())->sub_0015D500();
+    }
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001648B0 (0x001648B0, 21 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -113028,6 +119811,54 @@ int __cdecl sub_001648D0(void)
     if ((unsigned int)(DAT_0048A9F0 + 4000) < (unsigned int)r_eax) {
         DAT_0048A9EC = r_eax;
     }
+    return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00164930 (0x00164930, 78 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00164930.cpp --va 0x00164930 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00164930
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00164930 (0x00164930, 78 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool DAT_0048AAD0;
+extern "C" float DAT_0048AAC4;
+extern "C" float DAT_0048AAC8;
+extern "C" float DAT_0048AACC;
+
+class Class_00164930
+{
+public:
+    int sub_00164930();
+    char m_pad00[0x1AC];
+    int m_Field1AC; // +0x1AC
+};
+
+int Class_00164930::sub_00164930()
+{
+    int r_eax;
+
+    r_eax = 1;
+    if (!(1 & DAT_0048AAD0)) {
+        *(int*)&DAT_0048AAD0 = *(int*)&DAT_0048AAD0 | 1;
+        DAT_0048AAC4 = 0.0f;
+        DAT_0048AAC8 = 0.0f;
+        DAT_0048AACC = 0.0f;
+    }
+    r_eax = m_Field1AC;
+    if (r_eax) {
+        r_eax += 232;
+        return r_eax;
+    }
+    r_eax = (int)&DAT_0048AAC4;
     return r_eax;
 }
 
@@ -113666,6 +120497,28 @@ bool Class_00164CF0::sub_00164CF0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00164D00 (0x00164D00, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00164D00
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Reads flag bit a1 from the signed byte at +0x3C8.
+class Class_00164D00
+{
+public:
+    int sub_00164D00(int a1);
+    char m_pad00[0x3C8];
+    char m_Field3C8; // +0x3C8
+};
+
+int Class_00164D00::sub_00164D00(int a1)
+{
+    return ((m_Field3C8 & (1 << a1)) != 0);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00164D20 (0x00164D20, 8 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -113684,6 +120537,38 @@ public:
 void Class_00164D20::sub_00164D20()
 {
     m_Field3C8 = 255;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00164D30 (0x00164D30, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00164D30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00164D30 (0x00164D30, 48 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_00164D30
+{
+public:
+    Class_00164D30* sub_00164D30(int a1, bool a2);
+    char m_pad00[0x3C8];
+    unsigned char m_Field3C8; // +0x3C8
+};
+
+Class_00164D30* Class_00164D30::sub_00164D30(int a1, bool a2)
+{
+    if (a2) {
+        m_Field3C8 = (unsigned char)(m_Field3C8 | ((unsigned char)(1 << a1)));
+        return this;
+    }
+    m_Field3C8 = (unsigned char)(m_Field3C8 & (unsigned char)(~((unsigned char)(1 << a1))));
+    return this;
 }
 
 // ============================================================================
@@ -114122,6 +121007,38 @@ extern "C" void __fastcall sub_001651B0(char* value, int unused, int obj, int va
     ((C_00120720*)ptr3)->sub_00120720((unsigned int)value2);
     *(int*)((char*)(int)value + 0x34) = *(int*)((char*)obj2 + 0x10);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00165580 (0x00165580, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00165580
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_0002ACC0(int, int);
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00427DC0[];
+
+class Class_00098B90
+{
+public:
+    void sub_00098B90(int);
+};
+
+class Class_00165580
+{
+public:
+    char m_pad00[0xE8];
+    void sub_00165580(int a1);
+};
+
+void Class_00165580::sub_00165580(int a1)
+{
+    int obj = sub_0002ACC0(a1, 0);
+    int c = (int)__RTDynamicCast((void*)obj, 0, DAT_004195CC, DAT_00427DC0, 0);
+    ((Class_00098B90*)((char*)this + 0xe8))->sub_00098B90(c);
 }
 
 // ============================================================================
@@ -114597,6 +121514,32 @@ extern "C" Object DAT_0048AA30;
 void __cdecl sub_00166770(void)
 {
     DAT_0048AA30.sub_00098B90();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00166820 (0x00166820, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00166820
+// tool: GLM
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_004282B8[];
+extern "C" void* sub_0002ACC0(int, int);
+
+struct M { void sub_00173C30(void* a, void* b); };
+struct C {
+    char pad[0x2e8];
+    M m;
+    void sub_00166820(void* a);
+};
+
+void C::sub_00166820(void* a)
+{
+    void* c = (void*)sub_0002ACC0((int)a, 0);
+    c = (void*)__RTDynamicCast((void*)c, 0, (void*)DAT_004195CC, (void*)DAT_004282B8, 0);
+    m.sub_00173C30((void*)this, c);
 }
 
 // ============================================================================
@@ -115502,6 +122445,24 @@ void Class_00168A20::sub_00168A20(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00168A70 (0x00168A70, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00168A70
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Says whether the name the system keeps is not empty.
+
+extern "C" char* __cdecl sub_00165DF0();
+extern "C" unsigned int __cdecl strlen(const char*);
+
+bool __cdecl sub_00168A70()
+{
+    return strlen(sub_00165DF0()) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001693C0 (0x001693C0, 154 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -115557,6 +122518,43 @@ int Class_001693C0::sub_001693C0()
     }
 L_92:
     return 1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00169460 (0x00169460, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00169460
+// tool: Claude Haiku
+
+extern "C" int* DAT_0048A9D8[];
+extern "C" void* sub_001F6910();
+extern "C" int LookUpHandle(int h);
+
+struct Base_001F6390 { int sub_001F6390(); };
+struct Base_000F5770 { bool sub_000F5770(); };
+
+class Class_00169460 {
+public:
+    char m_pad00[0xE8];
+    int m_E8;
+    bool sub_00169460();
+};
+
+bool Class_00169460::sub_00169460()
+{
+    int g = *(int*)DAT_0048A9D8;
+    if (g != 0 && (int)this == g) {
+        void* r = sub_001F6910();
+        int v = ((Base_001F6390*)r)->sub_001F6390();
+        return v != 0;
+    }
+    int h = LookUpHandle(m_E8);
+    if (h != 0) {
+        return ((Base_000F5770*)h)->sub_000F5770();
+    }
+    return false;
 }
 
 // ============================================================================
@@ -116635,6 +123633,26 @@ Class_001709E0* Class_001709E0::sub_001709E0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00170A00 (0x00170A00, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00170A00
+// tool: Claude Haiku
+
+// sub_00170A00 (0x00170A00, 27 bytes)
+extern "C" int DAT_0042F744;
+extern "C" int DAT_004879E8;
+extern "C" int DAT_0048AD88;
+
+int __cdecl sub_00170A00(void)
+{
+    unsigned int a = DAT_0048AD88;
+    unsigned int b = DAT_0042F744 + a;
+    return (unsigned int)(*(unsigned int*)((char*)DAT_004879E8 + 44)) < b;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00170D70 (0x00170D70, 81 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -117583,6 +124601,41 @@ extern "C" int __fastcall sub_00175140(char* value, int unused)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001752A0 (0x001752A0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001752A0
+// tool: Claude Haiku
+
+class Obj
+{
+public:
+    void sub_001752A0();
+    void sub_00173560();
+    void sub_00174640();
+    void sub_001746E0();
+    int m_a;
+    int m_b;
+    int m_state;
+};
+
+void Obj::sub_001752A0()
+{
+    switch (m_state)
+    {
+    case 0:
+        sub_00173560();
+    case 4:
+        sub_00174640();
+        return;
+    case 1:
+        sub_001746E0();
+        return;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00175450 (0x00175450, 164 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -117729,6 +124782,41 @@ void Class_001755C0::sub_001755C0()
     }
 L_37:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00175600 (0x00175600, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00175600
+// tool: Claude Haiku
+
+class Obj
+{
+public:
+    void sub_00175600(int a1);
+    void sub_00173560();
+    void sub_00174640();
+    void sub_001746E0();
+    int m_a;
+    int m_b;
+    int m_state;
+};
+
+void Obj::sub_00175600(int a1)
+{
+    switch (m_state)
+    {
+    case 0:
+        sub_00173560();
+    case 4:
+        sub_00174640();
+        return;
+    case 1:
+        sub_001746E0();
+        return;
+    }
 }
 
 // ============================================================================
@@ -117915,6 +125003,28 @@ extern "C" bool __fastcall sub_00177210(char* value, int unused)
         return (bool)true;
     }
     return (bool)false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00177540 (0x00177540, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00177540
+// tool: Claude Haiku
+
+extern "C" int DAT_0048AE30;
+extern "C" int DAT_0048AE34;
+
+struct Obj8
+{
+    int sub_00098BB0(int a);
+};
+
+bool __cdecl sub_00177540(void)
+{
+    int* p = (int*)((Obj8*)&DAT_0048AE30)->sub_00098BB0(DAT_0048AE34);
+    return p[12] != 0;
 }
 
 // ============================================================================
@@ -118240,6 +125350,26 @@ public:
 void Class_00177F80::sub_00177F80(float value)
 {
     m_Field174 = value;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00177FA0 (0x00177FA0, 72 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00177FA0
+// tool: GLM
+
+extern "C" char DAT_0042F578[], DAT_0042F57C[], DAT_0048AEC0[], DAT_0042FA1C[];
+extern "C" char DAT_003B590C[], DAT_003B58EC[], DAT_003B58D4[], DAT_003B58C0[];
+extern "C" void __cdecl sub_0006FAF0(int, int, int);
+
+void sub_00177FA0()
+{
+  sub_0006FAF0((int)DAT_003B590C, 2, (int)DAT_0042F578);
+  sub_0006FAF0((int)DAT_003B58EC, 2, (int)DAT_0042F57C);
+  sub_0006FAF0((int)DAT_003B58D4, 4, (int)DAT_0048AEC0);
+  sub_0006FAF0((int)DAT_003B58C0, 4, (int)DAT_0042FA1C);
 }
 
 // ============================================================================
@@ -119368,6 +126498,47 @@ struct Object
 void __cdecl sub_001785E0(Object* object)
 {
     object->sub_00164110();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001785F0 = Script::CharacterObject_SetConversationType (0x001785F0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001785F0
+// tool: Claude Haiku
+
+class Tmp
+{
+public:
+    void sub_00242DF0(int v);
+    void sub_002A9290();
+    char pad[4];
+};
+
+class Ctx
+{
+public:
+    void sub_00163C90(Tmp* t);
+};
+
+struct Src
+{
+    char p0[8];
+    int m8;
+};
+
+extern "C" char __cdecl sub_001785F0(Ctx* a1, int unused, Src* a2)
+{
+    if (a1 != 0)
+    {
+        Tmp t;
+        t.sub_00242DF0(a2->m8);
+        a1->sub_00163C90(&t);
+        t.sub_002A9290();
+        return 1;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -121387,6 +128558,68 @@ void __cdecl sub_0017A140(int a1, int a2, int a3, int a4, int a5, int a6)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0017A1B0 (0x0017A1B0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0017A1B0
+// tool: GLM
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_004310CC[];
+extern "C" char DAT_004310DC[];
+extern "C" char DAT_00430D6C[];
+extern "C" char DAT_004310B0[];
+extern "C" char DAT_004310C0[];
+
+extern "C" void sub_0002E090();
+extern "C" void sub_00178910();
+extern "C" void sub_002169F0(void*, int, int, void*, void*, void*, void*);
+extern "C" void sub_0017A050(void*, int, int, void*, void*, void*, void*);
+
+extern "C" void sub_0017A1B0(void)
+{
+    DAT_00430D6C[0] = 10;
+    sub_002169F0((void*)DAT_004310CC, (int)DAT_004310DC, (int)DAT_0039D520,
+                 (void*)sub_0002E090, (void*)2, (void*)2, (void*)DAT_0039D520);
+    sub_0017A050((void*)DAT_004310B0, (int)DAT_004310C0, (int)DAT_0039D520,
+                 (void*)sub_00178910, (void*)4, (void*)4, (void*)DAT_0039D520);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0017A200 (0x0017A200, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0017A200
+// tool: x86-msvc71-r001 (our fine-tuned local model) draft, fixed by a deterministic rescue pass
+
+// what: Start-up code (a static initializer): runs once before the game starts, setting up one of its global objects.
+// how: shape
+
+// sub_0017A200 (0x0017A200, 79 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void sub_0002E090();
+extern "C" void sub_0002E0A0();
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_00430DF0[];
+extern "C" char DAT_00431108[];
+extern "C" char DAT_00431114[];
+extern "C" char DAT_00431120[];
+extern "C" char DAT_0043112C[];
+extern "C" void __cdecl sub_002169F0(int, int, int, int, int, int, int);
+
+void __cdecl sub_0017A200(void)
+{
+    *(unsigned char*)DAT_00430DF0 = 10;
+    sub_002169F0((int)DAT_00431120, (int)DAT_0043112C, (int)DAT_0039D520, ((int)sub_0002E090), 2, 2, (int)DAT_0039D520);
+    sub_002169F0((int)DAT_00431108, (int)DAT_00431114, (int)DAT_0039D520, ((int)sub_0002E0A0), 2, 2, (int)DAT_0039D520);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0017A330 (0x0017A330, 213 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Registers 1 script field (0x73780): overridePutAwayGun.
@@ -121468,6 +128701,38 @@ void __cdecl sub_0017A410()
     sub_00073780((int)DAT_004312D4, 6, 0, 0, 0x434, 0, 0, 0, 0);   // "maxFollowTonyDistance"
     sub_00073780((int)DAT_004312BC, 6, 0, 0, 0x438, 0, 0, 0, 0);   // "standardReactDistance"
     sub_00073780((int)DAT_004312A8, 6, 0, 0, 0x43c, 0, 0, 0, 0);   // "intimidatedDuration"
+}
+
+// ============================================================================
+// [VERIFIED] sub_0017A4C0 (0x0017A4C0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0017A4C0
+// tool: x86-msvc71-r001 (our fine-tuned local model) draft, fixed by a deterministic rescue pass
+
+// what: Start-up code (a static initializer): runs once before the game starts, setting up one of its global objects.
+// how: shape
+
+// sub_0017A4C0 (0x0017A4C0, 62 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void sub_0016E310();
+extern "C" void sub_0016F040();
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_0043131C[];
+extern "C" char DAT_00431334[];
+extern "C" void __cdecl CDT_EnableCapability(int, int, int, int, int, int);
+extern "C" void __cdecl CDT_Initialize(int, int, int, int, int, int);
+extern "C" void __cdecl sub_0017A0D0(int, int, int, int, int, int);
+extern "C" void __cdecl sub_0017A140(int, int, int, int, int, int);
+
+void __cdecl sub_0017A4C0(void)
+{
+    sub_0017A0D0((int)DAT_00431334, (int)DAT_0039D520, ((int)sub_0016F040), 3, 3, (int)DAT_0039D520);
+    sub_0017A140((int)DAT_0043131C, (int)DAT_0039D520, ((int)sub_0016E310), 4, 4, (int)DAT_0039D520);
 }
 
 // ============================================================================
@@ -122701,6 +129966,45 @@ bool Class_0017BE60::sub_0017BE60()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0017BE90 (0x0017BE90, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0017BE90
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0017BE90 (Proto 0x0017BE90, 45 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_004879E8;
+extern "C" int __cdecl LookUpHandle(int);
+
+class Class_0017BE90
+{
+public:
+    int sub_0017BE90();
+    char m_pad00[0x4];
+    int m_Field04; // +0x04
+    char m_pad08[0x10];
+    int m_Field18; // +0x18
+};
+
+int Class_0017BE90::sub_0017BE90()
+{
+    int t2;
+
+    if (LookUpHandle(m_Field04)) {
+        t2 = *(int*)(DAT_004879E8 + 44);
+        if (t2 - m_Field18 >= 0) {
+            return t2 - m_Field18;
+        }
+        return t2;
+    }
+    return 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0017BF20 (0x0017BF20, 60 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -122750,6 +130054,43 @@ Class_0017BF20* Class_0017BF20::sub_0017BF20(int a1)
     m_Field2C = false;
     m_Field2D = false;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0017C5A0 (0x0017C5A0, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0017C5A0
+// tool: Claude Haiku
+
+extern "C" void* DAT_004879E8;
+extern "C" int LookUpHandle(int h);
+
+struct Target_0017C5A0 {
+    void sub_001F32F0();
+};
+
+class Obj_0017C5A0 {
+public:
+    int m_00;
+    int m_04;
+    char m_08[8];
+    volatile int m_10;
+    char m_14[0x14];
+    unsigned char m_28;
+    void sub_0017C0D0(int a);
+    void sub_0017C5A0();
+};
+
+void Obj_0017C5A0::sub_0017C5A0() {
+    sub_0017C0D0(0);
+    m_28 = 0;
+    int* g = (int*)DAT_004879E8;
+    m_10 = g[11] + 0x1f4;
+    if (LookUpHandle(m_04)) {
+        ((Target_0017C5A0*)LookUpHandle(m_04))->sub_001F32F0();
+    }
 }
 
 // ============================================================================
@@ -123686,6 +131027,120 @@ Class_0017EE50* Class_0017EE50::sub_0017EE50(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00180270 (0x00180270, 71 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00180270
+// tool: Claude Haiku
+
+extern "C" char DAT_003B6434[];
+extern "C" char DAT_003B61E4[];
+extern "C" char DAT_003B6424[];
+
+namespace math
+{
+class Matrix
+{
+public:
+    void Identity();
+    char pad[0x40];
+};
+}
+
+class Ev
+{
+public:
+    virtual void f0();
+};
+
+class Obj
+{
+public:
+    Obj* sub_00180270(Ev* p, int unused);
+    void sub_000217D0();
+    volatile unsigned vp;
+    char p0[4];
+    volatile unsigned v8;
+    math::Matrix mat;
+    Ev* m4c;
+    int m50;
+    int m54;
+    int m58;
+};
+
+Obj* Obj::sub_00180270(Ev* p, int unused)
+{
+    sub_000217D0();
+    v8 = (unsigned)DAT_003B61E4;
+    vp = (unsigned)DAT_003B6434;
+    v8 = (unsigned)DAT_003B6424;
+    m4c = 0;
+    m50 = 0;
+    m54 = 0;
+    m58 = 0;
+    if (p != 0)
+    {
+        m4c = p;
+        p->f0();
+    }
+    mat.Identity();
+    return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00180730 (0x00180730, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00180730
+// tool: Claude Haiku
+
+extern "C" char DAT_003B6274[];
+extern "C" char DAT_003B628C[];
+extern "C" char DAT_003B6280[];
+
+class Vb180730 {
+public:
+    virtual void f0();
+};
+
+class C180730 {
+public:
+    C180730* sub_00180730(void* p, int b);
+    void sub_000217D0();
+    int m_00;
+    int m_04;
+    int m_08;
+    int m_0c;
+    int m_10;
+    int m_14;
+    int m_18;
+    int m_1c;
+    unsigned char m_20;
+    unsigned char m_21;
+};
+
+C180730* C180730::sub_00180730(void* p, int b)
+{
+    sub_000217D0();
+    *(volatile int*)((char*)this + 8) = (int)DAT_003B6274;
+    *(volatile int*)this = (int)DAT_003B628C;
+    *(volatile int*)((char*)this + 8) = (int)DAT_003B6280;
+    m_0c = 0;
+    m_10 = 0;
+    m_14 = 0;
+    m_18 = 0;
+    m_20 = 0;
+    m_21 = 0;
+    if (p != 0) {
+        m_0c = (int)p;
+        ((Vb180730*)p)->f0();
+    }
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00180880 (0x00180880, 62 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -123895,6 +131350,62 @@ Class_001809E0* Class_001809E0::sub_001809E0(int a1, int a2)
     }
     m_Field08 = a1;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00180A30 (0x00180A30, 63 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00180A30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00180A30 (0x00180A30, 63 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17(int);
+};
+
+extern "C" char DAT_003A5EC4[];
+extern "C" char DAT_003A5F5C[];
+extern "C" char DAT_003B62C8[];
+extern "C" char DAT_003B62D4[];
+extern "C" int __cdecl FindObjectByName(int);
+extern "C" void __cdecl sub_00024530(int, int, int, int, int);
+
+void __cdecl sub_00180A30(int a1, int a2)
+{
+    int t2;
+
+    if (a2) {
+        *(bool*)(a2 + 17) = true;
+        sub_00024530((int)DAT_003B62D4, (int)DAT_003A5F5C, (int)DAT_003A5EC4, 3, 0);
+        t2 = FindObjectByName((int)DAT_003B62C8);
+        if (!t2) goto L_3E;
+        ((Object*)t2)->vfunc_17(1);
+    }
+L_3E:
+    ;
 }
 
 // ============================================================================
@@ -126558,6 +134069,33 @@ int __cdecl sub_00187DB0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00188050 (0x00188050, 81 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00188050
+// tool: Claude Haiku
+
+extern "C" int LookUpHandle(int key);
+extern "C" int FindObject(int a, int b);
+extern "C" char DAT_0048C108[];
+extern "C" char DAT_00433D44[];
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00419774[];
+
+class X188050 { public: void sub_00098B90(int a); };
+
+extern "C" int __cdecl sub_00188050() {
+  int h = LookUpHandle(*(int*)(unsigned)DAT_0048C108);
+  if (h == 0) {
+    int f = FindObject(*(int*)(unsigned)DAT_00433D44, 0);
+    void* d = __RTDynamicCast((void*)f, 0, (void*)(unsigned)DAT_004195CC, (void*)(unsigned)DAT_00419774, 0);
+    ((X188050*)(unsigned)DAT_0048C108)->sub_00098B90((int)d);
+  }
+  return LookUpHandle(*(int*)(unsigned)DAT_0048C108);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00188110 = FireObject::SetSourceObject (0x00188110, 61 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -127402,6 +134940,81 @@ void Class_00189A80::sub_00189A80()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0018B290 (0x0018B290, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0018B290
+// tool: Claude Haiku
+
+extern "C" char DAT_003B90A8[];
+extern "C" char DAT_003A5544[];
+extern "C" void sub_000702E0(int a, int b, int c, int d, int e);
+
+class A_0018B290 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void f6(int a, int b) {}
+};
+
+class Obj_0018B290 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void d6() {}
+    virtual void d7() {}
+    virtual void d8() {}
+    virtual void d9() {}
+    virtual void d10() {}
+    virtual void d11() {}
+    virtual void d12() {}
+    virtual void d13() {}
+    virtual void d14() {}
+    virtual void d15() {}
+    virtual void d16() {}
+    virtual void d17() {}
+    virtual void d18() {}
+    virtual void d19() {}
+    virtual void d20() {}
+    virtual void d21() {}
+    virtual void d22() {}
+    virtual void d23() {}
+    virtual void d24() {}
+    virtual void d25() {}
+    virtual void d26() {}
+    virtual void d27() {}
+    virtual void d28() {}
+    virtual void d29() {}
+    virtual void d30() {}
+    virtual void d31() {}
+    virtual void d32() {}
+    virtual void d33() {}
+    virtual void d34() {}
+    virtual void d35() {}
+    virtual void f36(int a, int b) {}
+    char m_04[0x64];
+    A_0018B290* m_68;
+    void sub_0018B290();
+};
+
+void Obj_0018B290::sub_0018B290() {
+    if (m_68 != 0) {
+        m_68->f6(0, (int)DAT_003B90A8);
+    }
+    sub_000702E0((int)DAT_003A5544, 0, 0, 0, -1);
+    f36(0, 1);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0018BA50 (0x0018BA50, 50 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -127823,6 +135436,29 @@ void Class_0018CB60::sub_0018CB60()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0018D500 (0x0018D500, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0018D500
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_0018CB60(void);
+extern "C" void __cdecl sub_0018CBC0(void);
+
+extern "C" void __stdcall sub_0018D500(int a1)
+{
+    switch (a1) {
+    case 0:
+        sub_0018CB60();
+        break;
+    case 1:
+        sub_0018CBC0();
+        break;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_0018DF70 (0x0018DF70, 18 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -127844,6 +135480,40 @@ void Class_0018DF70::sub_0018DF70(int a1)
 {
     m_Field1AC = a1;
     sub_0018D680();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0018E280 (0x0018E280, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0018E280
+// tool: GLM
+
+class Class_0018E280
+{
+public:
+    void sub_0018E280(int a1);
+    char m_pad00[0x68];
+    int m_Field68; // +0x68
+    char m_pad6C[0x3C];
+    char m_FieldA8; // +0xA8
+    char m_FieldA9; // +0xA9
+};
+
+void Class_0018E280::sub_0018E280(int a1)
+{
+    switch (a1) {
+    case 0:
+        m_Field68 = 11;
+        break;
+    case 1:
+        if (m_FieldA8) {
+            m_FieldA9 = 1;
+            m_Field68 = 11;
+        }
+        break;
+    }
 }
 
 // ============================================================================
@@ -128199,6 +135869,61 @@ void Class_0018E530::sub_0018E530()
     m_Field90->sub_0019D420(0);
     m_Field78->vfunc_17(0);
     m_Field94->sub_0019D420(0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0018E570 (0x0018E570, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0018E570
+// tool: Claude Haiku
+
+class Obj_0018E570
+{
+public:
+    virtual void vf0();
+    virtual void vf1();
+    virtual void vf2();
+    virtual void vf3();
+    virtual void vf4();
+    virtual void vf5();
+    virtual void vf6();
+    virtual void vf7();
+    virtual void vf8();
+    virtual void vf9();
+    virtual void vf10();
+    virtual void vf11();
+    virtual void vf12();
+    virtual void vf13();
+    virtual void vf14();
+    virtual void vf15();
+    virtual void vf16();
+    virtual void vf17(int);
+};
+
+class Class_0018E570
+{
+public:
+    char m_pad00[0x80];
+    Obj_0018E570* m_Field80;
+    char m_pad84[4];
+    Obj_0018E570* m_Field88;
+    Obj_0018E570* m_Field8C;
+    char m_pad90[0xa8 - 0x90];
+    unsigned char m_FieldA8;
+
+    void sub_0018E570();
+};
+
+void Class_0018E570::sub_0018E570()
+{
+    m_Field8C->vf17(1);
+    if (m_FieldA8) {
+        m_Field80->vf17(1);
+    } else {
+        m_Field88->vf17(1);
+    }
 }
 
 // ============================================================================
@@ -129094,6 +136819,79 @@ Class_001928B0* Class_001928B0::sub_001928B0(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00192A70 (0x00192A70, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00192A70
+// tool: Claude Haiku
+
+extern "C" int __cdecl sprintf(char* b, const char* f, ...);
+extern "C" char DAT_003BAA64[];
+
+class Ev
+{
+public:
+    virtual void v0();
+    virtual void v1();
+    virtual void v2();
+    virtual void v3();
+    virtual void v4();
+    virtual void v5();
+    virtual void v6();
+    virtual void v7();
+    virtual void v8();
+    virtual void v9();
+    virtual void v10();
+    virtual void v11();
+    virtual void v12();
+    virtual void v13();
+    virtual void v14();
+    virtual void v15();
+    virtual void v16();
+    virtual void v17();
+    virtual void v18();
+    virtual void v19();
+    virtual void v20();
+    virtual void v21();
+    virtual void v22();
+    virtual void v23();
+    virtual void v24();
+    virtual void v25();
+    virtual void v26();
+    virtual void v27();
+    virtual void v28();
+    virtual void v29();
+    virtual void v30();
+    virtual void v31();
+    virtual void v32();
+    virtual void v33();
+    virtual void v34();
+    virtual void v35();
+    virtual void v36();
+    virtual void v37();
+    virtual void v38();
+    virtual void f39(void* b, int a, int c);
+};
+
+class Obj
+{
+public:
+    void sub_00192A70();
+    char p0[0x7c];
+    int m7c;
+    char p1[0x10];
+    Ev* m90;
+};
+
+void Obj::sub_00192A70()
+{
+    char buf[256];
+    sprintf(buf, (const char*)DAT_003BAA64, m7c);
+    m90->f39(buf, 0, 1);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00193060 (0x00193060, 18 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -129716,6 +137514,25 @@ void Class_001959A0::sub_001959A0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00195AE0 (0x00195AE0, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00195AE0
+// tool: GLM
+
+struct It { char pad[0x60]; volatile unsigned flags; };
+struct Self { int pad; int pad2; It* volatile* begin; It* volatile* end; bool allClear(); };
+bool Self::allClear() {
+  int n = (int)(end - begin);
+  for (int i = 0; i < n; ++i) {
+    It* it = begin[i];
+    if (it && (it->flags & 8)) return false;
+  }
+  return true;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00195E90 (0x00195E90, 18 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -130262,6 +138079,45 @@ int Class_001975D0::sub_001975D0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00197880 (0x00197880, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00197880
+// tool: GLM
+
+extern "C" char DAT_0039E2B8[];
+extern "C" char DAT_003A40CC[];
+extern "C" char DAT_003BBC08[];
+extern "C" char DAT_003BBB94[];
+extern "C" char DAT_003BBBB4[];
+extern "C" void __cdecl sub_0006FB50(int, int, int, int);
+
+class Class_00197880
+{
+public:
+    void sub_00197880();
+    volatile int m_Field00;
+    char m_pad04[0x28];
+    volatile int m_Field2C;
+    char m_pad30[0x8];
+    int m_Field38;
+    char m_pad3C[0x2C];
+    bool m_Field68;
+    bool m_Field69;
+};
+
+void Class_00197880::sub_00197880()
+{
+    m_Field00 = (int)DAT_003BBC08;
+    m_Field2C = (int)DAT_003BBB94;
+    sub_0006FB50((int)DAT_003BBBB4, (int)DAT_0039E2B8, (int)DAT_003A40CC, (int)DAT_0039E2B8);
+    m_Field38 = 0;
+    m_Field68 = true;
+    m_Field69 = false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00197F50 (0x00197F50, 24 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -130311,6 +138167,87 @@ void Class_00197F70::sub_00197F70(int a1)
 {
     m_Field08 = a1;
     sub_00197690();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001981D0 (0x001981D0, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001981D0
+// tool: Claude Haiku
+
+class Class_001981D0
+{
+public:
+    void sub_001981D0(int a1);
+    char m_pad00[0x8];
+    int m_Field08;
+    int m_Field0C;
+};
+
+void Class_001981D0::sub_001981D0(int a1)
+{
+    int r = m_Field08;
+    if (r != m_Field0C) {
+        if (a1 != 0) {
+            if ((unsigned)r < *(volatile unsigned*)&m_Field0C) {
+                m_Field08 = r + 4;
+                if (r != 0) {
+                    *(int*)r = a1;
+                }
+            }
+        }
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001994C0 (0x001994C0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001994C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003BBFA4[];
+extern "C" char DAT_003BBF9C[];
+extern "C" char DAT_003BBD6C[];
+extern "C" char DAT_003BBD64[];
+extern "C" void __cdecl OperatorDelete(void* p);
+
+class Obj_001994C0 {
+public:
+    virtual void vf0(int a);
+};
+
+class Class_001994C0 {
+public:
+    volatile unsigned int m_Field00;
+    char m_pad04[0x60];
+    volatile unsigned int m_Field64;
+    Obj_001994C0* m_Field68;
+    char m_pad6C[0x30];
+    void* m_Field9C;
+    void sub_001994C0();
+    void sub_00193F80();
+};
+
+void Class_001994C0::sub_001994C0()
+{
+    void* p = m_Field9C;
+    m_Field00 = (unsigned int)DAT_003BBFA4;
+    m_Field64 = (unsigned int)DAT_003BBF9C;
+    if (p != 0) {
+        OperatorDelete(p);
+        m_Field9C = 0;
+    }
+    Obj_001994C0* o = m_Field68;
+    m_Field00 = (unsigned int)DAT_003BBD6C;
+    m_Field64 = (unsigned int)DAT_003BBD64;
+    if (o != 0) {
+        o->vf0(1);
+    }
+    sub_00193F80();
 }
 
 // ============================================================================
@@ -131635,6 +139572,50 @@ void Class_001A25F0::sub_001A25F0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001A2A10 (0x001A2A10, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A2A10
+// tool: Claude Haiku
+
+extern "C" char DAT_003BD6B4[];
+extern "C" char DAT_003BD6AC[];
+void __cdecl OperatorDelete(void* p);
+
+struct P1A2A10 {
+    virtual void f0(int a) = 0;
+};
+
+class C1A2A10 {
+public:
+    void sub_001A2A10();
+    void sub_00193F80();
+    char m_pad00[0x64];
+    int m_64;
+    char m_pad68[0x84 - 0x68];
+    P1A2A10* m_84;
+    void* m_88;
+};
+
+void C1A2A10::sub_001A2A10()
+{
+    P1A2A10* a = m_84;
+    *(int*)this = (int)DAT_003BD6B4;
+    *(int*)((char*)this + 0x64) = (int)DAT_003BD6AC;
+    if (a != 0) {
+        a->f0(1);
+        m_84 = 0;
+    }
+    void* b = m_88;
+    if (b != 0) {
+        OperatorDelete(b);
+        m_88 = 0;
+    }
+    sub_00193F80();
+}
+
+// ============================================================================
 // [VERIFIED] sub_001A2EA0 (0x001A2EA0, 63 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -132395,6 +140376,85 @@ extern "C" void __stdcall sub_001A5400(int value)
     *(int*)&v_l40[9] = 9;
     ((C_00195b40*)ptr)->sub_00195B40((unsigned int)value, (unsigned int)10, (unsigned int)value2, (unsigned int)0, (unsigned int)1);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001A5A60 (0x001A5A60, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A5A60
+// tool: Claude Haiku
+
+extern "C" char DAT_003B9BDC[];
+extern "C" char DAT_003BE4E4[];
+extern "C" char DAT_003BE4EC[];
+extern "C" char DAT_003BE504[];
+
+class Class_00190130
+{
+public:
+    void sub_00190130(int a1, int a2);
+};
+
+class Class_001A5A60
+{
+public:
+    Class_001A5A60* sub_001A5A60(int a1, int a2);
+    int m_Field00;
+    char m_pad04[0x60];
+    int m_Field64;
+    int m_Field68;
+    char m_pad6C[0xA4];
+    volatile int m_Field110;
+};
+
+Class_001A5A60* Class_001A5A60::sub_001A5A60(int a1, int a2)
+{
+    ((Class_00190130*)this)->sub_00190130(a1, a2);
+    m_Field110 = (int)DAT_003B9BDC;
+    m_Field00 = (int)DAT_003BE504;
+    m_Field64 = (int)DAT_003BE4EC;
+    m_Field110 = (int)DAT_003BE4E4;
+    m_Field68 = 2;
+    return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001A5BA0 (0x001A5BA0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A5BA0
+// tool: Claude Haiku
+
+extern "C" void* FindObjectByName(const char* name);
+extern "C" char DAT_003BE618[];
+
+struct VObj_001A5BA0 {
+    virtual void v00(); virtual void v01(); virtual void v02(); virtual void v03(); virtual void v04();
+    virtual void v05(); virtual void v06(); virtual void v07(); virtual void v08(); virtual void v09();
+    virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14();
+    virtual void v15(); virtual void v16();
+    virtual void v17(int a);
+    virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22();
+    virtual void v23(); virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27();
+    virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31(); virtual void v32();
+    virtual void v33();
+    virtual void v34(unsigned char* p);
+};
+
+struct Class_001A5BA0 {
+    void sub_001A5BA0(int a1);
+};
+
+void Class_001A5BA0::sub_001A5BA0(int a1) {
+    int t;
+    VObj_001A5BA0* o = (VObj_001A5BA0*)FindObjectByName(DAT_003BE618);
+    if (o != 0) {
+        o->v34((unsigned char*)&t + 3);
+        o->v17(a1);
+    }
 }
 
 // ============================================================================
@@ -133179,6 +141239,35 @@ extern "C" bool __cdecl sub_001AB7C0(int value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001AB820 (0x001AB820, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001AB820
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001AB820 (0x001AB820, 34 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl FindObject(int, int);
+extern "C" bool __cdecl sub_001AB5E0(int);
+
+bool __cdecl sub_001AB820(int a1)
+{
+    int t1;
+
+    t1 = FindObject(a1, 0);
+    if (t1) {
+        a1 = *(int*)(t1 + 16);
+        return sub_001AB5E0(a1);
+    }
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001ABFC0 (0x001ABFC0, 26 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -133288,6 +141377,53 @@ void Class_001ACE00::sub_001ACE00()
 {
     m_Field00 = (int)DAT_003BF0A4;
     sub_0002C720();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001AD550 (0x001AD550, 78 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001AD550
+// tool: Claude Haiku
+
+class VB1AD550 {
+public:
+  virtual void v0(); virtual void v1(); virtual void v2(); virtual void v3(); virtual void v4(); virtual void v5(); virtual void v6(); virtual void v7();
+  virtual void v8(); virtual void v9(); virtual void v10(); virtual void v11(); virtual void v12(); virtual void v13(); virtual void v14(); virtual void v15();
+  virtual void v16(); virtual void v17(); virtual void v18(); virtual void v19(); virtual void v20(); virtual void v21(); virtual void v22(); virtual void v23();
+  virtual void v24(); virtual void v25(); virtual void v26(); virtual void v27(); virtual void v28(); virtual void v29(); virtual void v30(); virtual void v31();
+  virtual void v32(); virtual void v33(); virtual void v34(); virtual void v35();
+  virtual void v36(int a, int b);
+};
+
+class C1AD550 {
+public:
+  char m_00[0xa0];
+  unsigned char m_a0;
+  void sub_001AD550(int mode);
+};
+
+void C1AD550::sub_001AD550(int mode) {
+  switch (mode) {
+  case 0: {
+    unsigned char a = m_a0;
+    if ((a & 4) == 0) {
+      m_a0 = a & 0xfe;
+      ((VB1AD550*)this)->v36(0, 1);
+    }
+    break;
+  }
+  case 1: {
+    unsigned char a = m_a0;
+    if ((a & 2) == 0) {
+      a = a | 1;
+      m_a0 = a;
+      ((VB1AD550*)this)->v36(0, 1);
+    }
+    break;
+  }
+  }
 }
 
 // ============================================================================
@@ -133477,6 +141613,30 @@ void Class_001ADEC0::sub_001ADEC0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001AF190 (0x001AF190, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001AF190
+// tool: Claude Haiku
+
+extern "C" char DAT_003BF9F8[];
+extern "C" int DAT_0048C898;
+extern "C" int __cdecl sprintf(char* buffer, const char* format, ...);
+
+struct Callee1AF190
+{
+    void sub_001A5F70(const char* text);
+};
+
+void __stdcall sub_001AF190(int value)
+{
+    char text[0x40];
+    sprintf(text, DAT_003BF9F8, value);
+    ((Callee1AF190*)DAT_0048C898)->sub_001A5F70(text);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001AF5C0 (0x001AF5C0, 78 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -133562,6 +141722,97 @@ int Class_001AF7E0::sub_001AF7E0()
         m_FieldA4 = 0;
     }
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001B1290 (0x001B1290, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B1290
+// tool: Claude Haiku
+
+extern "C" char DAT_003C020C[];
+extern "C" int sub_0006FB50(int a, int b, int c);
+extern "C" int dAtob(int a);
+
+class R_001B1290 {
+public:
+    char m_00[8];
+    int m_08;
+    int m_0c;
+};
+
+class Ob_001B1290 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void d6() {}
+    virtual R_001B1290* f7() { return 0; }
+    int sub_001975D0();
+};
+
+class Obj_001B1290 {
+public:
+    char m_00[0x6c];
+    Ob_001B1290* m_6c;
+    void sub_001AEDD0();
+    void sub_001B1290();
+};
+
+void Obj_001B1290::sub_001B1290() {
+    Ob_001B1290* o = m_6c;
+    if (o != 0) {
+        if (o->sub_001975D0() != 0) {
+            R_001B1290* r = m_6c->f7();
+            int s = sub_0006FB50((int)DAT_003C020C, r->m_0c, r->m_08);
+            dAtob(s);
+            sub_001AEDD0();
+        }
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001B2630 (0x001B2630, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B2630
+// tool: Claude Haiku
+
+extern "C" char DAT_003BC9F4[];
+extern "C" void __cdecl sub_00080300(int);
+
+class Other_001B1E20
+{
+public:
+    void sub_001B1E20();
+};
+
+class Class_001B2630
+{
+public:
+    void sub_001B2630();
+    char m_pad00[0x60];
+    int m_Field60; // +0x60
+    char m_pad64[0x8];
+    int m_Field6C; // +0x6C
+    char m_pad70[0x4];
+    int m_Field74; // +0x74
+};
+
+void Class_001B2630::sub_001B2630()
+{
+    if (m_Field60 & 16) {
+        if (m_Field74 == m_Field6C) {
+            sub_00080300((int)DAT_003BC9F4);
+            ((Other_001B1E20*)this)->sub_001B1E20();
+        }
+    }
 }
 
 // ============================================================================
@@ -134189,6 +142440,73 @@ void Class_001B7330::sub_001B7330()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001B7360 (0x001B7360, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B7360
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001B7360 (Proto 0x001B7360, 52 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003C1200[];
+extern "C" char DAT_003C121C[];
+extern "C" void __cdecl sub_0006FB50(int, int);
+extern "C" void __cdecl sub_000702E0(int, int, int, int, int);
+
+class Class_001B7360
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+    virtual void vfunc_24();
+    virtual void vfunc_25();
+    virtual void vfunc_26();
+    virtual void vfunc_27();
+    virtual void vfunc_28();
+    virtual void vfunc_29();
+    virtual void vfunc_30();
+    virtual void vfunc_31();
+    virtual void vfunc_32();
+    virtual void vfunc_33();
+    virtual void vfunc_34();
+    virtual void vfunc_35();
+    virtual void vfunc_36(int, int);
+    void sub_001B7360();
+};
+
+void Class_001B7360::sub_001B7360()
+{
+    sub_000702E0((int)DAT_003C1200, 0, 0, 0, -1);
+    sub_0006FB50((int)DAT_003C121C, 0);
+    vfunc_36(0, 1);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001B73B0 (0x001B73B0, 34 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -134624,6 +142942,48 @@ extern "C" int __fastcall sub_001BC5E0(char* self, int edx_unused, int a4)
         break;
     }
     return (int)(t1000);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001BC700 (0x001BC700, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001BC700
+// tool: Claude Haiku
+
+extern "C" char DAT_003B9BDC[];
+extern "C" char DAT_003C1B58[];
+extern "C" char DAT_003C1B60[];
+extern "C" char DAT_003C1B7C[];
+
+class Base_00190130
+{
+public:
+    void sub_00190130(int a1, int a2);
+};
+
+class Class_001BC700
+{
+public:
+    Class_001BC700* sub_001BC700(int a1, int a2);
+    int m_Field00;
+    char m_pad04[0x60];
+    int m_Field64;
+    int m_Field68;
+    char m_pad6C[0xA4];
+    volatile int m_Field110;
+};
+
+Class_001BC700* Class_001BC700::sub_001BC700(int a1, int a2)
+{
+    ((Base_00190130*)this)->sub_00190130(a1, a2);
+    m_Field110 = (int)DAT_003B9BDC;
+    m_Field00 = (int)DAT_003C1B7C;
+    m_Field64 = (int)DAT_003C1B60;
+    m_Field110 = (int)DAT_003C1B58;
+    m_Field68 = 1;
+    return this;
 }
 
 // ============================================================================
@@ -138196,6 +146556,141 @@ void __cdecl ViceCopHUD_Action(Class_001BFBD0* object, int argc, const char** ar
 }
 
 // ============================================================================
+// [VERIFIED] sub_001C0020 (0x001C0020, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C0020
+// tool: Claude Haiku
+
+extern "C" void sub_00077AF0(void* p);
+extern "C" void sub_000702E0(int a, int b, int c, int d, int e);
+extern "C" char DAT_003C2488[];
+extern "C" char DAT_0049201C[];
+
+struct Iface_001C0020 {
+    virtual void s0();
+    virtual void s1();
+    virtual void s2();
+    virtual void s3();
+    virtual void s4();
+    virtual void s5();
+    virtual void s6();
+    virtual void s7();
+    virtual void s8();
+    virtual void s9();
+    virtual void s10();
+    virtual void s11();
+    virtual void s12();
+    virtual void s13();
+    virtual void s14();
+    virtual void s15();
+    virtual void s16();
+    virtual void s17(int flags);
+};
+
+struct Glob_001C0020 { void sub_0022D730(int a); };
+
+class Class_001C0020 {
+public:
+    char m_pad00[0x28];
+    void* m_28;
+    char m_pad2C[4];
+    Iface_001C0020* m_30;
+    void sub_001C0020();
+};
+
+void Class_001C0020::sub_001C0020()
+{
+    sub_00077AF0(m_28);
+    m_28 = 0;
+    sub_000702E0((int)DAT_003C2488, 0, 0, 0, -1);
+    m_30->s17(0);
+    ((Glob_001C0020*)*(int*)DAT_0049201C)->sub_0022D730(0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C0070 (0x001C0070, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C0070
+// tool: Claude Haiku
+
+extern "C" void __stdcall sub_001C0070(int* p) {
+  int v = *p;
+  if (v % 3 == 0) {
+    v++;
+    *p = v;
+  }
+  v = *p;
+  if (v % 3 == 2) {
+    v--;
+    *p = v;
+  }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C0670 (0x001C0670, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C0670
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_001C0020(void);
+extern "C" void __cdecl sub_001C04B0(void);
+
+void __stdcall sub_001C0670(int a1)
+{
+    switch (a1) {
+    case 0:
+        sub_001C04B0();
+        break;
+    case 1:
+        sub_001C0020();
+        break;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C0750 (0x001C0750, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C0750
+// tool: Claude Haiku
+
+extern "C" char DAT_003B9BDC[];
+extern "C" char DAT_003C2554[];
+extern "C" char DAT_003C255C[];
+extern "C" char DAT_003C2574[];
+
+class Class_001C0750
+{
+public:
+    Class_001C0750* sub_001C0750(int a1, int a2);
+    void sub_00190130(int a1, int a2);
+    volatile int m_Field00;
+    char m_pad04[0x60];
+    volatile int m_Field64;
+    volatile int m_Field68;
+    char m_pad6C[0xA4];
+    volatile int m_Field110;
+};
+
+Class_001C0750* Class_001C0750::sub_001C0750(int a1, int a2)
+{
+    sub_00190130(a1, a2);
+    m_Field110 = (int)DAT_003B9BDC;
+    m_Field00 = (int)DAT_003C2574;
+    m_Field64 = (int)DAT_003C255C;
+    m_Field110 = (int)DAT_003C2554;
+    m_Field68 = 0;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001C0940 (0x001C0940, 51 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -138363,6 +146858,40 @@ extern "C" int __stdcall sub_001C0CD0(int value)
         return 7;
     }
     return value | -1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C0D80 (0x001C0D80, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_001C0D80.cpp --va 0x001C0D80 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x001C0D80
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001C0D80 (0x001C0D80, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_001C0D80
+{
+public:
+    void sub_001C0D80(float a1);
+    char m_pad00[0x60];
+    unsigned char m_Field60; // +0x60
+    char m_pad61[0x53];
+    float m_FieldB4; // +0xB4
+};
+
+void Class_001C0D80::sub_001C0D80(float a1)
+{
+    if (m_FieldB4 != a1) {
+        m_Field60 = (unsigned char)(m_Field60 | 1);
+        m_FieldB4 = a1;
+        m_Field60 = (unsigned char)(m_Field60 | 1);
+    }
 }
 
 // ============================================================================
@@ -138610,6 +147139,54 @@ void Class_001C1710::sub_001C1710(int a1)
     }
 L_2C:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C2180 (0x001C2180, 83 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C2180
+// tool: Claude Haiku
+
+extern "C" char DAT_003C2ACC[];
+extern "C" char DAT_003C2AC0[];
+extern "C" char DAT_003C2AA8[];
+
+class Obj_001C2180 {
+public:
+    virtual void vf0(int a);
+};
+
+class Class_001C2180 {
+public:
+    volatile unsigned int m_Field00;
+    char m_pad04[0x60];
+    volatile unsigned int m_Field64;
+    volatile unsigned int m_Field68;
+    char m_pad6C[0x14];
+    Obj_001C2180* m_Field80;
+    Obj_001C2180* m_Field84;
+    void sub_001C2180();
+    void sub_00193F80();
+};
+
+void Class_001C2180::sub_001C2180()
+{
+    Obj_001C2180* a = m_Field84;
+    m_Field00 = (unsigned int)DAT_003C2ACC;
+    m_Field64 = (unsigned int)DAT_003C2AC0;
+    m_Field68 = (unsigned int)DAT_003C2AA8;
+    if (a != 0) {
+        a->vf0(1);
+        m_Field84 = 0;
+    }
+    Obj_001C2180* b = m_Field80;
+    if (b != 0) {
+        b->vf0(1);
+        m_Field80 = 0;
+    }
+    sub_00193F80();
 }
 
 // ============================================================================
@@ -138947,6 +147524,66 @@ extern "C" int __stdcall sub_001C2C00(int value)
         return 16;
     }
     return value2 | -1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C2D10 (0x001C2D10, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C2D10
+// tool: Claude Haiku
+
+class Class_001C2D10
+{
+public:
+    void sub_001C2D10(int a1);
+    char m_pad00[0x60];
+    unsigned char m_Field60; // +0x60
+    char m_pad61[0x3B];
+    int m_Field9C; // +0x9C
+};
+
+void Class_001C2D10::sub_001C2D10(int a1)
+{
+    int r_eax = a1;
+    if ((unsigned int)a1 > 999) {
+        r_eax = 999;
+    }
+    if (r_eax != m_Field9C) {
+        m_Field9C = r_eax;
+        m_Field60 |= 1;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C2D40 (0x001C2D40, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C2D40
+// tool: Claude Haiku
+
+class Class_001C2D40
+{
+public:
+    void sub_001C2D40(int a1);
+    char m_pad00[0x60];
+    unsigned char m_Field60; // +0x60
+    char m_pad61[0x3F];
+    int m_FieldA0; // +0xA0
+};
+
+void Class_001C2D40::sub_001C2D40(int a1)
+{
+    unsigned int v = (unsigned int)a1;
+    if (v > 999u) {
+        v = 999u;
+    }
+    if ((int)v != m_FieldA0) {
+        m_FieldA0 = (int)v;
+        m_Field60 |= 1;
+    }
 }
 
 // ============================================================================
@@ -140533,6 +149170,53 @@ int __stdcall sub_001C72A0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001C72C0 (0x001C72C0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C72C0
+// tool: Claude Haiku
+
+extern "C" char DAT_0039E050[];
+extern "C" char DAT_0039E054[];
+extern "C" char DAT_003C35D4[];
+extern "C" char DAT_003C35D0[];
+
+extern "C" void* __stdcall sub_001C72C0(int a1)
+{
+    switch (a1) {
+    case 0:
+        return DAT_0039E054;
+    case 1:
+        return DAT_0039E050;
+    case 2:
+        return DAT_003C35D4;
+    case 3:
+        return DAT_003C35D0;
+    default:
+        return DAT_0039E054;
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C7300 (0x001C7300, 25 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C7300
+// tool: Claude Haiku
+
+int __cdecl sub_001C7300(int a1, int a2)
+{
+    unsigned int a = *(unsigned int*)a1;
+    unsigned int x = *(unsigned int*)a2;
+    if (x > a) {
+        return -1;
+    }
+    return x < a;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001C7600 (0x001C7600, 68 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Returns 10 when the given object's setting reads 1 and a check on it passes, otherwise 11.
@@ -140836,6 +149520,34 @@ extern "C" int DAT_0048E654;
 void __cdecl sub_001C8460(int a1, int a2, int a3)
 {
     ((Object*)DAT_0048E654)->sub_001C7E40(*(int*)(a3 + 4));
+}
+
+// ============================================================================
+// [VERIFIED] sub_001C8480 = Script::MM_AddMissionName (0x001C8480, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C8480
+// tool: GLM
+
+extern "C" int DAT_0048E654;
+extern "C" int __cdecl atoi(const char*);
+
+struct Args2 { int a0; char* s4; char* s8; };
+
+class C_Script
+{
+public:
+    void sub_001C7BC0(const char* a, int b);
+};
+
+namespace Script {
+void MM_AddMissionName(int a1, Args2* a2, Args2* a3)
+{
+    C_Script* s = (C_Script*)DAT_0048E654;
+    int n = atoi(a3->s8);
+    s->sub_001C7BC0(a3->s4, n);
+}
 }
 
 // ============================================================================
@@ -143620,6 +152332,101 @@ void __cdecl sub_001CF3D0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001D04E0 (0x001D04E0, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D04E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets one flag bit (bit 25 of the word at +0x30) from a character that is 0 or 1.
+extern "C" unsigned char __cdecl dAtob(const char* text); // atoi for a single digit
+
+struct Object_001D04E0
+{
+    char m_pad00[0x30];
+    unsigned int m_Flag0 : 1; // +0x30
+    unsigned int m_Flag1 : 1;
+    unsigned int m_Flag2 : 1;
+    unsigned int m_Flag3 : 1;
+    unsigned int m_Flag4 : 1;
+    unsigned int m_Flag5 : 1;
+    unsigned int m_Flag6 : 1;
+    unsigned int m_Flag7 : 1;
+    unsigned int m_Flag8 : 1;
+    unsigned int m_Flag9 : 1;
+    unsigned int m_Flag10 : 1;
+    unsigned int m_Flag11 : 1;
+    unsigned int m_Flag12 : 1;
+    unsigned int m_Flag13 : 1;
+    unsigned int m_Flag14 : 1;
+    unsigned int m_Flag15 : 1;
+    unsigned int m_Flag16 : 1;
+    unsigned int m_Flag17 : 1;
+    unsigned int m_Flag18 : 1;
+    unsigned int m_Flag19 : 1;
+    unsigned int m_Flag20 : 1;
+    unsigned int m_Flag21 : 1;
+    unsigned int m_Flag22 : 1;
+    unsigned int m_Flag23 : 1;
+    unsigned int m_Flag24 : 1;
+    unsigned int m_Flag25 : 1;
+};
+
+void __cdecl sub_001D04E0(Object_001D04E0* object, const char* text)
+{
+    object->m_Flag25 = dAtob(text);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D0510 (0x001D0510, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D0510
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets bit 27 of the flags word at +0x30 from the yes/no text argument.
+extern "C" bool __cdecl dAtob(const char* text); // text to true / false
+struct Object_001D0510
+{
+    char m_pad00[0x30];
+    unsigned int m_Flag0 : 1; // +0x30
+    unsigned int m_Flag1 : 1;
+    unsigned int m_Flag2 : 1;
+    unsigned int m_Flag3 : 1;
+    unsigned int m_Flag4 : 1;
+    unsigned int m_Flag5 : 1;
+    unsigned int m_Flag6 : 1;
+    unsigned int m_Flag7 : 1;
+    unsigned int m_Flag8 : 1;
+    unsigned int m_Flag9 : 1;
+    unsigned int m_Flag10 : 1;
+    unsigned int m_Flag11 : 1;
+    unsigned int m_Flag12 : 1;
+    unsigned int m_Flag13 : 1;
+    unsigned int m_Flag14 : 1;
+    unsigned int m_Flag15 : 1;
+    unsigned int m_Flag16 : 1;
+    unsigned int m_Flag17 : 1;
+    unsigned int m_Flag18 : 1;
+    unsigned int m_Flag19 : 1;
+    unsigned int m_Flag20 : 1;
+    unsigned int m_Flag21 : 1;
+    unsigned int m_Flag22 : 1;
+    unsigned int m_Flag23 : 1;
+    unsigned int m_Flag24 : 1;
+    unsigned int m_Flag25 : 1;
+    unsigned int m_Flag26 : 1;
+    unsigned int m_Flag27 : 1;
+};
+
+void __cdecl sub_001D0510(Object_001D0510* object, const char* text)
+{
+    object->m_Flag27 = dAtob(text);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001D0610 (0x001D0610, 39 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -143653,6 +152460,100 @@ void* __cdecl sub_001D0640(int a1, int a2)
 {
     void* object = sub_0002B770(a1, a2);
     return sub_002FC034(object, 0, DAT_004195CC, DAT_0043A3A4, 0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D0720 (0x001D0720, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D0720
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 23 of the flags word at +0x30 from a base64 character (0x29E60).
+
+struct Flags_001D0720
+{
+    char m_pad00[0x30];
+    unsigned int m_Flag0 : 1;
+    unsigned int m_Flag1 : 1;
+    unsigned int m_Flag2 : 1;
+    unsigned int m_Flag3 : 1;
+    unsigned int m_Flag4 : 1;
+    unsigned int m_Flag5 : 1;
+    unsigned int m_Flag6 : 1;
+    unsigned int m_Flag7 : 1;
+    unsigned int m_Flag8 : 1;
+    unsigned int m_Flag9 : 1;
+    unsigned int m_Flag10 : 1;
+    unsigned int m_Flag11 : 1;
+    unsigned int m_Flag12 : 1;
+    unsigned int m_Flag13 : 1;
+    unsigned int m_Flag14 : 1;
+    unsigned int m_Flag15 : 1;
+    unsigned int m_Flag16 : 1;
+    unsigned int m_Flag17 : 1;
+    unsigned int m_Flag18 : 1;
+    unsigned int m_Flag19 : 1;
+    unsigned int m_Flag20 : 1;
+    unsigned int m_Flag21 : 1;
+    unsigned int m_Flag22 : 1;
+    unsigned int m_Flag23 : 1;
+};
+
+extern "C" unsigned char __cdecl dAtob(char c);
+
+void __cdecl sub_001D0720(Flags_001D0720* flags, char c)
+{
+    flags->m_Flag23 = dAtob(c);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D0750 (0x001D0750, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D0750
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets one flag bit (bit 24 of the word at +0x30) from a character that is '0' or '1'.
+// sub_001D0750 (0x001D0750, 40 bytes)
+
+extern "C" unsigned char __cdecl dAtob(char c);
+
+struct Object_001D0750
+{
+    char m_pad00[0x30];
+    unsigned int m_Flag0 : 1; // +0x30
+    unsigned int m_Flag1 : 1;
+    unsigned int m_Flag2 : 1;
+    unsigned int m_Flag3 : 1;
+    unsigned int m_Flag4 : 1;
+    unsigned int m_Flag5 : 1;
+    unsigned int m_Flag6 : 1;
+    unsigned int m_Flag7 : 1;
+    unsigned int m_Flag8 : 1;
+    unsigned int m_Flag9 : 1;
+    unsigned int m_Flag10 : 1;
+    unsigned int m_Flag11 : 1;
+    unsigned int m_Flag12 : 1;
+    unsigned int m_Flag13 : 1;
+    unsigned int m_Flag14 : 1;
+    unsigned int m_Flag15 : 1;
+    unsigned int m_Flag16 : 1;
+    unsigned int m_Flag17 : 1;
+    unsigned int m_Flag18 : 1;
+    unsigned int m_Flag19 : 1;
+    unsigned int m_Flag20 : 1;
+    unsigned int m_Flag21 : 1;
+    unsigned int m_Flag22 : 1;
+    unsigned int m_Flag23 : 1;
+    unsigned int m_Flag24 : 1;
+};
+
+void __cdecl sub_001D0750(Object_001D0750* object, char value)
+{
+    object->m_Flag24 = dAtob(value);
 }
 
 // ============================================================================
@@ -143887,6 +152788,83 @@ void Class_001D2190::sub_001D2190()
     if (m_FieldA8) {
         sub_00048750(t1);
     }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D23E0 (0x001D23E0, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D23E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001D23E0 (0x001D23E0, 52 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003C61EC[];
+extern "C" char DAT_003C61F8[];
+extern "C" void __cdecl sub_00047F20(int);
+extern "C" void __cdecl sub_00080300(int);
+
+class Class_001D23E0
+{
+public:
+    void sub_001D23E0(int a1);
+    char m_pad00[0x124];
+    unsigned char m_Field124; // +0x124
+};
+
+void Class_001D23E0::sub_001D23E0(int a1)
+{
+    if ((unsigned char)a1) {
+        sub_00080300((int)DAT_003C61F8);
+    } else {
+        sub_00080300((int)DAT_003C61EC);
+    }
+    sub_00047F20(a1);
+    m_Field124 = (unsigned char)a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D2590 (0x001D2590, 81 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_001D2590.cpp --va 0x001D2590 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x001D2590
+// tool: Claude Haiku
+
+extern "C" char DAT_003C620C[];
+
+struct V1D2590 {
+    float x;
+    float y;
+    float z;
+};
+
+class C1D2590 {
+public:
+    C1D2590* sub_001D2590(int a1, int a2);
+    void sub_0002A7F0(int a1, int a2);
+    void sub_0002A880(V1D2590* v);
+    volatile int m_00;
+    char m_pad04[0xb0 - 4];
+    int m_b0;
+};
+
+C1D2590* C1D2590::sub_001D2590(int a1, int a2)
+{
+    sub_0002A7F0(a1, a2);
+    V1D2590 t;
+    t.x = 0.0f;
+    m_00 = (int)DAT_003C620C;
+    m_b0 = 0;
+    t.x = 0.0f;
+    t.y = 0.0f;
+    t.z = 0.0f;
+    sub_0002A880(&t);
+    return this;
 }
 
 // ============================================================================
@@ -145048,6 +154026,40 @@ void Class_001D3D10::sub_001D3D10()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001D3D20 (0x001D3D20, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D3D20
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001D3D20 (0x001D3D20, 52 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct ScriptObject
+{
+    void Delete();
+};
+
+extern "C" char DAT_0048F0B8[];
+extern "C" char DAT_0048F108[];
+extern "C" int __cdecl LookUpHandle(int);
+
+void __cdecl sub_001D3D20(void)
+{
+    int r_esi;
+
+    r_esi = (int)DAT_0048F0B8;
+    do {
+        if (LookUpHandle(*(int*)r_esi)) {
+            ((ScriptObject*)LookUpHandle(*(int*)r_esi))->Delete();
+        }
+        r_esi += 4;
+    } while (r_esi < (int)DAT_0048F108);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001D4280 (0x001D4280, 33 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -145290,6 +154302,37 @@ extern "C" bool __cdecl sub_001D5770(void)
     }
     bool result2 = (unsigned int)value < (unsigned int)*(int*)DAT_0048F13C;
     return result2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D5790 (0x001D5790, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D5790
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001D5790 (0x001D5790, 46 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00419818[];
+extern "C" int DAT_0048F120;
+extern "C" int __cdecl sub_00242A50(void);
+extern "C" int __cdecl _RTDynamicCast(int, int, int, int, int);
+
+void __cdecl sub_001D5790(int a1)
+{
+    int t1;
+
+    if (a1) {
+        t1 = _RTDynamicCast(a1, 0, (int)DAT_004195CC, (int)DAT_00419818, 0);
+        if (!t1) goto L_2D;
+        DAT_0048F120 = sub_00242A50();
+    }
+L_2D:
+    ;
 }
 
 // ============================================================================
@@ -146502,6 +155545,62 @@ int __cdecl TapeMixTape_GetTrackIndex(Class_001D7670* object, int argc, const ch
 }
 
 // ============================================================================
+// [VERIFIED] sub_001D76B0 = Script::TapePlayer_SetCurrentPlaylist (0x001D76B0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D76B0
+// tool: Claude Haiku
+
+extern "C" void* __cdecl FindObject(int, int);
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_0043BB10[];
+
+struct Callee1D76B0
+{
+    void sub_001D81F0(int a);
+};
+
+void __cdecl sub_001D76B0(int a1, int a2, int a3)
+{
+    int f = *(volatile int*)(a3 + 8);
+    void* o = FindObject(f, 0);
+    void* d = __RTDynamicCast(o, 0, DAT_004195CC, DAT_0043BB10, 0);
+    ((Callee1D76B0*)a1)->sub_001D81F0((int)d);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001D76F0 = Script::TapePlayer_SetCurrentTrack (0x001D76F0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D76F0
+// tool: Claude Haiku
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_004353D8[];
+extern "C" int __cdecl FindObject(int, int);
+
+class TapeTarget_001D76F0
+{
+public:
+    void sub_001D8220(int a1);
+};
+
+namespace Script {
+
+void TapePlayer_SetCurrentTrack(int a1, int a2, int a3)
+{
+    int* p = (int*)a3;
+    int v = p[2];
+    int obj = FindObject(v, 0);
+    int c = (int)__RTDynamicCast((void*)obj, 0, DAT_004195CC, DAT_004353D8, 0);
+    ((TapeTarget_001D76F0*)a1)->sub_001D8220(c);
+}
+
+}
+
+// ============================================================================
 // [VERIFIED] sub_001D7730 = Script::TapePlayer_GetCurrentTrack (0x001D7730, 18 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -147403,6 +156502,33 @@ extern "C" int __fastcall sub_001DA4A0(char* value, int unused, int value2, int 
 }
 
 // ============================================================================
+// [VERIFIED] sub_001DA5E0 (0x001DA5E0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001DA5E0
+// tool: Claude Haiku
+
+int __cdecl sub_000EC800(void);
+int __cdecl sub_0021F930(void);
+
+int __cdecl sub_001DA5E0(void)
+{
+    int lvl = 0;
+    int r = sub_000EC800();
+    if (r >= 6) {
+        lvl = 2;
+    } else if (r >= 3) {
+        lvl = 1;
+    }
+    int q = sub_0021F930();
+    if (q == 3) {
+        return 2;
+    }
+    return lvl;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001DB2A0 (0x001DB2A0, 76 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -147568,6 +156694,28 @@ L_53:
 }
 
 // ============================================================================
+// [VERIFIED] sub_001DE050 (0x001DE050, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001DE050
+// tool: Claude Haiku
+
+extern "C" int stricmp(const char* a, const char* b);
+
+extern "C" int sub_001DE050(int* a1, int** a2) {
+    int c = *a1;
+    int d = (*a2)[1];
+    if (c == 0) {
+        return d != 0;
+    }
+    if (d == 0) {
+        return -1;
+    }
+    return stricmp((const char*)c, (const char*)d);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001DE080 (0x001DE080, 12 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -147585,6 +156733,34 @@ L_53:
 int __cdecl sub_001DE080(int a1)
 {
     return a1 != 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001DE090 (0x001DE090, 75 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001DE090
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_000934A0(int a);
+extern "C" int DAT_0048F5C4;
+extern "C" int DAT_0048F5C0;
+extern "C" int DAT_0043BEA8;
+extern "C" int DAT_0043BEA4;
+
+int __cdecl sub_001DE090(int a) {
+    if (a == 0) {
+        if (DAT_0048F5C4 != 0) return DAT_0048F5C4;
+        DAT_0048F5C4 = sub_000934A0(DAT_0043BEA8);
+        return DAT_0048F5C4;
+    }
+    if (a == 1) {
+        if (DAT_0048F5C0 != 0) return DAT_0048F5C0;
+        DAT_0048F5C0 = sub_000934A0(DAT_0043BEA4);
+        return DAT_0048F5C0;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -148419,6 +157595,28 @@ int Class_001E0B60::sub_001E0B60(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001E0F50 (0x001E0F50, 24 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E0F50
+// tool: Claude Haiku
+
+struct Obj6
+{
+    char m_pad00[0xAC];
+    int m_FieldAC;
+    int m_FieldB0;
+};
+
+int __fastcall sub_001E0F50(Obj6* self)
+{
+    int d = (self->m_FieldB0 - self->m_FieldAC) >> 2;
+    unsigned u = (unsigned)d;
+    return 0u < u;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001E0F70 (0x001E0F70, 97 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Counts how many of its six slots are filled when its list is non-empty, otherwise returns a count worked out elsewhere.
@@ -148505,6 +157703,66 @@ int Class_001E11F0::sub_001E11F0(int a1, int a2, int a3, int a4, int a5)
         *(float*)a5 = DAT_003C76A4;
     }
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E1460 (0x001E1460, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E1460
+// tool: GLM
+
+extern "C" int __cdecl sub_0002FAD0(int, int);
+
+class Class_001E1460
+{
+public:
+    int sub_001E1460();
+    char m_pad00[0xC0];
+    int m_FieldC0; // +0xC0
+    int m_FieldC4; // +0xC4
+};
+
+int Class_001E1460::sub_001E1460()
+{
+    int r = -1;
+    int t1 = (m_FieldC4 - m_FieldC0) >> 2;
+
+    if (t1 > 0)
+        r = sub_0002FAD0(0, t1 - 1);
+    return r;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E1600 (0x001E1600, 77 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E1600
+// tool: Claude Haiku
+
+extern "C" int FindObject(int a, int b);
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_0043C034[];
+extern "C" int sub_00244040(int a, int b);
+
+class C1E1600 {
+public:
+  char m_00[0x1e];
+  unsigned char m_1e;
+  char m_1f[0xd0 - 0x1f];
+  void* m_d0;
+  void sub_001E1600(int x);
+};
+
+void C1E1600::sub_001E1600(int x) {
+  if ((m_1e & 2) != 0) {
+    int f = FindObject(x, 0);
+    m_d0 = __RTDynamicCast((void*)f, 0, (void*)(unsigned)DAT_004195CC, (void*)(unsigned)DAT_0043C034, 0);
+  } else {
+    m_d0 = (void*)sub_00244040(x, 0);
+  }
 }
 
 // ============================================================================
@@ -148991,6 +158249,54 @@ public:
 bool Class_001E3DD0::sub_001E3DD0()
 {
     return m_Flag0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E4100 (0x001E4100, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E4100
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001E4100 (0x001E4100, 57 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_001E3FE0(void);
+
+class Class_001E4100
+{
+public:
+    void sub_001E4100(int a1, bool a2);
+    char m_pad00[0x98];
+    int m_Field98; // +0x98
+    char m_pad9C[0x8];
+    bool m_FieldA4; // +0xA4
+    unsigned char m_FieldA5; // +0xA5
+};
+
+void Class_001E4100::sub_001E4100(int a1, bool a2)
+{
+    int t1;
+    unsigned char t3;
+
+    t1 = m_Field98;
+    if (m_Field98) {
+        if (t1 != a1) goto L_36;
+    }
+    if (m_FieldA4 == a2) {
+        t3 = m_FieldA5;
+        if (m_FieldA5 & 1) {
+            sub_001E3FE0();
+            return;
+        }
+        m_FieldA5 = (unsigned char)(t3 | 4);
+    }
+L_36:
+    ;
 }
 
 // ============================================================================
@@ -149676,6 +158982,126 @@ void __cdecl sub_001E5C80(int a1, int a2, int a3)
     }
 L_4C:
     ((Object*)DAT_0048F740)->sub_001E8770(r_edi, r_eax);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E5CE0 (0x001E5CE0, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5CE0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 0 of the byte at +0x77 from the least significant bit of the decoded value of the base64 text.
+extern "C" unsigned int __cdecl dAtob(const char* text); // 0x0017F660: decodes base64 text to a number
+
+struct Object_001E5CE0
+{
+    char m_pad00[0x77];
+    unsigned char m_Flag0 : 1; // +0x77
+};
+
+void __cdecl sub_001E5CE0(Object_001E5CE0* object, const char* text)
+{
+    object->m_Flag0 = (unsigned char)(dAtob(text) & 1);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E5D30 (0x001E5D30, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5D30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets one flag bit (bit 1 of the byte at +0x77) from a base64 character of the text.
+
+extern "C" bool __cdecl dAtob(char c); // decodes one base64 character to a 6-bit value
+
+struct Object_001E5D30
+{
+    char m_pad00[0x77];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+};
+
+void __cdecl sub_001E5D30(Object_001E5D30* object, char c)
+{
+    object->m_Flag1 = dAtob(c);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E5D70 (0x001E5D70, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5D70
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 2 of the byte at +0x77 from the text on (true / false).
+extern "C" bool __cdecl dAtob(const char* text); // text to true / false
+struct Object_001E5D70
+{
+    char m_pad00[0x77];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+    unsigned char m_Flag2 : 1;
+};
+
+void __cdecl sub_001E5D70(Object_001E5D70* object, const char* text)
+{
+    object->m_Flag2 = dAtob(text);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E5DC0 (0x001E5DC0, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5DC0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 3 of the byte at +0x77 from the true/false text argument.
+extern "C" bool __cdecl dAtob(const char* text); // text to true / false
+struct Object_001E5DC0
+{
+    char m_pad00[0x77];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+    unsigned char m_Flag2 : 1;
+    unsigned char m_Flag3 : 1;
+};
+
+void __cdecl sub_001E5DC0(Object_001E5DC0* object, const char* text)
+{
+    object->m_Flag3 = dAtob(text);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E5E10 (0x001E5E10, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E5E10
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets one flag bit (bit 5 of the byte at +0x77) from a base64 character given as the second argument.
+extern "C" unsigned char __cdecl dAtob(char c); // 0x00119BE0
+
+struct Object_001E5E10
+{
+    char m_pad00[0x77];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+    unsigned char m_Flag2 : 1;
+    unsigned char m_Flag3 : 1;
+    unsigned char m_Flag4 : 1;
+    unsigned char m_Flag5 : 1;
+};
+
+void __cdecl sub_001E5E10(Object_001E5E10* object, char c)
+{
+    object->m_Flag5 = dAtob(c) & 1;
 }
 
 // ============================================================================
@@ -150408,6 +159834,70 @@ void __cdecl sub_001E7E90()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001E80A0 (0x001E80A0, 82 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E80A0
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_001EA850[];
+extern "C" char DAT_001EA890[];
+extern "C" char DAT_0043D6C8[];
+extern "C" char DAT_0043D6B0[];
+extern "C" char DAT_0043D8E8[];
+extern "C" char DAT_0043D68C[];
+extern "C" char DAT_0043D674[];
+extern "C" char DAT_0043DA40[];
+
+void __cdecl sub_002169F0(int a, int b, int c, int d, int e, int f, int g);
+void __cdecl sub_00179320(int a, int b, int c, int d, int e, int f, int g);
+
+void sub_001E80A0()
+{
+    *(volatile int*)DAT_0043DA40 = (int)DAT_0043D8E8;
+    sub_002169F0((int)DAT_0043D6B0, (int)DAT_0043D6C8, (int)DAT_0039D520, (int)DAT_001EA850, 2, 2, (int)DAT_0039D520);
+    sub_00179320((int)DAT_0043D674, (int)DAT_0043D68C, (int)DAT_0039D520, (int)DAT_001EA890, 3, 3, (int)DAT_0039D520);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E8230 (0x001E8230, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E8230
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_001E8230(int a1, int a2)
+{
+    unsigned int x = *(unsigned int*)a1;
+    unsigned int y = *(unsigned int*)(*(int*)a2 + 4);
+    if (y > x) {
+        return -1;
+    }
+    return y < x;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E8250 (0x001E8250, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E8250
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_001E8250(int a1, int a2)
+{
+    unsigned int y = *(unsigned int*)a1;
+    unsigned int x = **(unsigned int**)a2;
+    if (x > y) {
+        return -1;
+    }
+    return x < y;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001E8270 (0x001E8270, 31 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -150655,6 +160145,24 @@ extern "C" bool __cdecl sub_001E8380(int obj, int obj2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001E83C0 (0x001E83C0, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E83C0
+// tool: Claude Haiku
+
+extern "C" int DAT_004879E8;
+
+extern "C" int __cdecl sub_001E83C0(int a1, int a2)
+{
+    unsigned int x = *(unsigned int*)(DAT_004879E8 + 0x34);
+    unsigned int ya = *(unsigned int*)(*(int*)(a1 + 0xc) + 0x2c);
+    unsigned int yb = *(unsigned int*)(*(int*)(a2 + 0xc) + 0x2c);
+    return (x - yb) < (x - ya);
+}
+
+// ============================================================================
 // [VERIFIED] sub_001E8550 (0x001E8550, 125 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Finds a usable pair of objects for mode 1, or a single usable object otherwise, writing them out and returning true on success.
@@ -150725,6 +160233,38 @@ extern "C" bool __fastcall sub_001E8550(char* self, int edx_unused, int a4, int 
     }
     t1014 = false;
     return (bool)(t1014);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001E86A0 (0x001E86A0, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E86A0
+// tool: Claude Haiku
+
+extern "C" char DAT_001E8230[];
+extern "C" void* __cdecl bsearch(const void* key, const void* base, unsigned num, unsigned size, int (__cdecl* compar)(const void*, const void*));
+
+class Class_001E86A0
+{
+public:
+    char m_pad00[0x10];
+    int m_Field10;
+    int m_Field14;
+
+    int sub_001E86A0(int a1);
+};
+
+int Class_001E86A0::sub_001E86A0(int a1)
+{
+    int b = m_Field10;
+    int e = m_Field14;
+    int* r = (int*)bsearch(&a1, (void*)b, (e - b) >> 2, 4, (int (__cdecl*)(const void*, const void*))(int)DAT_001E8230);
+    if (r) {
+        return *r;
+    }
+    return 0;
 }
 
 // ============================================================================
@@ -150938,6 +160478,32 @@ typedef bool (*Class_001E9290Less)(Class_001E9290 *, Class_001E9290 *);
 
 // std::_Sort with a predicate (introsort loop of std::sort), instantiated for an array of Class_001E9290 pointers.
 template void std::_Sort<Class_001E9290 **, int, Class_001E9290Less>(Class_001E9290 **, Class_001E9290 **, int, Class_001E9290Less);
+
+// ============================================================================
+// [VERIFIED] sub_001E9FB0 (0x001E9FB0, 63 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E9FB0
+// tool: Claude Haiku
+
+struct Base_001E8CC0 { void sub_001E8CC0(); };
+struct Base_001E86D0 { void sub_001E86D0(); };
+struct Base_001E97C0 { void sub_001E97C0(int a, int b); };
+
+extern "C" int DAT_0048F750;
+
+struct Class_001E9FB0 {
+    void sub_001E9FB0(int a1);
+};
+
+void Class_001E9FB0::sub_001E9FB0(int a1) {
+    ((Base_001E8CC0*)this)->sub_001E8CC0();
+    ((Base_001E86D0*)this)->sub_001E86D0();
+    int c = DAT_0048F750;
+    ((Base_001E97C0*)this)->sub_001E97C0(a1, c);
+    DAT_0048F750 = (DAT_0048F750 + 1) % 2;
+}
 
 // ============================================================================
 // [VERIFIED] sub_001E9FF0 (0x001E9FF0, 30 B)
@@ -151309,6 +160875,65 @@ L_17:
 }
 
 // ============================================================================
+// [VERIFIED] sub_001EB290 (0x001EB290, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB290
+// tool: GLM
+
+extern "C" int FindObject(int, int);
+extern "C" int sub_00244040(int, int);
+
+struct C {
+    char pad[0x1e];
+    unsigned char flags;
+    char pad2[0x98 - 0x1f];
+    int f98;
+    int sub_001EB290(int a);
+};
+
+int C::sub_001EB290(int a)
+{
+    int r;
+    if (flags & 2)
+        r = FindObject(a, 0);
+    else
+        r = sub_00244040(a, 0);
+    f98 = r;
+    return r;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EB2D0 (0x001EB2D0, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB2D0
+// tool: Claude Haiku
+
+extern "C" int FindObject(int a, int b);
+extern "C" int sub_00244040(int a, int b);
+
+struct Class_001EB2D0 {
+    char m_pad00[0x1E];
+    unsigned char m_Field1E;
+    char m_pad1F[0x7D];
+    int m_Field9C;
+    void sub_001EB2D0(int a1);
+};
+
+void Class_001EB2D0::sub_001EB2D0(int a1) {
+    int r;
+    if (m_Field1E & 2) {
+        r = FindObject(a1, 0);
+    } else {
+        r = sub_00244040(a1, 0);
+    }
+    m_Field9C = r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001EB370 (0x001EB370, 24 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -151333,6 +160958,89 @@ struct Object_001EB370
 void __cdecl sub_001EB370(Object_001EB370* object, const char* text)
 {
     object->m_FieldAC = (float)sub_00099E50(text);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EB3F0 (0x001EB3F0, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB3F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001EB3F0 (0x001EB3F0, 56 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl atoi(int);
+
+void __cdecl sub_001EB3F0(int a1, int a2)
+{
+    int t1;
+
+    if (a2) {
+        if (!*(unsigned char*)a2) goto L_37;
+        t1 = atoi(a2);
+        if (t1 < 0) {
+            t1 |= -1;
+        }
+        *(unsigned char*)(a1 + 179) = (unsigned char)(((unsigned char)(((unsigned char)(t1 + 1)) << 5)) ^ ((unsigned char)(*(bool*)(a1 + 179) & 31)));
+    }
+L_37:
+    ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EB430 (0x001EB430, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB430
+// tool: Claude Haiku
+
+extern "C" int __cdecl dAtob(int);
+
+void __cdecl sub_001EB430(int a1, int a2)
+{
+    if (a2) {
+        if (*(char*)a2) {
+            int t = dAtob(a2);
+            unsigned char x = (unsigned char)(*(unsigned char*)(a1 + 180) ^ (unsigned char)t);
+            x &= 1;
+            unsigned char v = *(unsigned char*)(a1 + 180);
+            v ^= x;
+            *(unsigned char*)(a1 + 180) = v;
+        }
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EB4A0 (0x001EB4A0, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EB4A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets flag bit 3 of the byte at +0xB4 from the first character of the text (0-9), when the text is not empty.
+extern "C" int __cdecl dAtob(const char* text); // 0x000EFD30
+
+struct Object_001EB4A0
+{
+    char m_pad00[0xB4];
+    unsigned char m_Flag0 : 1; // +0xB4
+    unsigned char m_Flag1 : 1;
+    unsigned char m_Flag2 : 1;
+    unsigned char m_Flag3 : 1;
+};
+
+void __cdecl sub_001EB4A0(Object_001EB4A0* object, const char* text)
+{
+    if (text && *text) {
+        object->m_Flag3 = dAtob(text) & 1;
+    }
 }
 
 // ============================================================================
@@ -151798,6 +161506,42 @@ void Class_001EC920::sub_001EC920()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001ECBA0 (0x001ECBA0, 73 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001ECBA0
+// tool: Claude Haiku
+
+extern "C" int DAT_00491EA4;
+extern "C" char DAT_00491EA0[];
+
+class E1ECBA0 { public: char m_00[0x149]; unsigned char m_149; };
+
+class S1ECBA0 {
+public:
+  char m_00[0x30];
+  E1ECBA0** m_30;
+  char m_34[0x38 - 0x34];
+  short m_38;
+};
+
+class G1ECBA0 {
+public:
+  S1ECBA0* sub_00098BB0(int a);
+};
+
+extern "C" void __cdecl sub_001ECBA0() {
+  G1ECBA0* g = (G1ECBA0*)(unsigned)DAT_00491EA0;
+  int n = g->sub_00098BB0(DAT_00491EA4)->m_38;
+  for (int i = 0; i < n; i++) {
+    S1ECBA0* s = g->sub_00098BB0(DAT_00491EA4);
+    E1ECBA0* e = s->m_30[(short)i];
+    e->m_149 = 1;
+  }
+}
+
+// ============================================================================
 // [VERIFIED] sub_001ED240 (0x001ED240, 56 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -152076,6 +161820,33 @@ void __cdecl sub_001EDF40()
     sub_002168F0((int)DAT_0043E044, (int)DAT_0043E054, (int)DAT_0039D520, (int)sub_001EBC20, 3, 3, (int)DAT_0039D520);
     sub_001EDEC0((int)DAT_0043E024, (int)DAT_0043E034, (int)DAT_0039D520, (int)sub_001EC560, 5, 5, (int)DAT_0039D520);
     sub_002169F0((int)DAT_0043E000, (int)DAT_0043E010, (int)DAT_0039D520, (int)sub_001EBD30, 2, 2, (int)DAT_0039D520);
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EE0F0 (0x001EE0F0, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EE0F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001EE0F0 (0x001EE0F0, 39 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl sub_00244040(int, int);
+
+void __cdecl sub_001EE0F0(int a1)
+{
+    int t1;
+
+    t1 = *(int*)(a1 + 176);
+    if (*(int*)(a1 + 176)) {
+        if (!*(unsigned char*)t1) goto L_25;
+        *(int*)(a1 + 180) = sub_00244040(t1, 0);
+    }
+L_25:
+    ;
 }
 
 // ============================================================================
@@ -153210,6 +162981,77 @@ float Class_001EEEF0::sub_001EEEF0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001EEF70 (0x001EEF70, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EEF70
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001EEF70 (0x001EEF70, 47 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct FieldA8
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual int vfunc_02();
+};
+
+extern "C" void __cdecl sub_000824D0(int, int);
+
+class Class_001EEF70
+{
+public:
+    void sub_001EEF70(int a1);
+    char m_pad00[0xA8];
+    FieldA8 m_FieldA8; // +0xA8
+};
+
+void Class_001EEF70::sub_001EEF70(int a1)
+{
+    if (m_FieldA8.vfunc_02()) {
+        sub_000824D0(m_FieldA8.vfunc_02(), a1);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EF060 (0x001EF060, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EF060
+// tool: Claude Haiku
+
+struct ObjF060
+{
+    virtual void f0(int a) = 0;
+};
+
+class ClassF060
+{
+public:
+    void sub_001EF060(int a1);
+    char m_pad00[0xF0];
+    volatile int m_FieldF0;
+};
+
+void ClassF060::sub_001EF060(int a1)
+{
+    int p = m_FieldF0;
+    if (p != 0) {
+        ((ObjF060*)p)->f0(1);
+        m_FieldF0 = 0;
+        m_FieldF0 = a1;
+    } else {
+        m_FieldF0 = a1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_001EF120 (0x001EF120, 9 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Reads flag bit 0 of the byte at +0x129.
@@ -153383,6 +163225,39 @@ void Class_001EF250::sub_001EF250(int a1)
     }
 L_21:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001EF280 (0x001EF280, 72 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EF280
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Sets bit 6 of the flags byte at +0x129 and, when it changed, moves the global 0x4900B4 by +1 or -1.
+class Class_001EF280
+{
+public:
+    void sub_001EF280(bool value);
+    char m_pad00[0x129];
+    unsigned char m_Flag0 : 1;
+    unsigned char m_Flag1 : 1;
+    unsigned char m_Flag2 : 1;
+    unsigned char m_Flag3 : 1;
+    unsigned char m_Flag4 : 1;
+    unsigned char m_Flag5 : 1;
+    unsigned char m_Flag6 : 1;
+};
+
+extern "C" int DAT_004900B4;
+
+void Class_001EF280::sub_001EF280(bool value)
+{
+    if (m_Flag6 != value) {
+        m_Flag6 = value;
+        DAT_004900B4 += value ? 1 : -1;
+    }
 }
 
 // ============================================================================
@@ -153970,6 +163845,107 @@ void Class_001F0570::sub_001F0570()
 {
     m_Field124 = (m_Field124 & -2) | 2;
     sub_001EF8E0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001F07C0 (0x001F07C0, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F07C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003C9C84[];
+extern "C" char DAT_003C9C9C[];
+extern "C" char DAT_003C9C90[];
+
+class Base_0002BEE0
+{
+public:
+    void sub_0002BEE0(int a1, int a2);
+};
+
+class Helper_00087850
+{
+public:
+    void sub_00087850();
+};
+
+class Class_001F07C0
+{
+public:
+    Class_001F07C0* sub_001F07C0(int a1, int a2);
+    volatile int m_Field00; // +0x00
+    char m_pad04[0x1C];
+    volatile int m_Field20; // +0x20
+    volatile int m_Field24; // +0x24
+    char m_pad28[0x0];
+};
+
+Class_001F07C0* Class_001F07C0::sub_001F07C0(int a1, int a2)
+{
+    ((Base_0002BEE0*)this)->sub_0002BEE0(a1, a2);
+    m_Field20 = (int)DAT_003C9C84;
+    m_Field00 = (int)DAT_003C9C9C;
+    m_Field20 = (int)DAT_003C9C90;
+    m_Field24 = 0;
+    ((Helper_00087850*)((char*)this + 0x28))->sub_00087850();
+    return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001F18D0 (0x001F18D0, 93 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F18D0
+// tool: Claude Haiku
+
+extern "C" char DAT_003C9D14[];
+extern "C" char DAT_003C9D7C[];
+extern "C" char DAT_003C9D58[];
+
+class Base_001F18D0 {
+public:
+    void sub_0002A2A0(int a1, int a2);
+};
+
+class Mem_001F18D0 {
+public:
+    void sub_00088040();
+};
+
+class Mem2_001F18D0 {
+public:
+    void sub_001D7CA0();
+};
+
+class Class_001F18D0 {
+public:
+    volatile unsigned int m_Field00;
+    char m_pad04[0xa4];
+    void* volatile m_FieldA8;
+    int m_FieldAC;
+    int m_FieldB0;
+    int m_FieldB4;
+    int m_FieldB8;
+    int m_FieldBC;
+    volatile int m_FieldC0;
+    Class_001F18D0* sub_001F18D0(int a1, int a2);
+    void sub_001F0800(int a1);
+};
+
+Class_001F18D0* Class_001F18D0::sub_001F18D0(int a1, int a2)
+{
+    ((Base_001F18D0*)this)->sub_0002A2A0(a1, a2);
+    m_FieldA8 = (void*)DAT_003C9D14;
+    m_Field00 = (unsigned int)DAT_003C9D7C;
+    m_FieldA8 = (void*)DAT_003C9D58;
+    m_FieldC0 = 0;
+    ((Mem_001F18D0*)((char*)this + 0xcc))->sub_00088040();
+    ((Mem2_001F18D0*)((char*)this + 0xf4))->sub_001D7CA0();
+    sub_001F0800(1);
+    return this;
 }
 
 // ============================================================================
@@ -154961,6 +164937,81 @@ extern "C" bool __fastcall sub_001F2FA0(char* value, int unused)
 }
 
 // ============================================================================
+// [VERIFIED] sub_001F3050 (0x001F3050, 60 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F3050
+// tool: Claude Haiku
+
+extern "C" int __cdecl LookUpHandle(int h);
+extern "C" int DAT_0048A9D8;
+
+class Class_001F3050 {
+public:
+    char m_pad00[0x13c];
+    int m_Field13C;
+    char m_pad140[0x14];
+    int m_Field154;
+    bool sub_001F2EA0();
+    bool sub_001F3050();
+};
+
+bool Class_001F3050::sub_001F3050()
+{
+    if (sub_001F2EA0()) {
+        return true;
+    }
+    int h = LookUpHandle(m_Field154);
+    int g = DAT_0048A9D8;
+    if (g == 0) {
+        return true;
+    }
+    if (h != g) {
+        return true;
+    }
+    return m_Field13C > 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001F3090 (0x001F3090, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F3090
+// tool: Claude Haiku
+
+struct FieldA8_001F3090
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual int vfunc_02();
+};
+
+extern "C" void __cdecl sub_000813D0(int);
+
+class Class_001F3090
+{
+public:
+    void sub_001F3090();
+    char m_pad00[0xA8];
+    FieldA8_001F3090 m_FieldA8; // +0xA8
+    char m_padA9[0xA3];
+    char* m_Field150; // +0x150
+};
+
+void Class_001F3090::sub_001F3090()
+{
+    char* p = m_Field150;
+    if (p[0x3a]) {
+        int r = m_FieldA8.vfunc_02();
+        if (r) {
+            sub_000813D0(r);
+        }
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_001F3270 (0x001F3270, 53 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -155116,6 +165167,53 @@ L_22:
     r_eax &= (a1 <= r_eax) - 1;
     m_Field144 = r_eax;
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001F3520 (0x001F3520, 88 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F3520
+// tool: Claude Haiku
+
+extern "C" char DAT_003CA564[];
+extern "C" char DAT_003CA544[];
+extern "C" char DAT_003CA3DC[];
+extern "C" char DAT_003CA3B8[];
+extern "C" char DAT_004901D4[];
+extern "C" int DAT_004901D8;
+
+struct Glob_001F3520 { void* sub_00098BB0(int a); };
+struct Base_001F0930 { void sub_001F0930(); };
+
+struct Iface_001F3520 {
+    virtual void d0(); virtual void d1(); virtual void d2(); virtual void d3(); virtual void d4(); virtual void d5(); virtual void d6(); virtual void d7(); virtual void d8(); virtual void d9();
+    virtual void d10(); virtual void d11(); virtual void d12(); virtual void d13(); virtual void d14(); virtual void d15(); virtual void d16(); virtual void d17(); virtual void d18(); virtual void d19();
+    virtual void d20(); virtual void d21(); virtual void d22(); virtual void d23(); virtual void d24(); virtual void d25(); virtual void d26(); virtual void d27(); virtual void d28(); virtual void d29();
+    virtual void s30(void* self);
+};
+
+class Class_001F3520 {
+public:
+    volatile unsigned m_vptr;
+    char m_pad04[0xA4];
+    volatile unsigned m_A8;
+    void sub_001F3520();
+};
+
+void Class_001F3520::sub_001F3520()
+{
+    m_vptr = (unsigned)DAT_003CA564;
+    m_A8 = (unsigned)DAT_003CA544;
+    void* o = ((Glob_001F3520*)DAT_004901D4)->sub_00098BB0(DAT_004901D8);
+    if (o != 0) {
+        void* p = ((Glob_001F3520*)DAT_004901D4)->sub_00098BB0(DAT_004901D8);
+        ((Iface_001F3520*)p)->s30(this);
+    }
+    m_vptr = (unsigned)DAT_003CA3DC;
+    m_A8 = (unsigned)DAT_003CA3B8;
+    ((Base_001F0930*)this)->sub_001F0930();
 }
 
 // ============================================================================
@@ -155359,6 +165457,46 @@ extern "C" void __fastcall sub_001F4C70(char* value, int unused, int obj)
     memcpy((void*)(int)&v_l128, (void*)((int)value + 52), (unsigned int)64);
     ((C_002439b0*)obj)->sub_002439B0((unsigned int)(int)&v_l64, (unsigned int)(int)&v_l128);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001F5060 (0x001F5060, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F5060
+// tool: Claude Haiku
+
+struct Base_001F3BF0 { void sub_001F3BF0(int a, int b); };
+
+struct Vt_001F5060 {
+    virtual void v0();
+    virtual void v1();
+    virtual int v2();
+};
+
+struct Sub_001F5060 {
+    char m_pad00[0x3A];
+    unsigned char m_Field3A;
+};
+
+extern "C" void sub_000813D0(int a);
+
+struct Class_001F5060 {
+    char m_pad00[0x150];
+    Sub_001F5060* m_Field150;
+    void sub_001F5060();
+};
+
+void Class_001F5060::sub_001F5060() {
+    ((Base_001F3BF0*)this)->sub_001F3BF0(1, 0);
+    Sub_001F5060* s = m_Field150;
+    if (s->m_Field3A != 0) {
+        int r = ((Vt_001F5060*)((char*)this + 0xA8))->v2();
+        if (r != 0) {
+            sub_000813D0(r);
+        }
+    }
 }
 
 // ============================================================================
@@ -155976,6 +166114,36 @@ int Class_001F6A30::sub_001F6A30()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001F74D0 (0x001F74D0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F74D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Returns a copy of the three-number vector at +0xF4, and first runs 0x1F7020 when the flag at +0x145 is set.
+extern "C" void __cdecl sub_001F7020();
+
+struct Vector_001F74D0 { float x, y, z; };
+
+class Class_001F74D0
+{
+public:
+    Vector_001F74D0 sub_001F74D0() const;
+    char m_pad00[0xF4];
+    Vector_001F74D0 m_FieldF4; // +0xF4
+    char m_pad100[0x45];
+    bool m_Field145; // +0x145
+};
+
+Vector_001F74D0 Class_001F74D0::sub_001F74D0() const
+{
+    if (m_Field145)
+        sub_001F7020();
+    return m_FieldF4;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001F8470 (0x001F8470, 9 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -156476,6 +166644,46 @@ void Class_001F89E0::sub_001F89E0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_001F8AD0 (0x001F8AD0, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001F8AD0
+// tool: Claude Haiku
+
+struct V1F8AD0 {
+    virtual void f0() = 0;
+    virtual void f1() = 0;
+    virtual void f2() = 0;
+    virtual void f3() = 0;
+    virtual void f4() = 0;
+    virtual void f5() = 0;
+    virtual void f6() = 0;
+    virtual void f7() = 0;
+    virtual void f8() = 0;
+    virtual void f9() = 0;
+    virtual void f10() = 0;
+    virtual void f11() = 0;
+    virtual void f12() = 0;
+    virtual void f13() = 0;
+    virtual void f14() = 0;
+    virtual void f15() = 0;
+    virtual void f16() = 0;
+    virtual void f17() = 0;
+    virtual void f18() = 0;
+    virtual void f19() = 0;
+    virtual bool f20() = 0;
+    bool sub_00164690();
+};
+
+bool sub_001F8AD0(V1F8AD0* p)
+{
+    if (p == 0) return false;
+    if (p->f20() && p->sub_00164690()) return false;
+    return true;
+}
+
+// ============================================================================
 // [VERIFIED] sub_001F8B00 (0x001F8B00, 41 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -156603,6 +166811,38 @@ void Class_001FA6F0::sub_001FA6F0(int a1, int a2)
     ((Object*)r_ecx)->sub_001F89E0();
     r_ecx = (int)this;
     ((Object*)r_ecx)->sub_001F8FE0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_001FA740 (0x001FA740, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001FA740
+// tool: Claude Haiku
+
+class Helper_00164340
+{
+public:
+    bool sub_00164340();
+};
+
+class Class_001FA740
+{
+public:
+    void sub_001FA740(int a1);
+    void sub_001F9FD0(int a1);
+    void sub_001F9E50(int a1);
+};
+
+void Class_001FA740::sub_001FA740(int a1)
+{
+    bool b = ((Helper_00164340*)a1)->sub_00164340();
+    if (b) {
+        sub_001F9FD0(a1);
+    } else {
+        sub_001F9E50(a1);
+    }
 }
 
 // ============================================================================
@@ -156823,6 +167063,50 @@ Class_001FB6A0* Class_001FB6A0::sub_001FB6A0(int a1, int a2)
     m_Field20 = 65535;
     m_Field00 = (int)DAT_003CACD4;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001FBA70 (0x001FBA70, 88 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001FBA70
+// tool: Claude Haiku
+
+extern "C" char DAT_003CAD4C[];
+
+struct X1FBA70 { int m_00; void sub_000215C0(); };
+
+class C1FBA70 {
+public:
+  volatile int m_00;
+  char m_04[0x1c];
+  short m_20;
+  unsigned char m_22;
+  int m_24;
+  X1FBA70 m_28;
+  char m_2c[0x94 - 0x2c];
+  int m_94;
+  int m_98;
+  int m_9c;
+  int m_a0;
+  C1FBA70* sub_001FBA70(int a, int b);
+  void sub_0002BEE0(int a, int b);
+};
+
+C1FBA70* C1FBA70::sub_001FBA70(int a, int b) {
+  sub_0002BEE0(a, b);
+  int m1 = -1;
+  m_20 = (short)m1;
+  m_22 = 0;
+  m_00 = (int)DAT_003CAD4C;
+  m_24 = 0;
+  m_28.sub_000215C0();
+  m_98 = m1;
+  m_9c = m1;
+  m_a0 = m1;
+  m_94 = 0;
+  return this;
 }
 
 // ============================================================================
@@ -158233,6 +168517,32 @@ int Class_001FEED0::sub_001FEED0()
     t1 = m_Field08;
     DAT_004903A4 = m_Field08;
     return t1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_001FF330 (0x001FF330, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001FF330
+// tool: Claude Haiku
+
+extern "C" int sub_001FEF50(int a);
+extern "C" int LookUpHandle(int h);
+extern "C" void sub_0001E640();
+extern "C" char DAT_004903B0[];
+
+struct Obj_00098B90_001FF330 { void sub_00098B90(int v); };
+
+extern "C" bool sub_001FF330(int a1) {
+    int x = sub_001FEF50(a1);
+    int y = LookUpHandle(*(int*)DAT_004903B0);
+    if (x == y) {
+        sub_0001E640();
+        ((Obj_00098B90_001FF330*)DAT_004903B0)->sub_00098B90(0);
+        return true;
+    }
+    return false;
 }
 
 // ============================================================================
@@ -162614,6 +172924,31 @@ void __cdecl sub_0020C140()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0020C230 (0x0020C230, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0020C230
+// tool: Claude Haiku
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_0044AEAC[];
+extern "C" int __cdecl FindObject(int, int);
+
+class Class_00098B90
+{
+public:
+    void sub_00098B90(int a1);
+};
+
+void __cdecl sub_0020C230(int a1, int a2)
+{
+    int obj = FindObject(a2, 0);
+    int c = (int)__RTDynamicCast((void*)obj, 0, DAT_004195CC, DAT_0044AEAC, 0);
+    ((Class_00098B90*)((char*)a1 + 0x100))->sub_00098B90(c);
+}
+
+// ============================================================================
 // [VERIFIED] sub_0020C270 (0x0020C270, 53 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Gets the script field coverProperties of WheeledVehicleTemplate (the accessor its field table registers).
@@ -165315,6 +175650,49 @@ Class_00210D60* Class_00210D60::sub_00210D60(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00210DF0 (0x00210DF0, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00210DF0
+// tool: Claude Haiku
+
+extern "C" char DAT_003CE5CC[];
+
+class Base { public: void sub_0002BEE0(int a, int b); };
+
+class Mem {
+public:
+    void sub_000A7260();
+    char pad0[0x14];
+};
+
+struct Pair { int a, b; };
+
+class Obj {
+public:
+    volatile unsigned m_Vptr;
+    char pad0[0x20 - 4];
+    Mem m_Field20;
+    int m_Field34, m_Field38, m_Field3C, m_Field40, m_Field44, m_Field48;
+    Obj* sub_00210DF0(int a1, int a2);
+};
+
+Obj* Obj::sub_00210DF0(int a1, int a2) {
+    ((Base*)this)->sub_0002BEE0(a1, a2);
+    m_Vptr = (unsigned)DAT_003CE5CC;
+    m_Field20.sub_000A7260();
+    m_Field34 = 0;
+    Pair* q = (Pair*)&m_Field34;
+    q->b = 0;
+    q++;
+    q->a = 0; q->b = 0;
+    q++;
+    q->a = 0; q->b = 0;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00210F50 (0x00210F50, 108 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -166704,6 +177082,114 @@ L_40:
 }
 
 // ============================================================================
+// [VERIFIED] sub_002130A0 (0x002130A0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002130A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002130A0 (0x002130A0, 79 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003A51DC[];
+extern "C" int __cdecl sub_0009A220(int);
+extern "C" void __cdecl sub_00070470(int, int, int, int);
+
+void __cdecl sub_002130A0(int a1, int a2)
+{
+    int t1;
+
+    if (!a1) goto L_4E;
+    t1 = *(int*)(a1 + 112);
+    if (*(int*)(a1 + 112)) {
+        if (*(bool*)(t1 + 156)) {
+            if (*(bool*)(t1 + 157)) goto L_4D;
+        }
+        *(bool*)(t1 + 158) = true;
+        *(bool*)(t1 + 157) = true;
+        sub_00070470(t1, 2, (int)DAT_003A51DC, sub_0009A220(a2));
+    }
+L_4D:
+L_4E:
+    ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002130F0 (0x002130F0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002130F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002130F0 (0x002130F0, 62 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003A51E4[];
+extern "C" int __cdecl sub_0009A220(int);
+extern "C" void __cdecl sub_00070470(int, int, int, int);
+
+void __cdecl sub_002130F0(int a1, int a2)
+{
+    int r_eax, t1;
+
+    r_eax = a1;
+    if (a1) {
+        t1 = *(int*)(r_eax + 112);
+        if (*(int*)(r_eax + 112)) {
+            if (!*(bool*)(t1 + 158)) goto L_3C;
+            r_eax = a2;
+            r_eax = sub_0009A220(a2);
+            sub_00070470(t1, 2, (int)DAT_003A51E4, r_eax);
+            *(bool*)(t1 + 158) = false;
+        }
+    }
+L_3C:
+    return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00213280 (0x00213280, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00213280
+// tool: Claude Haiku
+
+extern "C" char DAT_003CF738[];
+
+struct Base_00097DA0 { void* sub_00097DA0(); };
+extern "C" int sub_0009A220(int v);
+extern "C" void sub_00070470(void* s, int a, int b, int c);
+
+struct Ret_00213280 { char m_pad00[0x10]; int m_10; };
+
+struct Obj_00213280 {
+    char m_pad00[0x70];
+    char m_70[0];
+};
+
+extern "C" void sub_00213280(Obj_00213280* a)
+{
+    if (a == 0) {
+        return;
+    }
+    char* s = *(char**)((char*)a + 0x70);
+    if (s == 0) {
+        return;
+    }
+    Ret_00213280* r = (Ret_00213280*)((Base_00097DA0*)(s + 0xA0))->sub_00097DA0();
+    if (r == 0) {
+        return;
+    }
+    int k = sub_0009A220(r->m_10);
+    sub_00070470(s, 2, (int)DAT_003CF738, k);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00213390 (0x00213390, 118 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -166964,6 +177450,43 @@ L_36:
 }
 
 // ============================================================================
+// [VERIFIED] sub_00213D50 (0x00213D50, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00213D50
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00213D50 (0x00213D50, 39 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_00213D50
+{
+public:
+    bool sub_00213D50(int a1);
+};
+
+bool Class_00213D50::sub_00213D50(int a1)
+{
+    int r_eax, r_ecx;
+
+    r_ecx = (int)this;
+    r_eax = 0;
+    r_ecx += 1952;
+L_10:
+    if (*(int*)r_ecx != a1) {
+        r_eax += 1;
+        r_ecx += 4;
+        if (r_eax < 4) goto L_10;
+        r_eax = 0;
+        return r_eax;
+    }
+    r_eax = 1;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00213D80 (0x00213D80, 36 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -166997,6 +177520,31 @@ bool Class_00213D80::sub_00213D80()
     t1 = m_Field2F0;
     t2 = m_Field2F0->sub_001DE0E0();
     return t2 == ((Object*)(int)t1)->sub_0009CFE0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00214C10 (0x00214C10, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00214C10
+// tool: Claude Haiku
+
+extern "C" unsigned char DAT_00490580;
+extern "C" char DAT_00490590[];
+
+struct Blob64
+{
+    int d[16];
+};
+
+bool __cdecl sub_00214C10(int a1)
+{
+    if (DAT_00490580) {
+        *(Blob64*)a1 = *(Blob64*)DAT_00490590;
+        return true;
+    }
+    return false;
 }
 
 // ============================================================================
@@ -167347,6 +177895,42 @@ public:
 void Class_00215CD0::sub_00215CD0()
 {
     vfunc_64();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00215DC0 (0x00215DC0, 82 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00215DC0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_001DBF80 (Proto 0x001DBF80), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: Start-up code (a static initializer): runs once before the game starts, setting up one of its global objects.
+// how: shape
+
+// sub_00215DC0 (Proto 0x00215DC0, 82 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_0044C2AC[];
+extern "C" char DAT_0044C2F0[];
+extern "C" char DAT_0044C308[];
+extern "C" char DAT_0044C31C[];
+extern "C" char DAT_0044C334[];
+extern "C" char DAT_0044C808[];
+extern "C" char sub_001788F0[];
+extern "C" char sub_00215CD0[];
+extern "C" void __cdecl sub_002169F0(int, int, int, int, int, int, int);
+extern "C" void __cdecl sub_00215DC0(void);
+
+void __cdecl sub_00215DC0(void)
+{
+    *(int*)DAT_0044C2AC = (int)DAT_0044C808;
+    sub_002169F0((int)DAT_0044C31C, (int)DAT_0044C334, (int)DAT_0039D520, (int)sub_00215CD0, 2, 2, (int)DAT_0039D520);
+    sub_002169F0((int)DAT_0044C2F0, (int)DAT_0044C308, (int)DAT_0039D520, (int)sub_001788F0, 2, 2, (int)DAT_0039D520);
 }
 
 // ============================================================================
@@ -167962,6 +178546,44 @@ void __cdecl VehicleObject_Reset(Class_00217380* object)
     }
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] sub_00216400 = Script::VehicleObject_GetVelocity (0x00216400, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_00216400.cpp --va 0x00216400 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x00216400
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_0009A780(void*);
+
+class Class_00217380
+{
+public:
+    int sub_00217380();
+};
+
+class Class_00217B30
+{
+public:
+    float* sub_00217B30();
+};
+
+struct V3_00216400 { float x, y, z; };
+
+void __cdecl sub_00216400(int a1)
+{
+    V3_00216400 v;
+    int r = ((Class_00217380*)a1)->sub_00217380();
+    if (r) {
+        float* p = ((Class_00217B30*)r)->sub_00217B30();
+        v.x = p[0];
+        v.y = p[1];
+        v.z = p[2];
+    }
+    sub_0009A780(&v);
 }
 
 // ============================================================================
@@ -168679,6 +179301,30 @@ void __cdecl sub_00216CF0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_002170F0 (0x002170F0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002170F0
+// tool: Claude Haiku
+
+extern "C" void sub_002169F0(int a0, int a1, int a2, int a3, int a4, int a5, int a6);
+
+extern "C" char DAT_0044CBEC[];
+extern "C" char DAT_0044CBF8[];
+extern "C" char DAT_0039D520[];
+extern "C" char DAT_00215CD0[];
+extern "C" char DAT_0044CBCC[];
+extern "C" char DAT_0044CBD8[];
+extern "C" char DAT_001788F0[];
+extern "C" unsigned char DAT_0044CC30;
+
+void sub_002170F0() {
+    sub_002169F0((DAT_0044CC30 = 0xd, (int)DAT_0044CBEC), (int)DAT_0044CBF8, (int)DAT_0039D520, (int)DAT_00215CD0, 2, 2, (int)DAT_0039D520);
+    sub_002169F0((int)DAT_0044CBCC, (int)DAT_0044CBD8, (int)DAT_0039D520, (int)DAT_001788F0, 2, 2, (int)DAT_0039D520);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00217170 (0x00217170, 57 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -168731,6 +179377,24 @@ int __cdecl sub_002171B0(unsigned short index)
         return DAT_00490BB4[index];
     }
     return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002171D0 (0x002171D0, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002171D0
+// tool: Claude Haiku
+
+extern "C" int DAT_00490BB0;
+
+int __cdecl sub_002171D0(unsigned short a1)
+{
+    if (a1 < 10) {
+        return DAT_00490BB0 + (int)a1 * 44;
+    }
+    return DAT_00490BB0;
 }
 
 // ============================================================================
@@ -170155,6 +180819,104 @@ void Class_00218F90::sub_00218F90(int a1)
         return;
     }
     m_FieldD0 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00218FC0 (0x00218FC0, 48 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00218FC0
+// tool: Claude Haiku
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00427F3C[];
+extern "C" void* __cdecl sub_0002ACC0(void*, int);
+
+class Class_00218FC0
+{
+public:
+    void sub_00218FC0();
+    char m_pad00[0xCC];
+    int m_FieldCC; // +0xCC
+    int m_FieldD0; // +0xD0
+};
+
+void Class_00218FC0::sub_00218FC0()
+{
+    void* p = sub_0002ACC0((void*)m_FieldD0, 0);
+    m_FieldCC = (int)__RTDynamicCast(p, 0, DAT_004195CC, DAT_00427F3C, 0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00218FF0 = VehicleObject::AddTask (0x00218FF0, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00218FF0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as VehicleObject::AddTask (Proto 0x001C17B0), which was matched first;
+// its addresses and names were swapped for this function's.
+// VehicleObject::AddTask (Proto 0x00218FF0, 66 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+    virtual void vfunc_24();
+    virtual void vfunc_25();
+    virtual void vfunc_26();
+    virtual void vfunc_27();
+    virtual void vfunc_28();
+    virtual void vfunc_29(int);
+};
+
+extern "C" char DAT_004195CC[];
+extern "C" char DAT_00419774[];
+extern "C" int __cdecl sub_0002ACC0(int, int);
+extern "C" int __cdecl _RTDynamicCast(int, int, int, int, int);
+
+class VehicleObject
+{
+public:
+    void AddTask(int a1);
+    char m_pad00[0xD4];
+    int m_FieldD4; // +0xD4
+};
+
+void VehicleObject::AddTask(int a1)
+{
+    int t2, t3;
+
+    t2 = sub_0002ACC0(m_FieldD4, 0);
+    t3 = _RTDynamicCast(t2, 0, (int)DAT_004195CC, (int)DAT_00419774, 0);
+    ((Object*)t3)->vfunc_29(a1);
+    ((Object*)a1)->vfunc_29((int)this);
 }
 
 // ============================================================================
@@ -171936,6 +182698,35 @@ void __cdecl sub_0021F510(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0021F590 (0x0021F590, 94 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021F590
+// tool: Claude Haiku
+
+extern "C" char DAT_00490E68[];
+extern "C" char DAT_00490E6C[];
+extern "C" char DAT_00491EF8[];
+extern "C" char DAT_0049153C[];
+extern "C" char DAT_00491534[];
+extern "C" void sub_0021F520(int a, int b, int c);
+extern "C" void sub_001E4270(int a, int b);
+
+class Obj_0021F590 {
+public:
+    void sub_001E0B70(int a, int b);
+};
+
+void sub_0021F590(int a1) {
+    sub_0021F520(a1, (int)DAT_00490E68, (int)DAT_00490E6C);
+    sub_001E4270(*(int*)DAT_00490E68, *(int*)DAT_00490E6C);
+    ((Obj_0021F590*)*(void**)DAT_00491EF8)->sub_001E0B70(*(int*)DAT_00490E68, *(int*)DAT_00490E6C);
+    *(unsigned char*)DAT_0049153C |= 0x10;
+    *(unsigned char*)DAT_00491534 &= 0xef;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0021F5F0 (0x0021F5F0, 30 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -172021,6 +182812,41 @@ bool __cdecl sub_0021F6D0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0021F6E0 (0x0021F6E0, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021F6E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0021F6E0 (Proto 0x0021F6E0, 44 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00491548;
+extern "C" char DAT_00491694[];
+extern "C" int __cdecl NameKey(int, int);
+
+int __cdecl sub_0021F6E0(int a1)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a1;
+    r_eax = NameKey(a1, 0);
+    r_edx = r_eax;
+    r_ecx = (int)&DAT_00491548;
+    r_eax = 0;
+L_18:
+    if (*(int*)r_ecx != r_edx) {
+        r_ecx += 4;
+        r_eax += 1;
+        if ((unsigned int)r_ecx < (unsigned int)DAT_00491694) goto L_18;
+        r_eax |= -1;
+    }
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0021F870 (0x0021F870, 6 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -172035,6 +182861,30 @@ extern "C" int DAT_004912F0;
 int __cdecl sub_0021F870(void)
 {
     return DAT_004912F0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0021F880 (0x0021F880, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0021F880.cpp --va 0x0021F880 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0021F880
+// tool: Claude Haiku
+
+extern "C" int DAT_004912F0;
+extern "C" int DAT_0048E654;
+extern "C" float DAT_004912F4;
+extern "C" void __fastcall sub_001C8080(int);
+
+extern "C" void __cdecl sub_0021F880(int a1)
+{
+    if (DAT_004912F0 != a1) {
+        DAT_004912F0 = a1;
+        DAT_004912F4 = 0.0f;
+        sub_001C8080(DAT_0048E654);
+        return;
+    }
 }
 
 // ============================================================================
@@ -172334,6 +183184,34 @@ extern "C" bool __cdecl sub_0021FA40(int value, float x)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0021FA80 (0x0021FA80, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021FA80
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_001E3A60 (Proto 0x001E3A60), which was matched first;
+// its addresses and names were swapped for this function's.
+// what: Returns a copy of a three-number vector kept in a table, looked up by index.
+// sub_0021FA80 (0x0021FA80, 39 bytes)
+
+struct Struct_0021FA80
+{
+    float m_Field00; // +0x00
+    float m_Field04; // +0x04
+    float m_Field08; // +0x08
+};
+
+extern "C" Struct_0021FA80 DAT_004914A8[];
+
+// Returns the entry by value.
+Struct_0021FA80 __cdecl sub_0021FA80(int index)
+{
+    return DAT_004914A8[index];
+}
+
+// ============================================================================
 // [VERIFIED] sub_0021FAB0 (0x0021FAB0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -172423,6 +183301,35 @@ void __cdecl sub_0021FAF0(float value)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0021FB00 (0x0021FB00, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021FB00
+// tool: Claude Haiku
+
+class Class_001655C0
+{
+public:
+    int sub_001655C0();
+};
+
+class Class_000F5F90
+{
+public:
+    int sub_000F5F90(int a1);
+};
+
+bool __cdecl sub_0021FB00(int a1, int a2)
+{
+    if (*(int*)(a1 + 0xac) > 0) {
+        int r = ((Class_001655C0*)a1)->sub_001655C0();
+        return ((Class_000F5F90*)r)->sub_000F5F90(a2) > -4000;
+    }
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0021FB30 (0x0021FB30, 65 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Formats a message into a 128-character buffer and passes it to the HUD manager as type 4, when the manager exists.
@@ -172488,6 +183395,45 @@ extern "C" char DAT_004912D8[];
 void* __cdecl sub_0021FC40(void)
 {
     return DAT_004912D8;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0021FC50 (0x0021FC50, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021FC50
+// tool: Claude Haiku
+
+extern "C" unsigned int DAT_004912D8[32];
+
+extern "C" bool __cdecl sub_0021FC50(int drive)
+{
+    int index = drive / 32;
+    int r = drive - (index << 5);
+    unsigned int w = DAT_004912D8[index];
+    if (w & (1u << r)) {
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0021FC80 (0x0021FC80, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021FC80
+// tool: Claude Haiku
+
+extern "C" unsigned int DAT_004912D8[];
+
+extern "C" int __cdecl sub_0021FC80(int a1)
+{
+    int t = a1 / 32;
+    int r = a1 - (t * 32);
+    DAT_004912D8[t] |= 1u << r;
+    return t;
 }
 
 // ============================================================================
@@ -173008,6 +183954,39 @@ void __cdecl sub_00221690(bool value)
 {
     DAT_00491534.m_Flag1 = value;
     sub_00220F60();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00222300 (0x00222300, 86 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00222300
+// tool: Claude Haiku
+
+extern "C" char DAT_003D0EA0[];
+extern "C" char sub_002222A0[];
+extern "C" void* DAT_00490E74;
+extern "C" void* AllocateInHeap(int, int);
+extern "C" void sub_002A9290(void);
+extern "C" void sub_000904B0(int);
+
+struct Obj {
+    volatile unsigned vp;
+};
+
+extern "C" void* sub_00222300(void) {
+    Obj* p = (Obj*)AllocateInHeap(4, 9);
+    if (p) {
+        p->vp = (unsigned)DAT_003D0EA0;
+        sub_002A9290();
+        DAT_00490E74 = p;
+        sub_000904B0((int)sub_002222A0);
+        return DAT_00490E74;
+    }
+    DAT_00490E74 = 0;
+    sub_000904B0((int)sub_002222A0);
+    return DAT_00490E74;
 }
 
 // ============================================================================
@@ -173952,6 +184931,36 @@ Class_00223050* Class_00223050::sub_00223050(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00223090 (0x00223090, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00223090
+// tool: Claude Haiku
+
+extern "C" void sub_0021F880(int a);
+extern "C" char DAT_00491ED8[];
+
+struct Obj_00096850_00223090 { void sub_00096850(int a); };
+
+struct Class_00223090 {
+    char m_pad00[0x20];
+    void* m_Field20;
+    void sub_00223090();
+};
+
+void Class_00223090::sub_00223090() {
+    if (m_Field20 != 0) {
+        if (*(int*)DAT_00491ED8 != 0) {
+            *(int*)DAT_00491ED8 = 0;
+            sub_0021F880(-1);
+        }
+        ((Obj_00096850_00223090*)m_Field20)->sub_00096850(0);
+        ((Obj_00096850_00223090*)m_Field20)->sub_00096850(1);
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00223300 (0x00223300, 48 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
 // ============================================================================
@@ -173988,6 +184997,45 @@ Class_00223300* Class_00223300::sub_00223300(int a1, int a2)
     m_Field00 = (int)DAT_003D1BB4;
     m_Field28 = 0.0f;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00223340 (0x00223340, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00223340
+// tool: Claude Haiku
+
+extern "C" int DAT_00491EDC;
+extern "C" void __cdecl sub_00220920(float a, int b);
+
+class Tgt
+{
+public:
+    void sub_00096850(int v);
+};
+
+class Obj
+{
+public:
+    void sub_00223340();
+    char p0[0x20];
+    Tgt* m20;
+};
+
+void Obj::sub_00223340()
+{
+    if (m20 != 0)
+    {
+        if (DAT_00491EDC != 0)
+        {
+            DAT_00491EDC = 0;
+            sub_00220920(1.0f, 1);
+        }
+        m20->sub_00096850(0);
+        m20->sub_00096850(1);
+    }
 }
 
 // ============================================================================
@@ -174572,6 +185620,39 @@ bool Class_00224000::sub_00224000(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00224030 (0x00224030, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00224030
+// tool: GLM
+
+extern "C" int DAT_0048A9D8;
+
+class Cls_00164690
+{
+public:
+    bool sub_00164690();
+};
+
+class Class_00224030
+{
+public:
+    bool sub_00224030();
+    char pad[0x28];
+    bool m_Field28;
+};
+
+bool Class_00224030::sub_00224030()
+{
+    if (m_Field28)
+        return true;
+    if (DAT_0048A9D8 != 0)
+        return ((Cls_00164690*)DAT_0048A9D8)->sub_00164690();
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00224050 (0x00224050, 21 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -174646,6 +185727,32 @@ void __stdcall sub_00224080(int a1, int a2)
     }
 L_25:
     ;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002240B0 (0x002240B0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002240B0
+// tool: Claude Haiku
+
+extern "C" char DAT_003D1C74[];
+extern "C" int __cdecl sub_00099C10(void);
+extern "C" void __cdecl sub_0006FC30(int, int, int, int);
+
+class Class_002240B0
+{
+public:
+    void sub_002240B0(int a1);
+    char m_pad00[0x9D];
+    unsigned char m_Field9D; // +0x9D
+};
+
+void Class_002240B0::sub_002240B0(int a1)
+{
+    m_Field9D = (unsigned char)a1;
+    sub_0006FC30(2, (int)DAT_003D1C74, sub_00099C10(), a1);
 }
 
 // ============================================================================
@@ -175554,6 +186661,49 @@ public:
 void Class_00224A60::sub_00224A60()
 {
     ((Object*)(int)this + 140)->sub_000999E0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00225690 (0x00225690, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00225690
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_001EF150(int, int, int, unsigned int);
+
+class Obj_00225690
+{
+public:
+    virtual void vf0(); virtual void vf1(); virtual void vf2(); virtual void vf3(); virtual void vf4();
+    virtual void vf5(); virtual void vf6(); virtual void vf7(); virtual void vf8(); virtual void vf9();
+    virtual void vf10(); virtual void vf11(); virtual void vf12(); virtual void vf13(); virtual void vf14();
+    virtual void vf15(); virtual void vf16(); virtual void vf17(); virtual void vf18(); virtual void vf19();
+    virtual void vf20(); virtual void vf21(); virtual void vf22(); virtual void vf23(); virtual void vf24();
+    virtual void vf25(); virtual void vf26(); virtual void vf27(); virtual void vf28(); virtual void vf29();
+    virtual void vf30(); virtual void vf31(); virtual void vf32(); virtual void vf33(); virtual void vf34();
+    virtual void vf35(); virtual void vf36(); virtual void vf37(); virtual void vf38(); virtual void vf39();
+    virtual void vf40(); virtual void vf41(); virtual void vf42(); virtual void vf43(); virtual void vf44();
+    virtual void vf45(); virtual void vf46(); virtual void vf47(); virtual void vf48(); virtual void vf49();
+    virtual void vf50(); virtual void vf51(); virtual void vf52(); virtual void vf53(); virtual void vf54();
+    virtual void vf55(); virtual void vf56(); virtual void vf57(); virtual void vf58(); virtual void vf59();
+    virtual void vf60(); virtual void vf61(); virtual void vf62(); virtual void vf63(); virtual void vf64();
+    virtual void vf65(); virtual void vf66();
+};
+
+void __cdecl sub_00225690(int a1)
+{
+    if (a1 != 0) {
+        int x = *(int*)(a1 + 0x58);
+        if (x != 0) {
+            *(volatile unsigned char*)&a1 = 0;
+            Obj_00225690* r = (Obj_00225690*)sub_001EF150(x, 1, (int)&a1, 0x1001);
+            if (r != 0) {
+                r->vf66();
+            }
+        }
+    }
 }
 
 // ============================================================================
@@ -176618,6 +187768,64 @@ extern "C" bool __fastcall sub_00228C60(char* self, int edx_unused, int a4, int 
 }
 
 // ============================================================================
+// [VERIFIED] sub_0022B320 (0x0022B320, 30 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022B320
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0022B320 (0x0022B320, 30 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0044DF90;
+extern "C" bool DAT_00491F9C;
+extern "C" void __cdecl sub_00028A10(int);
+extern "C" void __cdecl sub_0022D8A0(void);
+
+void __cdecl sub_0022B320(int a1)
+{
+    DAT_0044DF90 = a1;
+    DAT_00491F9C = true;
+    sub_00028A10(a1);
+    sub_0022D8A0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0022B420 (0x0022B420, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022B420
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0022B420 (0x0022B420, 34 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0044DF90;
+extern "C" char DAT_0022B320[];
+extern "C" char DAT_003A433C[];
+extern "C" void __cdecl sub_00091320(int, int, int);
+extern "C" void __cdecl sub_0022D8A0(void);
+
+class Class_0022B420
+{
+public:
+    void sub_0022B420();
+};
+
+void Class_0022B420::sub_0022B420()
+{
+    if (DAT_0044DF90 == -1) {
+        sub_00091320((int)DAT_0022B320, (int)this, (int)DAT_003A433C);
+        return;
+    }
+    sub_0022D8A0();
+}
+
+// ============================================================================
 // [VERIFIED] sub_0022B4A0 (0x0022B4A0, 426 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -177406,6 +188614,54 @@ int Class_0022C960::sub_0022C960(int a1, bool a2)
     m_Field10 = a1;
     m_Field14 = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0022CA00 (0x0022CA00, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022CA00
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_0022CA00 (0x0022CA00, 56 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003D239C[];
+extern "C" bool DAT_00492006;
+extern "C" void __cdecl sub_000702E0(int, int, int, int, int);
+extern "C" void __cdecl sub_0022CA00(void);
+
+class SaveGameController
+{
+public:
+    void CheckLoadCommit(int);
+};
+
+class Class_0022CA00
+{
+public:
+    void sub_0022CA00();
+    int m_Field00; // +0x00
+    char m_pad04[0x8];
+    bool m_Field0C; // +0x0C
+    char m_pad0D[0x23];
+    bool m_Field30; // +0x30
+};
+
+void Class_0022CA00::sub_0022CA00()
+{
+    if (m_Field0C) {
+        if (!m_Field30) goto L_32;
+        DAT_00492006 = false;
+        sub_000702E0((int)DAT_003D239C, 0, 0, 0, -1);
+        ((SaveGameController*)m_Field00)->CheckLoadCommit(0);
+    }
+L_32:
+    m_Field30 = false;
 }
 
 // ============================================================================
@@ -178286,6 +189542,75 @@ extern "C" void __fastcall sub_0022DA90(char* self, int edx_unused, int a4)
         ((il2c_vc9*)(t1041))->s13();
     }
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0022DFB0 (0x0022DFB0, 84 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE
+// ============================================================================
+// verify: python portal/verify.py reports/to_submit/xb_0022DFB0.cpp --va 0x0022DFB0 --bin xb --flags "/O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4 /arch:SSE"
+// bin: xb
+// va: 0x0022DFB0
+// tool: Claude Haiku
+
+extern "C" char DAT_00492000[];
+extern "C" char DAT_00492001[];
+extern "C" char DAT_00492002[];
+extern "C" void __cdecl sub_0004A480(int a, int b);
+extern "C" void* __stdcall sub_000EB680(int a, int b, int c);
+extern "C" void __fastcall sub_000EC0F0(void* self);
+
+extern "C" void __cdecl sub_0022DFB0() {
+    if (*(unsigned char*)DAT_00492001 && *(unsigned char*)DAT_00492000) {
+        sub_0004A480(0, 0);
+        unsigned char c = *(unsigned char*)DAT_00492002;
+        *(unsigned char*)DAT_00492001 = 0;
+        if (c) {
+            if (*(unsigned char*)DAT_00492000) {
+                void* obj = sub_000EB680(0xd8, 1, 0);
+                sub_000EC0F0(obj);
+            }
+            *(unsigned char*)DAT_00492002 = 0;
+        }
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_0022E160 (0x0022E160, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022E160
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0022E160 (0x0022E160, 49 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0044E140;
+extern "C" int __cdecl sub_000273D0(int);
+
+class Class_0022E160
+{
+public:
+    bool sub_0022E160();
+    char m_pad00[0x5C];
+    int m_Field5C; // +0x5C
+};
+
+bool Class_0022E160::sub_0022E160()
+{
+    int t1;
+
+    t1 = m_Field5C;
+    if (m_Field5C != 2) {
+        if (t1 != 3) goto L_2D;
+        if (sub_000273D0(DAT_0044E140) == -1) goto L_2D;
+        m_Field5C = 1;
+        return true;
+    }
+L_2D:
+    return false;
 }
 
 // ============================================================================
@@ -179814,6 +191139,31 @@ L_2B:
 }
 
 // ============================================================================
+// [VERIFIED] sub_002317A0 (0x002317A0, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002317A0
+// tool: GLM
+
+extern "C" int DAT_0044E964;
+extern "C" int DAT_004928CC;
+extern "C" void* __cdecl AllocateInHeap(int, int);
+
+class C231500
+{
+public:
+    C231500* sub_00231500(void);
+};
+
+extern "C" void __cdecl sub_002317A0(void)
+{
+    C231500* p = (C231500*)AllocateInHeap(56, DAT_0044E964);
+    int r = p ? (int)p->sub_00231500() : 0;
+    DAT_004928CC = r;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00231C20 (0x00231C20, 9 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -180012,6 +191362,35 @@ extern "C" void __fastcall sub_002320A0(char* value, int unused, int value2)
     ((C_0009a3b0*)ptr2)->sub_0009A3B0();
     ((C_0009a500*)ptr2)->sub_0009A500((unsigned int)value2);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002320E0 (0x002320E0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002320E0
+// tool: Claude Haiku
+
+extern "C" char DAT_003D3308[];
+extern "C" int __cdecl sub_00165D40(void);
+extern "C" int __cdecl sub_000702E0(int, int, int, int, int);
+
+struct ObjX320
+{
+    int sub_00125220();
+    void sub_00125130();
+    void sub_001631D0();
+};
+
+void __fastcall sub_002320E0(char* self)
+{
+    *(unsigned char*)(self + 0x98) = 1;
+    int r = ((ObjX320*)self)->sub_00125220();
+    ((ObjX320*)r)->sub_00125130();
+    int r2 = sub_00165D40();
+    ((ObjX320*)r2)->sub_001631D0();
+    sub_000702E0((int)DAT_003D3308, 0, 0, 0, -1);
 }
 
 // ============================================================================
@@ -180263,6 +191642,37 @@ extern "C" int __cdecl sub_00232F30(int obj)
     *(int*)((char*)ptr + 0x10) = 6;
     *(int*)((char*)ptr + 0x1c) = result;
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00233210 (0x00233210, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00233210
+// tool: Claude Haiku
+
+extern "C" int DAT_0044EA7C;
+extern "C" int DAT_00492910;
+extern "C" int __cdecl AllocateInHeap(int, int);
+
+class Obj_00232FD0
+{
+public:
+    int sub_00232FD0();
+};
+
+int __cdecl sub_00233210(void)
+{
+    int r;
+    int p = AllocateInHeap(48, DAT_0044EA7C);
+    if (p) {
+        r = ((Obj_00232FD0*)p)->sub_00232FD0();
+    } else {
+        r = 0;
+    }
+    DAT_00492910 = r;
+    return r;
 }
 
 // ============================================================================
@@ -180827,6 +192237,72 @@ void Class_00239FD0::sub_00239FD0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0023A140 (0x0023A140, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023A140
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0023A140 (0x0023A140, 69 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21(int, int);
+};
+
+class Class_0023A140
+{
+public:
+    void sub_0023A140(int a1, int a2);
+};
+
+void Class_0023A140::sub_0023A140(int a1, int a2)
+{
+    int local_4, r_ebx, r_esi, t1;
+
+    local_4 = (int)this;
+    if (!a1) goto L_3E;
+    r_ebx = *(int*)(a1 + 44);
+    r_esi = 0;
+    if (r_ebx > 0) {
+        do {
+            t1 = *(int*)(*(int*)(a1 + 48) + (r_esi * 4));
+            if (*(int*)(*(int*)(a1 + 48) + (r_esi * 4))) {
+                ((Object*)t1)->vfunc_21(a2, local_4);
+            }
+            r_esi += 1;
+        } while (r_esi < r_ebx);
+    }
+L_3E:
+    ;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0023A430 (0x0023A430, 37 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -180854,6 +192330,38 @@ extern "C" bool __fastcall sub_0023A430(char* value, int unused)
         } while (index < value2);
     }
     return (bool)false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0023A560 (0x0023A560, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023A560
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0023A560 (0x0023A560, 34 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_0023A560
+{
+public:
+    int sub_0023A560(int a1);
+    int m_Field00; // +0x00
+    char m_pad04[0x4];
+    int m_Field08; // +0x08
+};
+
+int Class_0023A560::sub_0023A560(int a1)
+{
+    if (a1 >= 0) {
+        if (a1 >= m_Field00) goto L_1C;
+        return *(int*)(m_Field08 + ((a1 + (a1 * 4)) * 4) + 8);
+    }
+L_1C:
+    return 0;
 }
 
 // ============================================================================
@@ -180964,6 +192472,60 @@ void Class_0023A8A0::sub_0023A8A0()
 {
     m_Field00 = (int)DAT_003D3BCC;
     sub_0023E5F0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0023A8D0 (0x0023A8D0, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023A8D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0023A8D0 (0x0023A8D0, 27 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" void __cdecl strncpy(int, int, int);
+
+class Class_0023A8D0
+{
+public:
+    bool sub_0023A8D0(int a1);
+};
+
+bool Class_0023A8D0::sub_0023A8D0(int a1)
+{
+    strncpy((int)this + 20, a1, 63);
+    return true;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0023A8F0 (0x0023A8F0, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023A8F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0023A8F0 (0x0023A8F0, 27 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" void __cdecl strncpy(int, int, int);
+
+class Class_0023A8F0
+{
+public:
+    bool sub_0023A8F0(int a1);
+};
+
+bool Class_0023A8F0::sub_0023A8F0(int a1)
+{
+    strncpy((int)this + 84, a1, 63);
+    return true;
 }
 
 // ============================================================================
@@ -181216,6 +192778,64 @@ extern "C" void __cdecl sub_0023B8D0(int value)
     DAT_00492C3C = value;
 }
 #pragma optimize("", on)
+
+// ============================================================================
+// [VERIFIED] sub_0023B8E0 (0x0023B8E0, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023B8E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0023B8E0 (0x0023B8E0, 61 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual bool vfunc_21();
+    virtual void vfunc_22();
+};
+
+extern "C" int DAT_00492C3C;
+
+void __cdecl sub_0023B8E0(int a1)
+{
+    int r_esi;
+
+    if (DAT_00492C3C) {
+        r_esi = a1;
+        if (!((Object*)a1)->vfunc_21()) {
+            do {
+                ((void (__cdecl*)(void))DAT_00492C3C)();
+            } while (!((Object*)r_esi)->vfunc_21());
+        }
+        return;
+    }
+    ((Object*)a1)->vfunc_22();
+}
 
 // ============================================================================
 // [VERIFIED] sub_0023C020 (0x0023C020, 39 B)
@@ -182786,6 +194406,34 @@ void Class_0023F760::sub_0023F760()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0023F770 (0x0023F770, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023F770
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_001FB7F0 (Proto 0x001FB7F0), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_0023F770 (Proto 0x0023F770, 40 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int __cdecl SetCurrentHeap(int);
+extern "C" void* __cdecl OperatorNew(int);
+
+void* __cdecl sub_0023F770(int a1, int a2)
+{
+    int t1, t3;
+    void* t2;
+
+    t1 = SetCurrentHeap(a2);
+    t2 = OperatorNew(a1);
+    t3 = SetCurrentHeap(t1);
+    return t2;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0023F7A0 = OperatorDelete_Lib (0x0023F7A0, 5 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -183101,6 +194749,40 @@ int __cdecl sub_0023FC60(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0023FCA0 (0x0023FCA0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023FCA0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_001FEE60 (Proto 0x001FEE60), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_0023FCA0 (Proto 0x0023FCA0, 43 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00492E88;
+extern "C" int DAT_00492E8C;
+extern "C" int DAT_00492E90;
+extern "C" void __cdecl sub_0023FB40(void);
+
+void __cdecl sub_0023FCA0(void)
+{
+    int t1;
+
+    t1 = DAT_00492E90;
+    if (DAT_00492E90 > 0) {
+        if (t1 > 2) goto L_1A;
+        DAT_00492E90 = 3;
+    }
+L_1A:
+    DAT_00492E88 = 0;
+    DAT_00492E8C = 0;
+    sub_0023FB40();
+}
+
+// ============================================================================
 // [VERIFIED] sub_0023FCD0 (0x0023FCD0, 14 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -183208,6 +194890,41 @@ bool Class_0023FF60::sub_0023FF60(int a1, int a2, int a3, int a4)
     sub_0023FDD0();
     sub_0023FE10(a1, a2, a3);
     return true;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0023FFB0 (0x0023FFB0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0023FFB0
+// tool: Claude Haiku
+
+class Obj {
+public:
+    char pad0[0x20];
+    unsigned m20;
+    unsigned m24[2];
+    unsigned m2c;
+    unsigned m30;
+    unsigned m34;
+    unsigned m38;
+    void sub_0023FDD0();
+    void sub_0023FD60(unsigned v);
+    void sub_0023FFB0();
+};
+
+void Obj::sub_0023FFB0() {
+    sub_0023FDD0();
+    unsigned a = m20;
+    unsigned b = m38;
+    unsigned t = (a == 0) ? 1u : 0u;
+    m20 = t;
+    m2c = m24[t];
+    unsigned u = (t == 0) ? 1u : 0u;
+    m30 = 0;
+    m34 = b;
+    sub_0023FD60(m24[u]);
 }
 
 // ============================================================================
@@ -184585,6 +196302,26 @@ void Class_00241760::sub_00241760()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00241770 (0x00241770, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00241770
+// tool: Claude Haiku
+
+struct Blob255
+{
+    char d[255];
+};
+
+void __fastcall sub_00241770(char* self, int unused, char* a1)
+{
+    if (a1) {
+        *(Blob255*)(self + 0x20) = *(Blob255*)a1;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00241790 = pure3d::DrawablePose::SetPose (0x00241790, 38 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -184865,6 +196602,47 @@ int Class_002419B0::sub_002419B0(int a1)
     *(int*)a1 = 0;
     m_Field08 += 1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002419F0 (0x002419F0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002419F0
+// tool: Claude Haiku
+
+struct Node_002419F0
+{
+    Node_002419F0* next;
+    Node_002419F0* prev;
+};
+
+class List_002419F0
+{
+public:
+    Node_002419F0* m_Head;
+    Node_002419F0* m_Tail;
+    int m_Count;
+
+    void sub_002419F0(Node_002419F0* n);
+};
+
+void List_002419F0::sub_002419F0(Node_002419F0* n)
+{
+    Node_002419F0* prev = n->prev;
+    if (prev == 0) {
+        m_Head = n->next;
+    } else {
+        prev->next = n->next;
+    }
+    Node_002419F0* next = n->next;
+    if (next == 0) {
+        m_Tail = n->prev;
+    } else {
+        next->prev = n->prev;
+    }
+    m_Count--;
 }
 
 // ============================================================================
@@ -185431,6 +197209,79 @@ extern "C" int DAT_00492EE8;
 void __cdecl sub_00242920(void)
 {
     DAT_00492EE8 -= 1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00242930 (0x00242930, 45 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00242930
+// tool: Claude Haiku
+
+extern "C" unsigned __int64 DAT_00492EF0;
+
+extern "C" int __stdcall QueryPerformanceCounter(unsigned __int64* count);
+
+unsigned int __cdecl sub_00242930(void)
+{
+    unsigned __int64 now;
+    QueryPerformanceCounter(&now);
+    return (unsigned int)(now / DAT_00492EF0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00242960 (0x00242960, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00242960
+// tool: Claude Haiku
+
+extern "C" void __stdcall GetLocalTime(void* p);
+
+struct SysTime
+{
+    unsigned short wYear;
+    unsigned short wMonth;
+    unsigned short wDayOfWeek;
+    unsigned short wDay;
+    unsigned short wHour;
+    unsigned short wMinute;
+    unsigned short wSecond;
+    unsigned short wMilliseconds;
+};
+
+extern "C" void __cdecl sub_00242960(unsigned char* dst)
+{
+    SysTime st;
+    GetLocalTime(&st);
+    *(unsigned short*)dst = st.wYear;
+    dst[2] = (unsigned char)st.wMonth;
+    dst[3] = (unsigned char)st.wDay;
+    dst[4] = (unsigned char)st.wHour;
+    dst[5] = (unsigned char)st.wMinute;
+    dst[6] = (unsigned char)st.wSecond;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00242A50 (0x00242A50, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00242A50
+// tool: Claude Haiku
+
+extern "C" int __stdcall QueryPerformanceCounter(void* p);
+extern "C" int DAT_00492EF0;
+extern "C" int DAT_00492EF4;
+extern "C" void __cdecl sub_002429A0(int, int, int, int, int, int);
+
+void __cdecl sub_00242A50()
+{
+    int c[2];
+    QueryPerformanceCounter(c);
+    sub_002429A0(c[0], c[1], 0x3e8, 0, DAT_00492EF0, DAT_00492EF4);
 }
 
 // ============================================================================
@@ -188503,6 +200354,34 @@ void Class_00248AB0::sub_00248AB0(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00248AD0 (0x00248AD0, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00248AD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00248AD0 (0x00248AD0, 37 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_00248AD0
+{
+public:
+    void sub_00248AD0(int a1, int a2);
+    char m_pad00[0x18];
+    float m_Field18; // +0x18
+    float m_Field1C; // +0x1C
+};
+
+void Class_00248AD0::sub_00248AD0(int a1, int a2)
+{
+    *(int*)a1 = (int)m_Field18;
+    *(int*)a2 = (int)m_Field1C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00248B00 (0x00248B00, 25 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -188572,6 +200451,48 @@ int __cdecl sub_00248D40(int a1)
     DAT_00493B78[DAT_00493B9C] = a1;
     DAT_00493B9C = t1 + 1;
     return t1 + 1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00248D60 (0x00248D60, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00248D60
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_00206210 (Proto 0x00206210), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_00248D60 (Proto 0x00248D60, 79 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_00493B78[];
+extern "C" int DAT_00493B9C;
+
+void __cdecl sub_00248D60(int a1)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_ecx = DAT_00493B9C;
+    r_eax = 0;
+    if (r_ecx <= 0) goto L_4E;
+    r_edx = a1;
+L_10:
+    if (DAT_00493B78[r_eax] != r_edx) {
+        r_eax += 1;
+        if (r_eax < r_ecx) goto L_10;
+        return;
+    }
+    r_ecx -= 1;
+    DAT_00493B78[r_eax] = 0;
+    DAT_00493B9C = r_ecx;
+    if (r_eax == r_ecx) goto L_4E;
+    r_edx = DAT_00493B78[r_ecx];
+    DAT_00493B78[r_eax] = r_edx;
+    DAT_00493B78[r_ecx] = 0;
+L_4E:
+    return;
 }
 
 // ============================================================================
@@ -188823,6 +200744,61 @@ void Class_002493C0::sub_002493C0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002493D0 (0x002493D0, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002493D0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_00206720 (Proto 0x00206720), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002493D0 (Proto 0x002493D0, 47 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual int vfunc_00();
+};
+
+extern "C" char DAT_00493FA0[];
+
+class Class_002493D0
+{
+public:
+    int sub_002493D0();
+    char m_pad00[0x38];
+    int m_Field38; // +0x38
+    int m_Field3C; // +0x3C
+    char m_pad40[0xC];
+    int m_Field4C; // +0x4C
+    short m_Field50; // +0x50
+    char m_pad52[0x1];
+    unsigned char m_Field53; // +0x53
+};
+
+int Class_002493D0::sub_002493D0()
+{
+    int r_eax, t1;
+
+    if (m_Field53 & 2) {
+        r_eax = m_Field4C;
+        return r_eax;
+    }
+    r_eax = m_Field3C;
+    r_eax -= m_Field38;
+    if (r_eax & -4) {
+        t1 = *(int*)(m_Field38 + (m_Field50 * 4));
+        if (!*(int*)(m_Field38 + (m_Field50 * 4))) goto L_29;
+        return ((Object*)t1)->vfunc_00();
+    }
+L_29:
+    r_eax = (int)DAT_00493FA0;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00249AC0 (0x00249AC0, 61 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -188940,6 +200916,31 @@ bool Class_00249E00::sub_00249E00(bool a1)
 {
     m_Field54 = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00249E10 (0x00249E10, 44 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00249E10
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00249E10 (0x00249E10, 44 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_00249E10
+{
+public:
+    void sub_00249E10(int a1, int a2, int a3);
+};
+
+void Class_00249E10::sub_00249E10(int a1, int a2, int a3)
+{
+    *(int*)a2 = (int)*(float*)((int)this + (a1 * 8) + 52);
+    *(int*)a3 = (int)*(float*)((int)this + (a1 * 8) + 56);
 }
 
 // ============================================================================
@@ -189498,6 +201499,35 @@ void __cdecl sub_0024D1D0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0024D1F0 (0x0024D1F0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0024D1F0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0024D1F0 (0x0024D1F0, 53 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" int __cdecl strrchr(int, int);
+
+bool __cdecl sub_0024D1F0(int a1, char a2, char a3)
+{
+    int t1, t2;
+
+    t1 = strrchr(a1, a2);
+    t2 = strrchr(a1, a3);
+    if (t1) {
+        if (!t2) goto L_31;
+        return true;
+    }
+L_31:
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0024D330 (0x0024D330, 7 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -189640,6 +201670,46 @@ int __cdecl sub_0024E1E0(void)
 int __cdecl sub_0024E1F0(void)
 {
     return 640;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0024E220 (0x0024E220, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0024E220
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0024E220 (0x0024E220, 51 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_0024E220
+{
+public:
+    bool sub_0024E220(int a1);
+    char m_pad00[0x14];
+    int m_Field14; // +0x14
+};
+
+bool Class_0024E220::sub_0024E220(int a1)
+{
+    int r_eax, r_edx;
+
+    r_eax = 0;
+    r_edx = (int)(&m_Field14);
+    do {
+        if (a1 == *(int*)r_edx) goto L_24;
+        r_eax += 1;
+        r_edx += 4;
+    } while (r_eax < 5);
+    r_eax = 0;
+    return r_eax;
+L_24:
+    *(int*)((int)this + (r_eax * 4) + 20) = 0;
+    r_eax = 1;
+    return r_eax;
 }
 
 // ============================================================================
@@ -190569,6 +202639,57 @@ void* __cdecl sub_00251350(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002518C0 (0x002518C0, 86 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002518C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003D543C[];
+extern "C" char DAT_003D5434[];
+extern "C" char DAT_0039F08C[];
+extern "C" char DAT_0039E22C[];
+extern "C" char DAT_0045894C[];
+extern "C" void sub_00244510(int a, int b);
+
+class Q_002518C0 {
+public:
+    virtual void d0() {}
+    virtual void f1() {}
+};
+
+class Obj_002518C0 {
+public:
+    int m_00;
+    int m_04;
+    volatile int m_08;
+    char m_0c[0x08];
+    int m_14;
+    volatile int m_18;
+    char m_1c[0x14];
+    Q_002518C0* m_30;
+    void sub_002518C0();
+};
+
+void Obj_002518C0::sub_002518C0() {
+    m_00 = (int)DAT_003D543C;
+    m_04 = (int)DAT_003D5434;
+    Q_002518C0* p = m_30;
+    if (p != 0) {
+        p->f1();
+        m_30 = 0;
+    }
+    if (m_14 >= 0) {
+        sub_00244510(m_14, m_18);
+    }
+    m_18 = 0;
+    *(int*)DAT_0045894C = m_08;
+    m_04 = (int)DAT_0039F08C;
+    m_00 = (int)DAT_0039E22C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00251B90 = CreateMemoryPool (0x00251B90, 95 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -191220,6 +203341,216 @@ Class_00254920* Class_00254920::sub_00254920(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00254BB0 (0x00254BB0, 80 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00254BB0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00254BB0 (0x00254BB0, 80 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual int vfunc_19();
+};
+
+class Class_00254BB0
+{
+public:
+    int sub_00254BB0();
+    char m_pad00[0x44];
+    int m_Field44; // +0x44
+    int m_Field48; // +0x48
+};
+
+int Class_00254BB0::sub_00254BB0()
+{
+    int local_4, r_eax, r_ebx, r_edi, t1, t2;
+
+    r_eax = 0;
+    r_edi = 0;
+    t1 = (m_Field48 - m_Field44) >> 4;
+    local_4 = 0;
+    if ((unsigned int)((m_Field48 - m_Field44) >> 4) > (unsigned int)0) {
+        r_ebx = 0;
+        do {
+            r_eax = *(int*)*(int*)(r_ebx + m_Field44);
+            r_eax = ((Object*)*(int*)(r_ebx + m_Field44))->vfunc_19();
+            t2 = m_Field44;
+            local_4 = local_4 + r_eax;
+            r_eax = t2;
+            r_edi += 1;
+            r_ebx += 16;
+        } while ((unsigned int)r_edi < (unsigned int)((m_Field48 - r_eax) >> 4));
+        r_eax = local_4;
+    }
+    return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00254C00 (0x00254C00, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00254C00
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00254C00 (0x00254C00, 54 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+};
+
+class Class_00254C00
+{
+public:
+    void sub_00254C00();
+    char m_pad00[0x44];
+    int m_Field44; // +0x44
+    int m_Field48; // +0x48
+};
+
+void Class_00254C00::sub_00254C00()
+{
+    int r_eax, r_ebx, r_edi;
+
+    r_eax = m_Field48;
+    r_eax -= m_Field44;
+    r_eax >>= 4;
+    r_edi = 0;
+    if ((unsigned int)r_eax > (unsigned int)0) {
+        r_ebx = 0;
+        do {
+            ((Object*)*(int*)(r_ebx + m_Field44))->vfunc_21();
+            r_eax = m_Field48;
+            r_eax -= m_Field44;
+            r_edi += 1;
+            r_eax >>= 4;
+            r_ebx += 16;
+        } while ((unsigned int)r_edi < (unsigned int)r_eax);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] sub_00254C40 (0x00254C40, 75 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00254C40
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00254C40 (0x00254C40, 75 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23(int, int);
+};
+
+class Class_00254C40
+{
+public:
+    void sub_00254C40(int a1, int a2);
+    char m_pad00[0x44];
+    int m_Field44; // +0x44
+    int m_Field48; // +0x48
+};
+
+void Class_00254C40::sub_00254C40(int a1, int a2)
+{
+    int r_eax, r_ebx, r_edi, t2;
+
+    r_eax = m_Field48;
+    r_eax -= m_Field44;
+    r_eax >>= 4;
+    r_edi = 0;
+    if ((unsigned int)r_eax > (unsigned int)0) {
+        r_ebx = 0;
+        do {
+            r_eax = a2;
+            ((Object*)*(int*)(r_ebx + m_Field44))->vfunc_23(a1, a2);
+            t2 = m_Field48 - m_Field44;
+            r_edi += 1;
+            r_ebx += 16;
+        } while ((unsigned int)r_edi < (unsigned int)(t2 >> 4));
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_00254D30 = pure3d::ParticleSystem::ParticleSystem (0x00254D30, 134 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Copies a particle system: the container, its two fields and matrix, and a copy of its drawable, which it keeps and hands itself to.
@@ -191362,6 +203693,49 @@ int Class_00254E10::sub_00254E10(int a1)
 {
     m_Field1C = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00254FE0 (0x00254FE0, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00254FE0
+// tool: Claude Haiku
+
+extern "C" char* DAT_00492F0C;
+
+struct V254FE0 {
+    virtual void f0() = 0;
+    virtual void f1() = 0;
+    virtual void f2() = 0;
+    virtual void f3() = 0;
+    virtual void f4() = 0;
+    virtual void f5() = 0;
+    virtual void f6() = 0;
+    virtual void f7() = 0;
+    virtual void f8() = 0;
+};
+
+struct X254FE0 {
+    void sub_00255B00(int a);
+};
+
+class C254FE0 {
+public:
+    void sub_00254FE0();
+    char m_pad00[0x40];
+    V254FE0* m_40[32];
+};
+
+void C254FE0::sub_00254FE0()
+{
+    ((X254FE0*)DAT_00492F0C)->sub_00255B00(0);
+    for (int i = 0; i < 32; i++) {
+        if (m_40[i] != 0) {
+            m_40[i]->f8();
+        }
+    }
 }
 
 // ============================================================================
@@ -194411,6 +206785,46 @@ void Class_0025DB70::sub_0025DB70()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0025DF50 (0x0025DF50, 70 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0025DF50
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_0025DF50 (0x0025DF50, 70 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+// This function keeps a frame pointer (push ebp; mov ebp, esp), so it is built with them on.
+#pragma optimize("y", off)
+
+extern "C" int __cdecl OperatorNew(int);
+
+class Class_0025DF50
+{
+public:
+    bool sub_0025DF50(int a1);
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+};
+
+bool Class_0025DF50::sub_0025DF50(int a1)
+{
+    if ((unsigned int)a1 > (unsigned int)0) {
+        m_Field00 = OperatorNew(a1 * 4);
+        if (!m_Field00) goto L_31;
+        m_Field04 = (a1 * 4) + m_Field00;
+        return true;
+    }
+L_31:
+    m_Field00 = 0;
+    m_Field04 = 0;
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0025E120 (0x0025E120, 114 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -194607,6 +207021,38 @@ public:
 void* Class_0025FE30::sub_0025FE30()
 {
     return &m_Field38;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0025FE40 (0x0025FE40, 23 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0025FE40
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Stores the sine and cosine of the angle argument in the object.
+// sub_0025FE40 (0x0025FE40, 23 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" double __cdecl cos(double);
+extern "C" double __cdecl sin(double);
+
+class Class_0025FE40
+{
+public:
+    void sub_0025FE40(float a1);
+    char m_pad00[0x44];
+    float m_Field44; // +0x44
+    float m_Field48; // +0x48
+};
+
+void Class_0025FE40::sub_0025FE40(float a1)
+{
+    m_Field44 = (float)sin(a1);
+    m_Field48 = (float)cos(a1);
 }
 
 // ============================================================================
@@ -195487,6 +207933,39 @@ float Class_00260B20::sub_00260B20()
     if (m_FieldC)
         return m_FieldC->m_Field184;
     return DAT_0039D584;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00260B40 (0x00260B40, 22 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00260B40
+// tool: GLM
+
+#pragma optimize("y", off)
+
+struct Field10
+{
+    virtual int vfunc_00();
+    virtual int vfunc_01();
+    virtual int vfunc_02();
+    virtual int vfunc_03();
+    virtual int vfunc_04(int, int, int);
+};
+
+class Class_00260B40
+{
+public:
+    int sub_00260B40(int a1, int a2, int a3);
+    char m_pad00[0x10];
+    Field10* m_Field10; // +0x10
+};
+
+int Class_00260B40::sub_00260B40(int a1, int a2, int a3)
+{
+    if (m_Field10)
+        return m_Field10->vfunc_04(a1, a2, a3);
 }
 
 // ============================================================================
@@ -198229,6 +210708,53 @@ int Class_0026CF70::sub_0026CF70()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0026CFD0 (0x0026CFD0, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0026CFD0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0026CFD0 (0x0026CFD0, 62 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_0026CFD0
+{
+public:
+    int sub_0026CFD0(int a1);
+    char m_pad00[0x38];
+    int m_Field38; // +0x38
+    int m_Field3C; // +0x3C
+    char m_pad40[0x8];
+    int m_Field48; // +0x48
+};
+
+int Class_0026CFD0::sub_0026CFD0(int a1)
+{
+    int r_eax, r_edx, r_esi;
+
+    r_eax = a1;
+    r_edx = m_Field38;
+    m_Field48 = a1;
+    r_edx <<= 2;
+    r_eax = 0;
+    if (r_edx > 0) {
+        r_edx = 0;
+        do {
+            r_esi = m_Field3C;
+            *(int*)(r_edx + r_esi + 12) = m_Field48;
+            r_esi = m_Field38;
+            r_eax += 1;
+            r_esi <<= 2;
+            r_edx += 24;
+        } while (r_eax < r_esi);
+    }
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0026D430 (0x0026D430, 20 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -198510,6 +211036,41 @@ void Class_0026E840::sub_0026E840()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0026E860 (0x0026E860, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0026E860
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0026E860 (0x0026E860, 41 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+int __cdecl sub_0026E860(int a1, int a2, int a3)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a2;
+    if (a2) {
+        r_edx = a3;
+        r_ecx = r_eax;
+        r_eax = a1;
+        do {
+            if (r_eax) {
+                *(int*)r_eax = *(int*)r_edx;
+            }
+            r_eax += 4;
+            r_ecx -= 1;
+        } while (r_ecx);
+        return r_eax;
+    }
+    r_eax = a1;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0026EA00 (0x0026EA00, 27 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -198780,6 +211341,46 @@ ExpressionGroup::~ExpressionGroup()
     }
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] sub_0026FC30 (0x0026FC30, 70 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0026FC30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0026FC30 (0x0026FC30, 70 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" int __cdecl OperatorNew(int);
+
+class Class_0026FC30
+{
+public:
+    bool sub_0026FC30(int a1);
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+};
+
+bool Class_0026FC30::sub_0026FC30(int a1)
+{
+    int t1;
+
+    if ((unsigned int)a1 > (unsigned int)0) {
+        t1 = OperatorNew(a1 * 8);
+        m_Field00 = t1;
+        if (!t1) goto L_31;
+        m_Field04 = (a1 * 8) + t1;
+        return true;
+    }
+L_31:
+    m_Field00 = 0;
+    m_Field04 = 0;
+    return false;
 }
 
 // ============================================================================
@@ -199111,6 +211712,57 @@ VertexOffsetExpressionMixer::VertexOffsetExpressionMixer(ExpressionGroup* group)
     sub_002704E0();
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] sub_00270AE0 (0x00270AE0, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00270AE0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00270AE0 (0x00270AE0, 64 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual bool vfunc_04(int);
+};
+
+class Class_00270AE0
+{
+public:
+    bool sub_00270AE0(int a1);
+    char m_pad00[0x8];
+    unsigned int m_Field08; // +0x08
+    int m_Field0C; // +0x0C
+};
+
+bool Class_00270AE0::sub_00270AE0(int a1)
+{
+    int r_edi, r_esi;
+    unsigned int t1;
+
+    r_edi = 0;
+    if (m_Field08 > 0) {
+        r_esi = (int)(&m_Field0C);
+        do {
+            if (((Object*)*(int*)r_esi)->vfunc_04(a1) == 1) goto L_37;
+            t1 = m_Field08;
+            r_edi += 1;
+            r_esi += 4;
+        } while ((unsigned int)r_edi < (unsigned int)t1);
+    }
+    return false;
+L_37:
+    return true;
 }
 
 // ============================================================================
@@ -201080,6 +213732,54 @@ int Class_002751D0::sub_002751D0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002751E0 (0x002751E0, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002751E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002751E0 (0x002751E0, 79 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual int vfunc_02();
+};
+
+class Class_002751E0
+{
+public:
+    int sub_002751E0(int a1, int a2);
+    char m_pad00[0xC];
+    unsigned int m_Field0C; // +0x0C
+    int m_Field10; // +0x10
+};
+
+int Class_002751E0::sub_002751E0(int a1, int a2)
+{
+    int r_ebx, r_esi;
+
+    r_esi = 0;
+    if (m_Field0C > 0) {
+        r_ebx = a2;
+        do {
+            if (a1 == *(int*)(*(int*)(m_Field10 + (r_esi * 4)) + 8)) {
+                if (r_ebx == ((Object*)*(int*)(m_Field10 + (r_esi * 4)))->vfunc_02()) goto L_42;
+            }
+            r_esi += 1;
+        } while ((unsigned int)r_esi < (unsigned int)m_Field0C);
+    }
+    return 0;
+L_42:
+    return *(int*)(m_Field10 + (r_esi * 4));
+}
+
+// ============================================================================
 // [VERIFIED] sub_00275230 (0x00275230, 16 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -201986,6 +214686,49 @@ extern "C" void __cdecl sub_00278690(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002786C0 (0x002786C0, 41 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002786C0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002786C0 (0x002786C0, 41 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_002786C0
+{
+public:
+    int sub_002786C0(int a1);
+    char m_pad00[0xC];
+    unsigned int m_Field0C; // +0x0C
+    char m_pad10[0x10];
+    int m_Field20; // +0x20
+};
+
+int Class_002786C0::sub_002786C0(int a1)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_ecx = (int)this;
+    r_edx = m_Field0C;
+    r_eax = 0;
+    if ((unsigned int)r_edx > (unsigned int)0) {
+        r_ecx = m_Field20;
+        do {
+            if (*(int*)r_ecx == a1) goto L_24;
+            r_eax += 1;
+            r_ecx += 4;
+        } while ((unsigned int)r_eax < (unsigned int)r_edx);
+    }
+    r_eax = 65535;
+L_24:
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002786F0 (0x002786F0, 31 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -202132,6 +214875,89 @@ Class_00278B40* Class_00278B40::sub_00278B40()
     m_Field00 = (int)DAT_003D7768;
     m_Field14 = false;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00278C20 (0x00278C20, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00278C20
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00278C20 (0x00278C20, 55 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" char DAT_003D7758[];
+
+int __cdecl sub_00278C20(int a1, int a2, int a3)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a2;
+    if (a2) {
+        r_ecx = a3;
+        r_edx = r_eax;
+        r_eax = a1;
+        do {
+            if (r_eax) {
+                *(int*)r_eax = (int)DAT_003D7758;
+                *(int*)(r_eax + 4) = *(int*)(r_ecx + 4);
+                *(int*)(r_eax + 8) = *(int*)(r_ecx + 8);
+            }
+            r_eax += 12;
+            r_edx -= 1;
+        } while (r_edx);
+        return r_eax;
+    }
+    r_eax = a1;
+    return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00278C60 (0x00278C60, 79 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00278C60
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00278C60 (0x00278C60, 79 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+extern "C" char DAT_003D7758[];
+extern "C" char DAT_003D7760[];
+
+int __cdecl sub_00278C60(int a1, int a2, int a3)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a2;
+    if (a2) {
+        r_ecx = a3;
+        r_edx = r_eax;
+        r_eax = a1;
+        do {
+            if (r_eax) {
+                *(int*)r_eax = (int)DAT_003D7758;
+                *(int*)(r_eax + 4) = *(int*)(r_ecx + 4);
+                *(int*)(r_eax + 8) = *(int*)(r_ecx + 8);
+                *(int*)r_eax = (int)DAT_003D7760;
+                *(int*)(r_eax + 12) = *(int*)(r_ecx + 12);
+                *(int*)(r_eax + 16) = *(int*)(r_ecx + 16);
+                *(int*)(r_eax + 20) = *(int*)(r_ecx + 20);
+            }
+            r_eax += 24;
+            r_edx -= 1;
+        } while (r_edx);
+        return r_eax;
+    }
+    r_eax = a1;
+    return r_eax;
 }
 
 // ============================================================================
@@ -202572,6 +215398,39 @@ Class_0027D520* Class_0027D520::sub_0027D520()
 }
 
 // ============================================================================
+// [VERIFIED] sub_0027D590 = pure3d::Glyph::Glyph (0x0027D590, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0027D590
+// tool: Claude Haiku; readability pass by Gemini 4 Hydrogen (same bytes)
+
+struct Unk_0027D590 {
+    void sub_002A9270();
+    char pad_00[0x14];    /* off 0x0 */
+    volatile int unk14;   /* off 0x14 */
+    volatile int unk18;   /* off 0x18 */
+    volatile int unk1C;   /* off 0x1C */
+    volatile float unk20; /* off 0x20 */
+    volatile float unk24; /* off 0x24 */
+    volatile int unk28;   /* off 0x28 */
+    volatile int unk2C;   /* off 0x2C */
+};
+
+char *__fastcall sub_0027D590(char *self) {
+    Unk_0027D590 *obj = (Unk_0027D590 *)self;
+    obj->sub_002A9270();
+    obj->unk14 = 0;
+    obj->unk18 = 0;
+    obj->unk1C = 0;
+    obj->unk20 = 1.0f;
+    obj->unk24 = 1.0f;
+    obj->unk28 = 0;
+    obj->unk2C = 0;
+    return self;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0027E2A0 (0x0027E2A0, 27 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -202998,6 +215857,42 @@ void Class_00280A00::sub_00280A00(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00280B60 (0x00280B60, 46 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00280B60
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00280B60 (0x00280B60, 46 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_00280B60
+{
+public:
+    bool sub_00280B60(int a1);
+    char m_pad00[0x8C];
+    int m_Field8C; // +0x8C
+};
+
+bool Class_00280B60::sub_00280B60(int a1)
+{
+    int t1;
+
+    if (a1) {
+        t1 = m_Field8C;
+        if (m_Field8C >= 1) goto L_28;
+        *(int*)((int)this + (t1 * 4) + 144) = a1;
+        m_Field8C += 1;
+        return true;
+    }
+L_28:
+    return false;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00281C00 (0x00281C00, 89 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -203211,6 +216106,48 @@ void Class_00282750::sub_00282750(int a1, int a2, int a3)
         sub_0033A678 = t1;
         *(int*)(((int)sub_0033A6C8) + r_eax) = a3;
     }
+}
+
+// ============================================================================
+// [VERIFIED] sub_002829D0 (0x002829D0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002829D0
+// tool: Claude Haiku
+
+extern "C" char DAT_003D7F64[];
+
+class Ev
+{
+public:
+    virtual void v0();
+    virtual void v1();
+};
+
+class Obj
+{
+public:
+    void sub_002829D0();
+    void sub_0029A500();
+    volatile unsigned vp;
+    char p0[0xec];
+    Ev* slots[4];
+};
+
+void Obj::sub_002829D0()
+{
+    vp = (unsigned)DAT_003D7F64;
+    for (int i = 0; i < 4; i++)
+    {
+        Ev* p = slots[i];
+        if (p)
+        {
+            p->v1();
+            slots[i] = 0;
+        }
+    }
+    sub_0029A500();
 }
 
 // ============================================================================
@@ -204810,6 +217747,38 @@ void __cdecl sub_00284070(int a1, int a2, int a3, int a4, int a5)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00284910 (0x00284910, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00284910
+// tool: Claude Haiku
+
+struct V4284910 {
+    float x;
+    float y;
+    float z;
+    int w;
+};
+
+void __cdecl sub_00284600(void* self, int a, V4284910* p);
+
+class C284910 {
+public:
+    void sub_00284910(int a, V4284910* v);
+};
+
+void C284910::sub_00284910(int a, V4284910* v)
+{
+    V4284910 l;
+    l.x = -v->x;
+    l.y = -v->y;
+    l.z = -v->z;
+    l.w = v->w;
+    sub_00284600(this, a, &l);
+}
+
+// ============================================================================
 // [VERIFIED] sub_00284F30 (0x00284F30, 8 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -206015,6 +218984,32 @@ extern "C" int __cdecl sub_0028D090(int value, int value2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0028D110 (0x0028D110, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0028D110
+// tool: Claude Haiku
+
+extern "C" unsigned int DAT_004BC28C;
+extern "C" unsigned int DAT_004BC294;
+extern "C" unsigned int DAT_004BC298;
+extern "C" char DAT_003D863C[];
+extern "C" void __stdcall GlobalMemoryStatus(unsigned int* p);
+extern "C" void __cdecl sub_00250EB0(void);
+
+unsigned int* __cdecl sub_0028D110(void)
+{
+    unsigned int ms[8];
+    GlobalMemoryStatus(ms);
+    DAT_004BC298 = ms[3];
+    DAT_004BC28C = (unsigned int)DAT_003D863C;
+    sub_00250EB0();
+    DAT_004BC294 = (unsigned int)&DAT_004BC28C;
+    return &DAT_004BC28C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0028D390 (0x0028D390, 82 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -206192,6 +219187,50 @@ public:
 void Class_0028D590::sub_0028D590(int a1)
 {
     sub_0028D8C0(a1);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0028D780 (0x0028D780, 80 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0028D780
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Makes a new 4-byte array of the given size, or an empty one when the size is 0.
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+// This function keeps a frame pointer (push ebp; mov ebp, esp), so it is built with them on.
+#pragma optimize("y", off)
+
+extern "C" void* __cdecl OperatorNew(int);
+
+class Class_0028D780
+{
+public:
+    bool sub_0028D780(int a1);
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+};
+
+bool Class_0028D780::sub_0028D780(int a1)
+{
+    int t1;
+
+    if (a1) {
+        t1 = (int)OperatorNew(a1 * 4);
+        m_Field00 = t1;
+        if (!t1) goto L_3A;
+        m_Field08 = t1 + (a1 * 4);
+        m_Field04 = t1;
+        return true;
+    }
+    m_Field00 = 0;
+L_3A:
+    m_Field04 = 0;
+    m_Field08 = 0;
+    return false;
 }
 
 // ============================================================================
@@ -206428,6 +219467,60 @@ void __stdcall sub_0028E530(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0028E550 (0x0028E550, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0028E550
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0028E550 (0x0028E550, 35 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_0028E550
+{
+public:
+    int sub_0028E550(int a1);
+    char m_pad00[0x1C];
+    int m_Field1C; // +0x1C
+    int m_Field20; // +0x20
+};
+
+int Class_0028E550::sub_0028E550(int a1)
+{
+    if (a1 != -1) {
+        return m_Field20 + (((unsigned int)*(int*)(m_Field1C + (a1 * 4))) >> 1) * 2;
+    }
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0028EA70 (0x0028EA70, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0028EA70
+// tool: Claude Haiku
+
+extern "C" char DAT_0039E22C[];
+extern "C" char DAT_0039F08C[];
+extern "C" char DAT_003D8918[];
+extern "C" char DAT_003D8924[];
+extern "C" int DAT_0045894C;
+
+void __fastcall sub_0028EA70(int* self)
+{
+    volatile int* v = (volatile int*)self;
+    v[0] = (int)DAT_003D8924;
+    v[1] = (int)DAT_003D8918;
+    *(volatile int*)&DAT_0045894C = v[2];
+    v[1] = (int)DAT_0039F08C;
+    v[0] = (int)DAT_0039E22C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0028ED00 (0x0028ED00, 44 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -206551,6 +219644,38 @@ extern "C" int __fastcall sub_0028F7A0(char* value, int unused)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0028FDA0 (0x0028FDA0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0028FDA0
+// tool: Claude Haiku
+
+extern "C" char DAT_0039E22C[];
+extern "C" char DAT_0039F08C[];
+extern "C" char DAT_003D8968[];
+extern "C" char DAT_003D8974[];
+extern "C" int DAT_0045894C;
+
+class Class_0028FDA0
+{
+public:
+    void sub_0028FDA0();
+    volatile int m_Field00; // +0x00
+    volatile int m_Field04; // +0x04
+    volatile int m_Field08; // +0x08
+};
+
+void Class_0028FDA0::sub_0028FDA0()
+{
+    m_Field00 = (int)DAT_003D8974;
+    m_Field04 = (int)DAT_003D8968;
+    DAT_0045894C = m_Field08;
+    m_Field04 = (int)DAT_0039F08C;
+    m_Field00 = (int)DAT_0039E22C;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00291300 (0x00291300, 246 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -206665,6 +219790,62 @@ L_64:
     }
 L_AF:
     return true;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00291B30 (0x00291B30, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00291B30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_00291B30 (0x00291B30, 42 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    virtual void vfunc_18();
+    virtual void vfunc_19();
+    virtual void vfunc_20();
+    virtual void vfunc_21();
+    virtual void vfunc_22();
+    virtual void vfunc_23();
+};
+
+extern "C" void __cdecl sub_00291A00(int, int, int, int);
+
+void __cdecl sub_00291B30(int a1, int a2, int a3, int a4)
+{
+    int t2;
+
+    sub_00291A00(a1, a2, a3, a4);
+    t2 = *(int*)a1;
+    if (*(int*)a1) {
+        ((Object*)t2)->vfunc_23();
+        return;
+    }
 }
 
 // ============================================================================
@@ -207107,6 +220288,39 @@ Class_002924F0* Class_002924F0::sub_002924F0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00292810 (0x00292810, 28 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00292810
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00292810 (0x00292810, 28 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_00292810
+{
+public:
+    int sub_00292810(int a1, bool a2);
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+    char m_pad14[0x8];
+    int m_Field1C; // +0x1C
+};
+
+int Class_00292810::sub_00292810(int a1, bool a2)
+{
+    if (a1 < m_Field1C) {
+        if (a1 < 0) goto L_18;
+        *(bool*)(a1 + m_Field10) = a2;
+    }
+L_18:
+    return a1;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00292830 (0x00292830, 32 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -207131,6 +220345,44 @@ extern "C" int __fastcall sub_00292830(char* value, int unused)
         } while (result < value3);
     }
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00292850 (0x00292850, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00292850
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00292850 (0x00292850, 39 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_00292850
+{
+public:
+    int sub_00292850();
+    char m_pad00[0x14];
+    int m_Field14; // +0x14
+    int m_Field18; // +0x18
+    int m_Field1C; // +0x1C
+};
+
+int Class_00292850::sub_00292850()
+{
+    int r_eax, t1;
+
+    r_eax = 0;
+    if (m_Field1C > 0) {
+        do {
+            *(bool*)(r_eax + m_Field14) = false;
+            *(bool*)(r_eax + m_Field18) = false;
+            t1 = m_Field1C;
+            r_eax += 1;
+        } while (r_eax < t1);
+    }
+    return r_eax;
 }
 
 // ============================================================================
@@ -207804,6 +221056,25 @@ void Class_00299400::sub_00299400()
     m_Field114 = 0x3F800000;
     m_Field120 = 0x3F800000;
     sub_002990E0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00299510 (0x00299510, 25 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00299510
+// tool: Claude Haiku
+
+extern "C" unsigned int __fastcall sub_00299510(int a1, unsigned int a2)
+{
+    unsigned int count = 0;
+    for (int i = 0; i < 32; i++) {
+        if (a2 & (1u << i)) {
+            count++;
+        }
+    }
+    return count;
 }
 
 // ============================================================================
@@ -208481,6 +221752,36 @@ public:
 void Class_0029BA60::sub_0029BA60()
 {
     m_Field00 = (int)DAT_003D9780;
+}
+
+// ============================================================================
+// [VERIFIED] sub_0029BA70 (0x0029BA70, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0029BA70
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Hashes a string by folding each character into the top four bits, a classic 16-bit hash.
+// sub_0029BA70 (0x0029BA70, 53 bytes)
+// The 2003 engine's pure3d library calls this for shader names.
+
+#pragma optimize("y", off)
+
+unsigned int __cdecl sub_0029BA70(const char *text)
+{
+    unsigned int hash = 0;
+    while (*text)
+    {
+        hash = (hash << 4) + *text++;
+        unsigned int high = hash & 0xF0000000;
+        if (high)
+        {
+            hash ^= high >> 24;
+            hash ^= high;
+        }
+    }
+    return hash;
 }
 
 // ============================================================================
@@ -209547,6 +222848,41 @@ extern "C" void __cdecl sub_0029F560(int value)
     DAT_004BDC7C = value;
 }
 #pragma optimize("", on)
+
+// ============================================================================
+// [VERIFIED] sub_0029F6D0 (0x0029F6D0, 32 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0029F6D0
+// tool: Claude Haiku
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+};
+
+extern "C" char DAT_003D9D5C[];
+extern "C" void __fastcall sub_0029A500(void* p);
+
+class Class_0029F6D0
+{
+public:
+    void sub_0029F6D0();
+    int m_Field00; // +0x00
+    char m_pad04[0x7C];
+    Object* m_Field80; // +0x80
+};
+
+void Class_0029F6D0::sub_0029F6D0()
+{
+    m_Field00 = (int)DAT_003D9D5C;
+    if (m_Field80) {
+        m_Field80->vfunc_01();
+    }
+    sub_0029A500(this);
+}
 
 // ============================================================================
 // [VERIFIED] sub_0029F770 (0x0029F770, 21 B)
@@ -211471,6 +224807,43 @@ void Class_002A6E40::sub_002A6E40(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002A6FA0 (0x002A6FA0, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002A6FA0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Copies a number of 16-bit characters from one text to another, or returns the destination when there is nothing to copy.
+// sub_002A6FA0 (0x002A6FA0, 43 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+// This function keeps a frame pointer (push ebp; mov ebp, esp), so it is built with them on.
+#pragma optimize("y", off)
+
+int __cdecl sub_002A6FA0(int a1, int a2, int a3)
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_eax = a2;
+    if (a2) {
+        r_edx = a3;
+        r_ecx = r_eax;
+        r_eax = a1;
+        do {
+            if (r_eax) {
+                *(unsigned short*)r_eax = *(unsigned short*)r_edx;
+            }
+            r_eax += 2;
+            r_ecx -= 1;
+        } while (r_ecx);
+        return r_eax;
+    }
+    r_eax = a1;
+    return r_eax;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002A7030 (0x002A7030, 35 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -211737,6 +225110,28 @@ Class_002A9270* Class_002A9270::sub_002A9270()
     m_Field10 = 0;
     m_Field12 = 0;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002A92E0 (0x002A92E0, 36 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002A92E0
+// tool: Claude Haiku
+
+int __cdecl sub_002A92E0(const char* s, int* out)
+{
+    int n = 0;
+    if (*s) {
+        do {
+            n++;
+        } while (s[n]);
+    }
+    if (out) {
+        *out = n;
+    }
+    return n;
 }
 
 // ============================================================================
@@ -214269,6 +227664,54 @@ extern "C" char* __cdecl strcpy(char* dst, const char* src);
 void __cdecl sub_002AC1E0(char* buffer)
 {
     strcpy(buffer, "D:");
+}
+
+// ============================================================================
+// [VERIFIED] sub_002AC350 (0x002AC350, 61 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002AC350
+// tool: Claude Haiku
+
+extern "C" char DAT_0039E22C[];
+extern "C" char DAT_0039F08C[];
+extern "C" char DAT_003DAC24[];
+extern "C" char DAT_003DAC34[];
+extern "C" char DAT_003DAC44[];
+extern "C" char DAT_003DAC4C[];
+extern "C" int DAT_0045894C;
+
+class Sub002AC350
+{
+public:
+    void sub_002ACC30();
+};
+
+class Class_002AC350
+{
+public:
+    int sub_002AC350();
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+    int m_Field08; // +0x08
+    int m_Field0C; // +0x0C
+    char m_pad10[0x4];
+    int m_Field14; // +0x14
+};
+
+int Class_002AC350::sub_002AC350()
+{
+    m_Field00 = (int)DAT_003DAC4C;
+    m_Field04 = (int)DAT_003DAC44;
+    m_Field0C = (int)DAT_003DAC34;
+    ((Sub002AC350*)((char*)this + 0x14))->sub_002ACC30();
+    *(volatile int*)&m_Field0C = (int)DAT_003DAC24;
+    int t2 = *(volatile int*)&m_Field08;
+    DAT_0045894C = t2;
+    m_Field04 = (int)DAT_0039F08C;
+    m_Field00 = (int)DAT_0039E22C;
+    return t2;
 }
 
 // ============================================================================
@@ -216932,6 +230375,37 @@ void Class_002ACD60::sub_002ACD60()
 }
 
 // ============================================================================
+// [VERIFIED] sub_002ACD80 (0x002ACD80, 64 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002ACD80
+// tool: Claude Haiku
+
+extern "C" int sub_00291560(int);
+extern "C" int sub_00250E80(int);
+extern "C" int sub_002444A0(int, int, int);
+
+struct Self {
+    char pad[0x30];
+    int f30;
+    int f34;
+    int f38;
+    int f3c;
+};
+
+extern "C" void __fastcall sub_002ACD80(Self* self, int junk, int a1, int a2, int a3) {
+    if (self->f38 == 0) {
+        self->f3c = a1;
+        int x = sub_00291560(a3);
+        int y = sub_00250E80(x);
+        self->f34 = y;
+        self->f30 = sub_002444A0(self->f3c, y, a2);
+    }
+    self->f38++;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002AD160 (0x002AD160, 54 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -218929,6 +232403,27 @@ int __cdecl sub_002BDD00(int a1)
 // tool: Claude Fable 5.2 (the public libpng 1.2.8 source, unchanged; SPEC-014 section 5)
 // libpng 1.2.8, Copyright (c) 1998-2004 Glenn Randers-Pehrson and others. The file is the published one.
 #include "libpng-1.2.8/pngrio.c"
+
+// ============================================================================
+// [VERIFIED] sub_002BE1A0 (0x002BE1A0, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002BE1A0
+// tool: Claude Haiku
+
+extern "C" char DAT_003DB3D0[];
+
+int __cdecl sub_002FE32F(int a, int b, int c, int d);
+void __cdecl png_error(char* p, char* msg);
+
+void __cdecl sub_002BE1A0(char* a1, int a2, int a3)
+{
+    int r = sub_002FE32F(a2, 1, a3, *(int*)(a1 + 0x54));
+    if (r != a3) {
+        png_error(a1, DAT_003DB3D0);
+    }
+}
 
 // ============================================================================
 // [VERIFIED] sub_002BE1E0 = png_set_read_fn (0x002BE1E0, 83 B)
@@ -227573,6 +241068,23 @@ void __cdecl sub_002CF8A0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002CF920 (0x002CF920, 22 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002CF920
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_002444A0(int, int, int);
+
+void __cdecl sub_002CF920(int a1, int* a2)
+{
+    int x = *(volatile int*)a2;
+    int y = *(int*)((char*)a2 + 4);
+    sub_002444A0(0, x, y);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002CF940 (0x002CF940, 16 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -227728,6 +241240,49 @@ extern "C" bool __cdecl sub_002CFAA0(int value, int obj)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002CFAF0 (0x002CFAF0, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002CFAF0
+// tool: Claude Haiku
+
+extern "C" char DAT_003DFD8C[];
+
+class Sub
+{
+public:
+    void sub_002D4B70();
+};
+
+class Obj
+{
+public:
+    Obj* sub_002CFAF0(int a);
+    void sub_002CF800(int a);
+    volatile unsigned vp;
+    char p0[0x38];
+    unsigned m3c;
+    unsigned m40;
+    char p1[0x14];
+    unsigned m58;
+    unsigned m5c;
+};
+
+Obj* Obj::sub_002CFAF0(int a)
+{
+    sub_002CF800(a);
+    vp = (unsigned)DAT_003DFD8C;
+    ((Sub*)((char*)this + 0x28))->sub_002D4B70();
+    m3c = 0;
+    m40 = 0;
+    ((Sub*)((char*)this + 0x44))->sub_002D4B70();
+    m58 = 0;
+    m5c = 0;
+    return this;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002CFB40 (0x002CFB40, 8 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -227749,6 +241304,33 @@ public:
 void Class_002CFB40::sub_002CFB40()
 {
     ((Object*)(int)this + 68)->sub_002D45A0();
+}
+
+// ============================================================================
+// [VERIFIED] sub_002CFB50 (0x002CFB50, 16 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002CFB50
+// tool: Claude Haiku
+
+// sub_002CFB50 (0x002CFB50, 16 bytes)
+class Class_002D45C0
+{
+public:
+    void sub_002D45C0(int a1);
+};
+
+class Class_002CFB50
+{
+public:
+    void sub_002CFB50(int a1);
+};
+
+void Class_002CFB50::sub_002CFB50(int a1)
+{
+    a1 = *(volatile int*)&a1;
+    ((Class_002D45C0*)((char*)this + 0x44))->sub_002D45C0(a1);
 }
 
 // ============================================================================
@@ -229510,6 +243092,70 @@ void* __cdecl sub_002D2C30(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002D2C40 (0x002D2C40, 91 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D2C40
+// tool: Claude Haiku
+
+struct DS {
+    char pad[0x44];
+    void* f44;
+    char pad2[0xbc - 0x48];
+    int fbc;
+};
+
+extern "C" DS* DAT_004C0218;
+extern "C" char DAT_004C021C[];
+
+extern "C" void sub_002A9290(void);
+extern "C" void __fastcall sub_002CE4D0(void*);
+extern "C" void sub_002CF980(int*, DS*);
+extern "C" int __stdcall IDirectSound_Release(void*);
+
+extern "C" void sub_002D2C40(void) {
+    sub_002A9290();
+    IDirectSound_Release(DAT_004C0218->f44);
+    int esi0 = DAT_004C0218->fbc;
+    sub_002CE4D0(DAT_004C021C);
+    int arr[2];
+    arr[0] = esi0;
+    arr[1] = 4;
+    sub_002CF980(arr, DAT_004C0218);
+    DAT_004C0218 = 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002D2CA0 (0x002D2CA0, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D2CA0
+// tool: Claude Haiku
+
+extern "C" int DAT_004C0218;
+extern "C" void* __stdcall RtlAllocateHeap(void* h, unsigned f, unsigned n);
+extern "C" unsigned __stdcall RtlSizeHeap(void* h, unsigned f, void* p);
+
+struct G2D2CA0 {
+    char m_pad[0x38];
+    void* m_38;
+    unsigned m_3c;
+    unsigned m_40;
+};
+
+void* __cdecl sub_002D2CA0(unsigned n)
+{
+    void* p = RtlAllocateHeap(((G2D2CA0*)DAT_004C0218)->m_38, 0, n);
+    if (p != 0) {
+        unsigned s = RtlSizeHeap(((G2D2CA0*)DAT_004C0218)->m_38, 0, p);
+        ((G2D2CA0*)DAT_004C0218)->m_40 += s;
+    }
+    return p;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002D2CE0 (0x002D2CE0, 55 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // What it does: Frees a memory block from a global heap and subtracts its size from that heap's count of bytes in use.
@@ -229662,6 +243308,48 @@ int Class_002D3470::sub_002D3470()
             r_ecx = *(int*)r_ecx;
             r_eax += 1;
         } while (r_ecx);
+    }
+    return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002D3480 (0x002D3480, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D3480
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_0029C040 (Proto 0x0029C040), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002D3480 (Proto 0x002D3480, 35 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_002D3480
+{
+public:
+    int sub_002D3480(int a1);
+    int m_Field00; // +0x00
+};
+
+int Class_002D3480::sub_002D3480(int a1)
+{
+    int r_eax, r_ecx;
+
+    r_ecx = (int)this;
+    r_eax = m_Field00;
+    r_ecx = 0;
+    if ((unsigned int)a1 > (unsigned int)0) {
+        do {
+            if (r_eax) {
+                r_eax = *(int*)r_eax;
+                r_ecx += 1;
+            } else {
+                r_eax = 0;
+                return r_eax;
+            }
+        } while ((unsigned int)r_ecx < (unsigned int)a1);
     }
     return r_eax;
 }
@@ -229979,6 +243667,25 @@ int __cdecl sub_002D37F0(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002D3890 (0x002D3890, 20 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D3890
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_002D3890 (0x002D3890, 20 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+int __cdecl sub_002D3890(int a1)
+{
+    return *(unsigned char*)(a1 + 185) >= *(unsigned char*)(a1 + 186);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002D38B0 (0x002D38B0, 12 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -230045,6 +243752,31 @@ extern "C" int __fastcall sub_002D3910(char* value, int unused, int value2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002D4540 (0x002D4540, 60 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D4540
+// tool: Claude Haiku
+
+#include <math.h>
+
+extern "C" float DAT_003DFF40;
+extern "C" double DAT_003E01F0;
+extern "C" float DAT_004C0230[];
+
+void __cdecl sub_002D4540()
+{
+    int i = 0;
+    unsigned int k = 0;
+    do {
+        DAT_004C0230[k] = (float)pow((double)((float)i * DAT_003DFF40), DAT_003E01F0);
+        k++;
+        i = k;
+    } while (k < 0x80);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002D4580 (0x002D4580, 21 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -230073,6 +243805,47 @@ void* Class_002D4580::sub_002D4580()
     m_Field10 = 0;
     m_Field00 = (int)(&m_Field04);
     return &m_Field04;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002D45A0 (0x002D45A0, 27 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D45A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_0029F700 (Proto 0x0029F700), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002D45A0 (Proto 0x002D45A0, 27 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_002D45A0
+{
+public:
+    int sub_002D45A0();
+    int m_Field00; // +0x00
+    int m_Field04; // +0x04
+};
+
+int Class_002D45A0::sub_002D45A0()
+{
+    int r_eax, r_edx, t1;
+
+    r_eax = m_Field00;
+    r_edx = (int)(&m_Field04);
+    if (r_eax == r_edx) {
+        r_eax = 0;
+        return r_eax;
+    }
+    do {
+        t1 = *(int*)r_eax;
+        if (*(int*)r_eax == r_edx) goto L_1A;
+        r_eax = t1;
+    } while (*(int*)r_eax != r_edx);
+L_1A:
+    return r_eax;
 }
 
 // ============================================================================
@@ -230464,6 +244237,32 @@ int __cdecl sub_002D57B0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002D57C0 (0x002D57C0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D57C0
+// tool: Claude Haiku
+
+void __cdecl sub_002D57C0(unsigned int* a1, unsigned int* a2)
+{
+    unsigned int v = *a1;
+    *a2 = v;
+    unsigned int t = *a1 & 0xf;
+    switch (t) {
+    case 4:
+    case 7:
+        *a2 &= 0xfffffff0;
+        break;
+    case 6:
+        *a2 = (*a2 & 0xfd5889f0) | 0x1588800;
+        break;
+    default:
+        break;
+    }
+}
+
+// ============================================================================
 // [VERIFIED] sub_002D5800 (0x002D5800, 51 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -230678,6 +244477,22 @@ extern "C" bool __cdecl sub_002D6250(int obj, int obj2)
         return (bool)true;
     }
     return (bool)false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002D6300 (0x002D6300, 19 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D6300
+// tool: Claude Haiku
+
+extern "C" int __stdcall sub_002D02C0(int* p, int n);
+
+int __cdecl sub_002D6300(int a1, int a2)
+{
+    *(volatile int*)a1;
+    return sub_002D02C0(&a2, 2);
 }
 
 // ============================================================================
@@ -231103,6 +244918,53 @@ void Class_002D72C0::sub_002D72C0(int a1)
     if (m_Field34) {
         ((Object*)*(int*)(a1 + 32))->sub_002D0610();
     }
+}
+
+// ============================================================================
+// [VERIFIED] sub_002D7300 (0x002D7300, 52 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002D7300
+// tool: Claude Haiku
+
+extern "C" char DAT_003E0460[];
+
+class Base_002CF800
+{
+public:
+    void sub_002CF800(int a1);
+};
+
+class Obj_002D4B70
+{
+public:
+    void sub_002D4B70();
+};
+
+class Class_002D7300
+{
+public:
+    Class_002D7300* sub_002D7300(int a1);
+    volatile int m_Field00;
+    char m_pad04[0x24];
+    volatile int m_Field28;
+    volatile int m_Field2C;
+    int m_Field30;
+    int m_Field34;
+    char m_Field38[4];
+};
+
+Class_002D7300* Class_002D7300::sub_002D7300(int a1)
+{
+    ((Base_002CF800*)this)->sub_002CF800(a1);
+    m_Field00 = (int)DAT_003E0460;
+    m_Field28 = 0;
+    m_Field2C = 0;
+    m_Field30 = 1000;
+    m_Field34 = 1000;
+    ((Obj_002D4B70*)m_Field38)->sub_002D4B70();
+    return this;
 }
 
 // ============================================================================
@@ -232039,6 +245901,66 @@ void __cdecl sub_002DAB90(void)
     }
     second.sub_002CE560();
     first.sub_002CE560();
+}
+
+// ============================================================================
+// [VERIFIED] sub_002DB0E0 (0x002DB0E0, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002DB0E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_002A0F90 (Proto 0x002A0F90), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002DB0E0 (Proto 0x002DB0E0, 53 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool __cdecl sub_002D62A0(int, bool);
+
+bool __cdecl sub_002DB0E0(int a1, int a2)
+{
+    int r_esi;
+
+    r_esi = 0;
+L_10:
+    if (sub_002D62A0(a1, *(bool*)(r_esi + a2))) {
+        r_esi += 1;
+        if ((unsigned int)r_esi < (unsigned int)16) goto L_10;
+        return true;
+    }
+    return false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002DB120 (0x002DB120, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002DB120
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_002A2600 (Proto 0x002A2600), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002DB120 (Proto 0x002DB120, 51 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" bool __cdecl sub_002D62C0(int, int);
+
+bool __cdecl sub_002DB120(int a1, int a2)
+{
+    int r_esi;
+
+    r_esi = 0;
+    do {
+        if (!sub_002D62C0(a1, r_esi + a2)) goto L_2D;
+        r_esi += 1;
+    } while ((unsigned int)r_esi < (unsigned int)16);
+    return true;
+L_2D:
+    return false;
 }
 
 // ============================================================================
@@ -233073,6 +246995,31 @@ extern "C" int __cdecl sub_002E0490(int a4)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E0610 (0x002E0610, 29 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E0610
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_002E0610 (0x002E0610, 29 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" void __cdecl sub_002E05C0(...);
+
+void __cdecl sub_002E0610(int a1)
+{
+    *(int*)(a1 + 20) = 0;
+    *(int*)(a1 + 24) = 0;
+    *(bool*)(a1 + 16) = false;
+    *(int*)(a1 + 28) = 0;
+    *(int*)(a1 + 32) = 0;
+    *(int*)(a1 + 36) = 0;
+    sub_002E05C0();
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E0750 (0x002E0750, 5 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -233158,6 +247105,29 @@ Class_002E0DD0* Class_002E0DD0::sub_002E0DD0()
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E0DE0 (0x002E0DE0, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E0DE0
+// tool: GLM
+
+extern "C" int sub_002D6360(int, int, int);
+
+extern "C" int sub_002E0DE0(int a1, void* a2) {
+    int* p = (int*)a2;
+    int x, y;
+    if (p) {
+        x = p[6];
+        y = p[7];
+    } else {
+        x = 0;
+        y = 0;
+    }
+    return sub_002D6360(a1, x, y);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E0FA0 (0x002E0FA0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // What it does: Passes this object to sub_002D4B90 on the global object DAT_004C0518.
@@ -233211,6 +247181,33 @@ extern "C" bool __cdecl sub_002E1030(int value, int obj)
         return (bool)true;
     }
     return (bool)false;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002E1160 (0x002E1160, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E1160
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Skips the spaces at the start of a text buffer, moving its start past them.
+// sub_002E1160 (0x002E1160, 47 bytes)
+
+struct Text_002E1160
+{
+    char m_pad00[0x2008];
+    unsigned int m_Begin; // +0x2008
+    unsigned int m_End;   // +0x200C
+};
+
+// Advances the start past any leading space characters.
+void __cdecl sub_002E1160(Text_002E1160 *text)
+{
+    while (text->m_Begin < text->m_End && *(char *)text->m_Begin == ' ')
+    {
+        text->m_Begin++;
+    }
 }
 
 // ============================================================================
@@ -233503,6 +247500,36 @@ L_25:
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E2150 (0x002E2150, 37 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E2150
+// tool: Claude Haiku
+
+class Inner_002D3400
+{
+public:
+    int sub_002D3400(int a1);
+};
+
+class Class_002E2150
+{
+public:
+    int sub_002E2150(int a1);
+};
+
+int Class_002E2150::sub_002E2150(int a1)
+{
+    if (a1) {
+        a1 += 4;
+    } else {
+        a1 = 0;
+    }
+    return ((Inner_002D3400*)((char*)this + 0x24))->sub_002D3400(a1);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E2180 (0x002E2180, 42 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -233590,6 +247617,33 @@ public:
 void Class_002E2870::sub_002E2870()
 {
     sub_002E2840();
+}
+
+// ============================================================================
+// [VERIFIED] sub_002E2880 (0x002E2880, 53 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E2880
+// tool: Claude Haiku
+
+extern "C" float DAT_0039F35C;
+extern "C" char DAT_0002EDEF[];
+
+extern "C" int __cdecl sub_002E2880(float a1, int a2)
+{
+    float t1 = (float)a2;
+    if (a2 < 0) {
+        t1 += DAT_0039F35C;
+    }
+    int r = (int)(t1 * a1);
+    if ((unsigned int)r < 188u) {
+        return 188;
+    }
+    if ((unsigned int)r > (unsigned int)DAT_0002EDEF) {
+        return (int)DAT_0002EDEF;
+    }
+    return r;
 }
 
 // ============================================================================
@@ -233742,6 +247796,27 @@ void __stdcall sub_002E2980(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E2BE0 (0x002E2BE0, 33 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E2BE0
+// tool: Claude Haiku
+
+extern "C" char DAT_002E2960[];
+extern "C" char DAT_002E2980[];
+extern "C" int DAT_004C0534;
+extern "C" void __cdecl sub_002E40C0(int);
+extern "C" void __stdcall sub_0030ABB0(int, int);
+
+void __cdecl sub_002E2BE0(int a1)
+{
+    sub_0030ABB0((int)DAT_002E2960, (int)DAT_002E2980);
+    DAT_004C0534 = a1;
+    sub_002E40C0(a1);
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E2C10 (0x002E2C10, 5 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -233846,6 +247921,28 @@ int Class_002E3020::sub_002E3020()
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E3850 (0x002E3850, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E3850
+// tool: Claude Haiku
+
+extern "C" int DAT_0045894C;
+extern "C" int __cdecl AllocateFromHeap(int, int);
+int __fastcall sub_002E3490(int a);
+
+int __cdecl sub_002E3850(int a1)
+{
+    DAT_0045894C = a1;
+    int t1 = AllocateFromHeap(a1, 0x4C);
+    if (t1 != 0) {
+        return sub_002E3490(t1);
+    }
+    return 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E3880 (0x002E3880, 27 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -233940,6 +248037,79 @@ void Class_002E3E70::sub_002E3E70(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002E3EE0 (0x002E3EE0, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E3EE0
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_002511A0(void);
+
+class Vobj_002E3EE0
+{
+public:
+    virtual void v0();
+    virtual void v1();
+};
+
+class Obj_002E3EE0
+{
+public:
+    char m_pad00[0x20];
+    volatile int m_Field20;
+    char m_pad24[0x4C - 0x24];
+    Vobj_002E3EE0* volatile m_Field4C;
+    char m_pad50[0x80 - 0x50];
+    volatile unsigned char m_Field80;
+};
+
+void __stdcall sub_002E3EE0(Obj_002E3EE0* p)
+{
+    p->m_Field80 = 1;
+    while (p->m_Field20) {
+        sub_002511A0();
+    }
+    p->m_Field80 = 0;
+    Vobj_002E3EE0* o = p->m_Field4C;
+    o->v1();
+    p->m_Field4C = 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002E40C0 (0x002E40C0, 77 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E40C0
+// tool: Claude Haiku
+
+extern "C" int DAT_0045894C;
+extern "C" int DAT_004C053C;
+extern "C" char DAT_0039F094[];
+extern "C" char DAT_003DACF4[];
+extern "C" char DAT_003E1874[];
+extern "C" char DAT_003E185C[];
+extern "C" void* __cdecl AllocateFromHeap(int, int);
+
+void __cdecl sub_002E40C0(int a1)
+{
+    DAT_0045894C = a1;
+    int* p = (int*)AllocateFromHeap(a1, 0x10);
+    if (p != 0) {
+        *(volatile int*)p = (int)DAT_0039F094;
+        *(volatile int*)(p + 1) = DAT_0045894C;
+        *(volatile int*)(p + 2) = (int)DAT_003DACF4;
+        *(volatile int*)p = (int)DAT_003E1874;
+        *(volatile int*)(p + 2) = (int)DAT_003E185C;
+        *(volatile int*)(p + 3) = 0;
+        DAT_004C053C = (int)p;
+        return;
+    }
+    DAT_004C053C = 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002E4320 (0x002E4320, 88 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -234011,6 +248181,34 @@ extern "C" int __fastcall sub_002E4380(char* value, int unused, int value2)
     }
     result = 65535;
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002E4430 (0x002E4430, 43 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002E4430
+// tool: Claude Haiku
+
+extern "C" char DAT_004C0610[];
+
+struct CtrE44
+{
+    void sub_000A6B20();
+};
+
+struct MgrE44
+{
+    void sub_002F04D0(int a, int b, int c);
+};
+
+void __fastcall sub_002E4430(char* self, int unused, int a1)
+{
+    int local[4];
+    ((CtrE44*)&local[0])->sub_000A6B20();
+    ((MgrE44*)DAT_004C0610)->sub_002F04D0((int)self, a1, (int)&local[0]);
+    (void)local[3];
 }
 
 // ============================================================================
@@ -235047,6 +249245,77 @@ void Class_002E9E90::sub_002E9E90(int a1)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002EA230 (0x002EA230, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EA230
+// tool: Claude Haiku
+
+struct Pool2EA230
+{
+    char m_pad00[0x16];
+    unsigned short m_Field16;
+    char m_pad18[0x2C];
+    unsigned char* m_Field44;
+};
+
+class Class_002EA230
+{
+public:
+    unsigned char sub_002EA230(unsigned short index);
+    char m_pad00[0x1C];
+    Pool2EA230* m_Field1C;
+};
+
+unsigned char Class_002EA230::sub_002EA230(unsigned short index)
+{
+    Pool2EA230* pool = m_Field1C;
+    unsigned char* bytes = pool->m_Field44;
+    if (bytes != 0 && index < pool->m_Field16) {
+        return bytes[index];
+    }
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002EA260 (0x002EA260, 50 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EA260
+// tool: Claude Haiku
+
+struct Obj_002EA260 {
+    char m_pad00[0x16];
+    unsigned short m_Field16;
+    char m_pad18[0x28];
+    unsigned char* m_Field40;
+};
+
+struct Class_002EA260 {
+    char m_pad00[0x1C];
+    Obj_002EA260* m_Field1C;
+    bool sub_002EA260(unsigned short a1);
+};
+
+bool Class_002EA260::sub_002EA260(unsigned short a1) {
+    Obj_002EA260* p = m_Field1C;
+    unsigned char* t = p->m_Field40;
+    if (t == 0) {
+        return false;
+    }
+    if (a1 >= p->m_Field16) {
+        return true;
+    }
+    unsigned char v = t[a1];
+    if (v >= 0xff) {
+        return true;
+    }
+    return ((v >> 5) & 1) != 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002EA3D0 (0x002EA3D0, 97 B)
 // By: NoahBPeterson | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -235136,6 +249405,45 @@ void Class_002EA440::sub_002EA440()
         ((Object*)t1)->vfunc_01();
         m_Field1C = 0;
     }
+}
+
+// ============================================================================
+// [VERIFIED] sub_002EA460 (0x002EA460, 70 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EA460
+// tool: Claude Haiku
+
+class S2EA460 { public: void sub_0005DD70(void* a, void* b); };
+
+class C2EA460 {
+public:
+  char m_00[4];
+  int m_04;
+  int m_08;
+  int m_0c;
+  int m_10;
+  int m_14;
+  int m_18;
+  char* m_1c;
+  char m_20[0xa0 - 0x20];
+  unsigned char m_a0;
+  void sub_002EA460();
+};
+
+void C2EA460::sub_002EA460() {
+  if (m_a0 != 0) {
+    ((S2EA460*)&m_04)->sub_0005DD70((char*)this + 0x20, m_1c + 0x1c);
+  } else {
+    int* src = (int*)(m_1c + 0x1c);
+    m_04 = src[0];
+    m_08 = src[1];
+    m_0c = src[2];
+    m_10 = src[3];
+    m_14 = src[4];
+    m_18 = src[5];
+  }
 }
 
 // ============================================================================
@@ -235419,6 +249727,24 @@ void Class_002EB100::sub_002EB100(int a1, int a2)
 }
 
 // ============================================================================
+// [VERIFIED] sub_002EB120 (0x002EB120, 26 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EB120
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_002EB120(int a1, int a2)
+{
+    unsigned int a = *(unsigned int*)a1;
+    unsigned int c = *(unsigned int*)(a2 + 16);
+    if (c > a) {
+        return -1;
+    }
+    return c < a;
+}
+
+// ============================================================================
 // [VERIFIED] sub_002EB140 (0x002EB140, 20 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /Zp4
 // ============================================================================
@@ -235545,6 +249871,34 @@ Class_002ECD30* Class_002ECD30::sub_002ECD30()
     m_Field14 = 0x3E99999A;
     m_Field18 = 1024;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002ECDF0 (0x002ECDF0, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002ECDF0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_002B8860 (Proto 0x002B8860), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_002ECDF0 (Proto 0x002ECDF0, 66 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_004C0660;
+extern "C" void __cdecl sub_002EEAE0(int, bool);
+extern "C" void __cdecl sub_002EFFF0(int, int, int, int, int);
+extern "C" void __cdecl sub_002F64D0(void);
+extern "C" void* __cdecl OperatorNew(int);
+
+void __cdecl sub_002ECDF0(int a1)
+{
+    sub_002EEAE0(*(int*)a1, *(bool*)(a1 + 4));
+    sub_002EFFF0(*(int*)(a1 + 8), *(int*)(a1 + 12), *(int*)(a1 + 16), *(int*)(a1 + 20), *(int*)(a1 + 24));
+    sub_002F64D0();
+    DAT_004C0660 = (int)OperatorNew(1);
 }
 
 // ============================================================================
@@ -236038,6 +250392,39 @@ extern "C" int __fastcall sub_002EE850(char* value, int unused, int value2, int 
     *(int*)((char*)result + 0x1c) = 1035489772;
     *(int*)((char*)(int)value + 0x28) += 1;
     return result;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002EEAE0 (0x002EEAE0, 51 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EEAE0
+// tool: Claude Haiku
+
+extern "C" void* __cdecl OperatorNew(unsigned int);
+extern "C" int DAT_004C0608;
+
+class Class_002EEAE0
+{
+public:
+    int sub_002EE730(int);
+    void sub_002EE8C0();
+};
+
+void __cdecl sub_002EEAE0(int a1, unsigned char a2)
+{
+    int p = (int)OperatorNew(0x2c);
+    int r;
+    if (p) {
+        r = ((Class_002EEAE0*)p)->sub_002EE730(a1);
+    } else {
+        r = 0;
+    }
+    DAT_004C0608 = r;
+    if (a2) {
+        ((Class_002EEAE0*)r)->sub_002EE8C0();
+    }
 }
 
 // ============================================================================
@@ -236551,6 +250938,66 @@ Class_002F68D0* Class_002F68D0::sub_002F68D0()
 {
     m_Field40 = 10;
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002F74D0 (0x002F74D0, 66 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002F74D0
+// tool: Claude Haiku
+
+struct Vec3 { int x, y, z; };
+
+struct Dst {
+    Vec3 a;
+    Vec3 b;
+    int f18;
+    int f1c;
+};
+
+extern "C" Dst* __fastcall sub_002F74D0(Dst* self, int junk, Vec3* a1, Vec3* a2, int a3, int a4) {
+    self->a = *a1;
+    self->b = *a2;
+    self->f18 = a3;
+    self->f1c = a4;
+    return self;
+}
+
+// ============================================================================
+// [VERIFIED] sub_002F7520 (0x002F7520, 42 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002F7520
+// tool: Claude Haiku
+
+class Class_00240670
+{
+public:
+    void sub_00240670();
+    void sub_00240820();
+};
+
+class Class_00240570
+{
+public:
+    void sub_00240570(int a, int b, int c, int d);
+};
+
+class Class_002F7520
+{
+public:
+    char m_pad00[0x284];
+    Class_00240570* m_Field284; // +0x284
+};
+
+void __cdecl sub_002F7520(int a1, int a2)
+{
+    ((Class_00240670*)a1)->sub_00240670();
+    ((Class_002F7520*)a1)->m_Field284->sub_00240570(a2, 3, 4, 1);
+    ((Class_00240670*)a1)->sub_00240820();
 }
 
 // ============================================================================
@@ -237159,6 +251606,27 @@ public:
 void Class_0030ABA0::sub_0030ABA0()
 {
     ((void (__cdecl*)(void))DAT_0039D39C)();
+}
+
+// ============================================================================
+// [VERIFIED] sub_0030ABA6 (0x0030ABA6, 6 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0030ABA6
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// Same machine code as sub_002D7E51 (Proto 0x002D7E51), which was matched first;
+// its addresses and names were swapped for this function's.
+// sub_0030ABA6 (Proto 0x0030ABA6, 6 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0039D418;
+
+void __cdecl sub_0030ABA6(void)
+{
+    ((void (__cdecl*)(void))DAT_0039D418)();
 }
 
 // ============================================================================
@@ -246194,6 +260662,45 @@ void __cdecl sub_00314530(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00314550 (0x00314550, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00314550
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+extern "C" int DAT_00480FB8;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_00314550(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_0039D520, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_00480FB8 = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
+}
+
+// ============================================================================
 // [VERIFIED] sub_00314590 (0x00314590, 29 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -246252,6 +260759,36 @@ void __cdecl sub_003145B0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00314720 (0x00314720, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00314720
+// tool: Claude Haiku
+
+extern "C" char DAT_003A35A8[];
+extern "C" int DAT_004810EC;
+extern "C" int __cdecl NameKey(int, int);
+
+class Local_0031
+{
+public:
+    void sub_002CE3C0(int a, int b);
+    int sub_002CE4D0();
+    void sub_002CE560();
+    char m_pad[12];
+};
+
+void sub_00314720()
+{
+    Local_0031 s;
+    s.sub_002CE3C0((int)DAT_003A35A8, 0);
+    int h = s.sub_002CE4D0();
+    DAT_004810EC = NameKey(h, 0);
+    s.sub_002CE560();
+}
+
+// ============================================================================
 // [VERIFIED] sub_003147A0 (0x003147A0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -246286,6 +260823,45 @@ public:
 void Class_003147A0::sub_003147A0()
 {
     sub_002FBBEF((int)DAT_00322F30);
+}
+
+// ============================================================================
+// [VERIFIED] sub_003147B0 (0x003147B0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x003147B0
+// tool: Claude Haiku
+
+extern "C" char DAT_003A3750[];
+extern "C" int DAT_00481148;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_003147B0(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_003A3750, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_00481148 = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
 }
 
 // ============================================================================
@@ -273565,6 +288141,24 @@ void __cdecl sub_0031CDF0(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_0031CE10 (0x0031CE10, 17 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0031CE10
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Clears the 46-word table at 0x004900E8.
+extern "C" int DAT_004900E8[46];
+
+void __cdecl sub_0031CE10(void)
+{
+    int i;
+    for (i = 0; i < 46; i++)
+        DAT_004900E8[i] = 0;
+}
+
+// ============================================================================
 // [VERIFIED] sub_0031CE30 (0x0031CE30, 21 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -277155,6 +291749,29 @@ extern "C" int __cdecl sub_00244040(int, int);
 void __cdecl sub_0031DF80(void)
 {
     DAT_00490588 = sub_00244040((int)DAT_003CFD08, 0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_0031DFA0 (0x0031DFA0, 22 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0031DFA0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: Copies the 64-byte object at DAT_00458208 to DAT_00490590.
+
+struct Struct_0031DFA0
+{
+    char m_pad00[0x40];
+};
+
+extern "C" Struct_0031DFA0 DAT_00458208;
+extern "C" Struct_0031DFA0 DAT_00490590;
+
+void __cdecl sub_0031DFA0()
+{
+    DAT_00490590 = DAT_00458208;
 }
 
 // ============================================================================
@@ -283998,6 +298615,96 @@ void Class_00320C40::sub_00320C40()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00320C50 (0x00320C50, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00320C50
+// tool: Claude Haiku
+
+// Block copies: two 4-dword structs, each filled from a local aggregate and copied to its global.
+extern "C" char DAT_0029F490[];
+
+struct Blk4
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Blk4 DAT_0045EE60;
+extern "C" Blk4 DAT_0045EE78;
+
+extern "C" void __cdecl sub_00320C50()
+{
+    Blk4 s1 = { (int)DAT_0029F490, 0, 0, 0 };
+    DAT_0045EE60 = s1;
+    Blk4 s2 = { 0, 0, 0, -1 };
+    DAT_0045EE78 = s2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00320DA0 (0x00320DA0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00320DA0
+// tool: Claude Haiku
+
+// Block copies: two 4-dword structs, each filled from a local aggregate and copied to its global.
+extern "C" char DAT_0029F480[];
+
+struct Blk4
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Blk4 DAT_0045F750;
+extern "C" Blk4 DAT_0045F768;
+
+extern "C" void __cdecl sub_00320DA0()
+{
+    Blk4 s1 = { (int)DAT_0029F480, 0, 0, 0 };
+    DAT_0045F750 = s1;
+    Blk4 s2 = { 0, 0, 0, -1 };
+    DAT_0045F768 = s2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00320DF0 (0x00320DF0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00320DF0
+// tool: Claude Haiku
+
+// Block copies: two 4-dword structs, each filled from a local aggregate and copied to its global.
+extern "C" char DAT_0029F740[];
+
+struct Blk4
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Blk4 DAT_0045F780;
+extern "C" Blk4 DAT_0045F798;
+
+extern "C" void __cdecl sub_00320DF0()
+{
+    Blk4 s1 = { (int)DAT_0029F740, 0, 0, 0 };
+    DAT_0045F780 = s1;
+    Blk4 s2 = { 0, 0, 0, -1 };
+    DAT_0045F798 = s2;
+}
+
+// ============================================================================
 // [VERIFIED] sub_00321000 (0x00321000, 13 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -284049,6 +298756,196 @@ extern "C" Object DAT_004BDCC8;
 void __cdecl sub_00321010(void)
 {
     DAT_004BDCC8.sub_002427E0(0);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00321080 (0x00321080, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00321080
+// tool: Claude Haiku
+
+// Four dwords at 0x004BFE58: a, b, c, d (d is the last, at +0x0C = 0x004BFE64).
+struct Block_004BFE58
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Block_004BFE58 DAT_004BFE58;
+
+extern "C" int __cdecl sub_00321080(void)
+{
+    Block_004BFE58 start = { 0, 0, 0, -1 };
+    DAT_004BFE58 = start;
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00321430 (0x00321430, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00321430
+// tool: Claude Haiku
+
+// Four dwords at 0x004BFE78: a, b, c, d (d is the last, at +0x0C).
+struct Block_004BFE78
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Block_004BFE78 DAT_004BFE78;
+
+extern "C" int __cdecl sub_00321430(void)
+{
+    Block_004BFE78 start = { 0, 0, 0, -1 };
+    DAT_004BFE78 = start;
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_003216F0 (0x003216F0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x003216F0
+// tool: Claude Haiku
+
+// Four dwords at 0x004BFE98: a, b, c, d (d is the last, at +0x0C).
+struct Block_004BFE98
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Block_004BFE98 DAT_004BFE98;
+
+extern "C" int __cdecl sub_003216F0(void)
+{
+    Block_004BFE98 start = { 0, 0, 0, -1 };
+    DAT_004BFE98 = start;
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00321720 (0x00321720, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00321720
+// tool: Claude Haiku
+
+// Block copies: two 4-dword structs, each filled from a local aggregate and copied to its global.
+extern "C" char DAT_00022710[];
+
+struct Blk4
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Blk4 DAT_004626C0;
+extern "C" Blk4 DAT_004626D8;
+
+extern "C" void __cdecl sub_00321720()
+{
+    Blk4 s1 = { (int)DAT_00022710, 0, 0, 0 };
+    DAT_004626C0 = s1;
+    Blk4 s2 = { 0, 0, 0, -1 };
+    DAT_004626D8 = s2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_003218E0 (0x003218E0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x003218E0
+// tool: Claude Haiku
+
+// Block copies: two 4-dword structs, each filled from a local aggregate and copied to its global.
+extern "C" char DAT_002C3E80[];
+
+struct Blk4
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Blk4 DAT_00462940;
+extern "C" Blk4 DAT_00462958;
+
+extern "C" void __cdecl sub_003218E0()
+{
+    Blk4 s1 = { (int)DAT_002C3E80, 0, 0, 0 };
+    DAT_00462940 = s1;
+    Blk4 s2 = { 0, 0, 0, -1 };
+    DAT_00462958 = s2;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00321A60 (0x00321A60, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00321A60
+// tool: Claude Haiku
+
+// Four dwords at 0x004BFEB8: a, b, c, d (d is the last, at +0x0C).
+struct Block_004BFEB8
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Block_004BFEB8 DAT_004BFEB8;
+
+extern "C" int __cdecl sub_00321A60(void)
+{
+    Block_004BFEB8 start = { 0, 0, 0, -1 };
+    DAT_004BFEB8 = start;
+    return 0;
+}
+
+// ============================================================================
+// [VERIFIED] sub_00321AF0 (0x00321AF0, 35 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00321AF0
+// tool: Claude Haiku
+
+// Four dwords at 0x004BFED8: a, b, c, d (d is the last, at +0x0C).
+struct Block_004BFED8
+{
+    int a;
+    int b;
+    int c;
+    int d;
+};
+
+extern "C" Block_004BFED8 DAT_004BFED8;
+
+extern "C" int __cdecl sub_00321AF0(void)
+{
+    Block_004BFED8 start = { 0, 0, 0, -1 };
+    DAT_004BFED8 = start;
+    return 0;
 }
 
 // ============================================================================
@@ -284284,6 +299181,36 @@ void Class_00322150::sub_00322150()
 }
 
 // ============================================================================
+// [VERIFIED] sub_00322160 (0x00322160, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00322160
+// tool: Claude Haiku
+
+extern "C" char DAT_003E00B0[];
+extern "C" int DAT_004C01CC;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_00322160
+{
+public:
+    void sub_002CE3C0(int a, int b);
+    int sub_002CE4D0();
+    void sub_002CE560();
+};
+
+void __cdecl sub_00322160()
+{
+    int buf[3];
+    ((Obj_00322160*)buf)->sub_002CE3C0((int)DAT_003E00B0, 0);
+    int k = ((Obj_00322160*)buf)->sub_002CE4D0();
+    int r = NameKey(k, 0);
+    DAT_004C01CC = r;
+    ((Obj_00322160*)buf)->sub_002CE560();
+}
+
+// ============================================================================
 // [VERIFIED] sub_003221A0 (0x003221A0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -284451,6 +299378,37 @@ void __cdecl sub_00322200(void)
 }
 
 // ============================================================================
+// [VERIFIED] sub_00322220 (0x00322220, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00322220
+// tool: Claude Haiku
+
+extern "C" char DAT_003E0354[];
+extern "C" int DAT_004C043C;
+extern "C" int DAT_004C0440;
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+    void sub_002CE4D0();
+    void sub_002CE560();
+    int m_pad[3];
+};
+
+void __cdecl sub_00322220(void)
+{
+    Obj_002CE3C0 o;
+    o.sub_002CE3C0((int)DAT_003E0354, 0);
+    o.sub_002CE4D0();
+    DAT_004C043C = 0x4000;
+    DAT_004C0440 = 0x80;
+    o.sub_002CE560();
+}
+
+// ============================================================================
 // [VERIFIED] sub_00322260 (0x00322260, 22 B)
 // By: RRutherrfordd (Founder) | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
 // ============================================================================
@@ -284478,6 +299436,192 @@ void __cdecl sub_00322260(void)
 {
     DAT_004C0448.sub_002D4B70();
     sub_002FBBEF((int)sub_00329410);
+}
+
+// ============================================================================
+// [VERIFIED] sub_00322280 (0x00322280, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00322280
+// tool: Claude Haiku
+
+extern "C" char DAT_003E08A8[];
+extern "C" int DAT_004C049C;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_00322280(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_003E08A8, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_004C049C = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
+}
+
+// ============================================================================
+// [VERIFIED] sub_003222C0 (0x003222C0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x003222C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003E0A78[];
+extern "C" int DAT_004C04B0;
+extern "C" int __cdecl NameKey(int, int);
+
+class Local_003222C0
+{
+public:
+    void sub_002CE3C0(int a, int b);
+    int sub_002CE4D0();
+    void sub_002CE560();
+    char m_pad[12];
+};
+
+void sub_003222C0()
+{
+    Local_003222C0 s;
+    s.sub_002CE3C0((int)DAT_003E0A78, 0);
+    int h = s.sub_002CE4D0();
+    DAT_004C04B0 = NameKey(h, 0);
+    s.sub_002CE560();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00322340 (0x00322340, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00322340
+// tool: Claude Haiku
+
+extern "C" char DAT_003E0A78[];
+extern "C" int DAT_004C04CC;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_00322340(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_003E0A78, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_004C04CC = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
+}
+
+// ============================================================================
+// [VERIFIED] sub_00322380 (0x00322380, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00322380
+// tool: Claude Haiku
+
+extern "C" char DAT_0039D520[];
+extern "C" int DAT_004C0504;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_00322380(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_0039D520, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_004C0504 = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
+}
+
+// ============================================================================
+// [VERIFIED] sub_003223C0 (0x003223C0, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x003223C0
+// tool: Claude Haiku
+
+extern "C" char DAT_003E00B0[];
+extern "C" int DAT_004C0508;
+extern "C" int __cdecl NameKey(int, int);
+
+class Obj_002CE3C0
+{
+public:
+    void sub_002CE3C0(int a1, int a2);
+};
+
+class Obj_002CE4D0
+{
+public:
+    int sub_002CE4D0();
+};
+
+class Obj_002CE560
+{
+public:
+    void sub_002CE560();
+};
+
+void __cdecl sub_003223C0(void)
+{
+    int buf[3];
+    ((Obj_002CE3C0*)&buf[0])->sub_002CE3C0((int)DAT_003E00B0, 0);
+    int r = ((Obj_002CE4D0*)&buf[0])->sub_002CE4D0();
+    DAT_004C0508 = NameKey(r, 0);
+    ((Obj_002CE560*)&buf[0])->sub_002CE560();
 }
 
 // ============================================================================

@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_BumpApology.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_BumpApology.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 5 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -162,6 +160,35 @@ public:
 void AITask_BumpApology::vfunc_53()
 {
     ((Object*)sub_00104FC0())->sub_001688F0();
+}
+
+// ============================================================================
+// [VERIFIED] AITask_BumpApology::vfunc_58 (0x00128C80, 62 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00128C80
+// tool: Claude Haiku
+
+extern "C" int __fastcall sub_00061970(void* p);
+extern "C" void* __fastcall sub_00104FD0(void* self);
+extern "C" int __fastcall sub_0010E9E0(void* self);
+
+struct Glob {
+    char pad[0x10];
+    int f10;
+};
+extern "C" Glob* DAT_0048A9D8;
+
+extern "C" char __fastcall sub_00128C80(char* self, int junk, int a1) {
+    int edi = DAT_0048A9D8->f10;
+    if (sub_00061970((void*)a1) == edi) {
+        char* obj = (char*)sub_00104FD0(self);
+        if (sub_0010E9E0(obj + 0x51c) >= 2) {
+            return 1;
+        }
+    }
+    return 0;
 }
 
 // ============================================================================

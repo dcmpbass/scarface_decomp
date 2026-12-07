@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BoatAITask_Enemy.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BoatAITask_Enemy.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 5 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -105,6 +103,46 @@ public:
 void* BoatAITask_Enemy::vfunc_00()
 {
     return DAT_0042DE0C;
+}
+
+// ============================================================================
+// [VERIFIED] BoatAITask_Enemy::vfunc_31 (0x0013CBA0, 60 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0013CBA0
+// tool: Claude Haiku
+
+extern "C" int __cdecl LookUpHandle(int h);
+
+struct Handle_0013CBA0 { char m_pad00[0x140]; int m_Field140; };
+
+class Class_0013CBA0 {
+public:
+    char m_pad00[0x2c];
+    int m_Field2C;
+    int m_Field30;
+    int m_Field34;
+    int m_Field38;
+    int m_Field3C;
+    int m_Field40;
+    int m_Field44;
+    int m_Field48;
+    void sub_0013CBA0();
+    void sub_0013BFC0();
+};
+
+void Class_0013CBA0::sub_0013CBA0()
+{
+    Handle_0013CBA0* a = (Handle_0013CBA0*)LookUpHandle(m_Field2C);
+    Handle_0013CBA0* b = (Handle_0013CBA0*)LookUpHandle(m_Field38);
+    if (b != 0) {
+        if (a != 0) {
+            m_Field40 = a->m_Field140;
+        }
+    }
+    m_Field48 = 7;
+    sub_0013BFC0();
 }
 
 // ============================================================================

@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Mod_ExecScript.cpp (1 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Mod_ExecScript.cpp (2 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 1 of 2 functions matched (50.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 2 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -54,5 +52,34 @@ Mod_ExecScript* Mod_ExecScript::vfunc_00(int a1)
     return this;
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] AICommandMods::Mod_ExecScript::vfunc_01 (0x00135130, 55 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00135130
+// tool: Claude Haiku
+
+extern "C" void sub_0006FB50(int a, int b, int c);
+extern "C" void sub_000702E0(int a0, int a1, int a2, int a3, int a4);
+extern "C" char DAT_0039E23C[];
+
+struct Arg_00135130 { char m_pad00[0x10]; int m_10; };
+
+struct Class_00135130 {
+    char m_pad00[8];
+    int m_08;
+    unsigned char m_0C;
+    void sub_00135130(int a1, Arg_00135130* a2);
+};
+
+void Class_00135130::sub_00135130(int a1, Arg_00135130* a2) {
+    if (m_0C != 0) {
+        sub_0006FB50((int)DAT_0039E23C, a2->m_10, m_08);
+    } else {
+        sub_000702E0(m_08, 0, 0, 0, -1);
+    }
 }
 

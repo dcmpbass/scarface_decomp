@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/Drawable.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, pure3d/Drawable.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 4 functions matched (75.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 4 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -123,4 +121,37 @@ Class_00248C00* Class_00248C00::sub_00248C00(unsigned int flags)
     return this;
 }
 #pragma optimize("", on)
+
+// ============================================================================
+// [VERIFIED] pure3d::frontend::Drawable::vfunc_13 (0x00248C30, 63 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00248C30
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_00248C30 (0x00248C30, 63 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+#pragma optimize("y", off)
+
+class Class_00248C30
+{
+public:
+    void sub_00248C30(int a1, int a2, int a3, int a4);
+    char m_pad00[0x18];
+    float m_Field18; // +0x18
+    float m_Field1C; // +0x1C
+    char m_pad20[0x8];
+    short m_Field28; // +0x28
+    short m_Field2A; // +0x2A
+};
+
+void Class_00248C30::sub_00248C30(int a1, int a2, int a3, int a4)
+{
+    *(int*)a1 = (int)m_Field18;
+    *(int*)a2 = (int)m_Field1C;
+    *(int*)a3 = m_Field28 + *(int*)a1;
+    *(int*)a4 = m_Field2A + *(int*)a2;
+}
 

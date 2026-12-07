@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GamePlayScene.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GamePlayScene.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 6 functions matched (33.33%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 6 functions matched (66.67%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -146,5 +146,103 @@ L_6B:
     ;
 }
 
+}
+
+// ============================================================================
+// [VERIFIED] renderer::GamePlayScene::vfunc_01 (0x0004D860, 68 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0004D860
+// tool: Claude Haiku
+
+extern "C" void __stdcall sub_0004D5D0(int);
+extern "C" int DAT_00475768;
+
+class Class_00059FF0
+{
+public:
+    void sub_00059FF0();
+};
+
+class Class_0004C720
+{
+public:
+    void sub_0004C720(int, unsigned char);
+};
+
+class Obj_0004D860
+{
+public:
+    char m_pad00[0x54];
+    int m_Field54;
+    char m_pad58[0x84 - 0x58];
+    unsigned char m_Field84;
+    char m_pad85[0x88 - 0x85];
+    unsigned char m_Field88;
+
+    void sub_0004D860();
+};
+
+extern "C" void __stdcall sub_0004D860(int a1)
+{
+    sub_0004D5D0(a1);
+    Obj_0004D860* o = (Obj_0004D860*)a1;
+    if (o->m_Field54 == 0x100) {
+        if (o->m_Field84 != 0) {
+            ((Class_00059FF0*)o)->sub_00059FF0();
+        }
+    }
+    if (o->m_Field54 == 1) {
+        ((Class_0004C720*)DAT_00475768)->sub_0004C720(a1, o->m_Field88);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] renderer::GamePlayScene::vfunc_02 (0x0004D8B0, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0004D8B0
+// tool: Claude Haiku
+
+extern "C" void __stdcall sub_0004D620(int);
+extern "C" int DAT_00475768;
+
+class Class_0005A0B0
+{
+public:
+    void sub_0005A0B0();
+};
+
+class Class_0004C720
+{
+public:
+    void sub_0004C720(int, unsigned char);
+};
+
+class Obj_0004D8B0
+{
+public:
+    char m_pad00[0x54];
+    int m_Field54;
+    char m_pad58[0x84 - 0x58];
+    unsigned char m_Field84;
+    char m_pad85[0x88 - 0x85];
+    unsigned char m_Field88;
+};
+
+extern "C" void __stdcall sub_0004D8B0(int a1)
+{
+    sub_0004D620(a1);
+    Obj_0004D8B0* o = (Obj_0004D8B0*)a1;
+    if (o->m_Field54 == 0x100) {
+        if (o->m_Field84 != 0) {
+            ((Class_0005A0B0*)o)->sub_0005A0B0();
+        }
+    }
+    if (o->m_Field54 == 1) {
+        ((Class_0004C720*)DAT_00475768)->sub_0004C720(0, o->m_Field88);
+    }
 }
 

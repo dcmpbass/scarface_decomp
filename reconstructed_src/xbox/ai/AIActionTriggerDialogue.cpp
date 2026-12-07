@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, ai/AIActionTriggerDialogue.cpp (1 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, ai/AIActionTriggerDialogue.cpp (2 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 1 of 2 functions matched (50.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 2 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -63,5 +61,41 @@ void AIActionTriggerDialogue::vfunc_02()
         m_Field34->sub_0016DF70();
     }
     ((Object*)(int)(&local_4))->sub_001204E0();
+}
+
+// ============================================================================
+// [VERIFIED] AIActionTriggerDialogue::vfunc_00 (0x001210E0, 59 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001210E0
+// tool: GLM
+
+extern "C" {
+char DAT_003AAAC8[];
+void OperatorDelete(void*);
+}
+
+struct DT { char d[0x10]; void sub_002CE560(); };
+struct DT2 { char d[0x10]; void sub_001204E0(); };
+
+struct S {
+    void* v;         // +0
+    int pad;         // +4
+    DT a;            // +8
+    DT b;            // +0x18
+    DT c;            // +0x28
+    DT2 m38;         // +0x38
+    void* sub_001210E0(unsigned int flags);
+};
+
+void* S::sub_001210E0(unsigned int flags) {
+    m38.sub_001204E0();
+    DT* p = &a;
+    (p+1)->sub_002CE560();
+    p->sub_002CE560();
+    v = (void*)DAT_003AAAC8;
+    if (flags & 1) OperatorDelete(this);
+    return this;
 }
 

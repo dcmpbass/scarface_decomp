@@ -1,13 +1,59 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GenericWeaponHUDMenuItem.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/GenericWeaponHUDMenuItem.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 5 functions matched (40.00%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 3 of 5 functions matched (60.00%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] GenericWeaponHUD::GenericWeaponHUDMenuItem::vfunc_01 (0x001B6FF0, 58 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B6FF0
+// tool: Claude Haiku
+
+class Obj_001B6FF0
+{
+public:
+    virtual void vf0(); virtual void vf1(); virtual void vf2(); virtual void vf3(); virtual void vf4();
+    virtual void vf5(); virtual void vf6(); virtual void vf7(); virtual void vf8(); virtual void vf9();
+    virtual void vf10(); virtual void vf11(); virtual void vf12(); virtual void vf13(); virtual void vf14();
+    virtual void vf15(); virtual void vf16(); virtual void vf17(); virtual void vf18(); virtual void vf19();
+    virtual void vf20(); virtual void vf21(); virtual void vf22(); virtual void vf23(); virtual void vf24();
+    virtual void vf25(); virtual void vf26(); virtual void vf27(); virtual void vf28(); virtual void vf29(int);
+    virtual void vf30(); virtual void vf31(int, int, int);
+};
+
+class Obj2_001B6FF0
+{
+public:
+    virtual void vf0(); virtual void vf1(); virtual void vf2(int);
+};
+
+class Class_001B6FF0
+{
+public:
+    char m_pad00[0x34];
+    Obj_001B6FF0* m_Field34;
+    char m_pad38[0x5c - 0x38];
+    Obj2_001B6FF0 m_Field5C;
+
+    void sub_001B6FF0();
+};
+
+void Class_001B6FF0::sub_001B6FF0()
+{
+    if (m_Field34 != 0) {
+        m_Field34->vf31(0x96, 0x96, 0x96);
+        m_Field34->vf29(0x80);
+    }
+    m_Field5C.vf2(0);
+}
 
 // ============================================================================
 // [VERIFIED] GenericWeaponHUD::GenericWeaponHUDMenuItem::vfunc_04 (0x001B7070, 8 B)

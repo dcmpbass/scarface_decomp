@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/LockerWeaponHUD.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/LockerWeaponHUD.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 8 functions matched (50.00%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 8 functions matched (62.50%). NOT COMPLETE YET.
+// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -136,6 +136,39 @@ LockerWeaponHUD* LockerWeaponHUD::vfunc_01(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] LockerWeaponHUD::vfunc_04 (0x001B73A0, 15 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B73A0
+// tool: Claude Haiku
+
+struct Iface {
+    virtual int f0(int) = 0; virtual int f1(int) = 0; virtual int f2(int) = 0; virtual int f3(int) = 0;
+    virtual int f4(int) = 0; virtual int f5(int) = 0; virtual int f6(int) = 0; virtual int f7(int) = 0;
+    virtual int f8(int) = 0; virtual int f9(int) = 0; virtual int f10(int) = 0; virtual int f11(int) = 0;
+    virtual int f12(int) = 0; virtual int f13(int) = 0; virtual int f14(int) = 0; virtual int f15(int) = 0;
+    virtual int f16(int) = 0; virtual int f17(int) = 0; virtual int f18(int) = 0; virtual int f19(int) = 0;
+    virtual int f20(int) = 0; virtual int f21(int) = 0; virtual int f22(int) = 0; virtual int f23(int) = 0;
+    virtual int f24(int) = 0; virtual int f25(int) = 0; virtual int f26(int) = 0; virtual int f27(int) = 0;
+    virtual int f28(int) = 0; virtual int f29(int) = 0; virtual int f30(int) = 0; virtual int f31(int) = 0;
+    virtual int f32(int) = 0; virtual int f33(int) = 0; virtual int f34(int) = 0; virtual int f35(int) = 0;
+    virtual int f36(int) = 0; virtual int f37(int) = 0; virtual int f38(int) = 0; virtual int f39(int) = 0;
+    virtual int f40(int) = 0; virtual int f41(int) = 0; virtual int f42(int) = 0; virtual int f43(int) = 0;
+    virtual int f44(int) = 0; virtual int f45(int) = 0; virtual int f46(int) = 0; virtual int f47(int) = 0;
+    virtual int f48(int) = 0; virtual int f49(int) = 0; virtual int f50(int) = 0; virtual int f51(int) = 0;
+    virtual int f52(int) = 0; virtual int f53(int) = 0; virtual int f54(int) = 0; virtual int f55(int) = 0;
+    virtual int f56(int) = 0; virtual int f57(int) = 0; virtual int f58(int) = 0; virtual int f59(int) = 0;
+    virtual int f60(int) = 0; virtual int f61(int) = 0; virtual int f62(int) = 0; virtual int f63(int) = 0;
+};
+
+int __fastcall sub_001B73A0(char* self)
+{
+    Iface* p = (Iface*)(self - 0x64);
+    return p->f63(4);
 }
 
 // ============================================================================

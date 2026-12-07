@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GangSpawnObject.cpp (6 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/GangSpawnObject.cpp (7 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 6 of 9 functions matched (66.67%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 7 of 9 functions matched (77.78%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -124,6 +124,51 @@ void GangSpawnObject::vfunc_37()
         m_Field8C->sub_001DE370(16);
         m_Field90 = false;
     }
+}
+
+// ============================================================================
+// [VERIFIED] GangSpawnObject::vfunc_40 (0x001E0180, 67 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E0180
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001E0180 (0x001E0180, 67 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_001E0180
+{
+public:
+    void sub_001E0180(int a1, int a2);
+    char m_pad00[0x9C];
+    int m_Field9C; // +0x9C
+    int m_FieldA0; // +0xA0
+    char m_padA4[0x4];
+    bool m_FieldA8; // +0xA8
+    char m_padA9[0x3];
+    int m_FieldAC; // +0xAC
+};
+
+void Class_001E0180::sub_001E0180(int a1, int a2)
+{
+    if (!a2) {
+        m_Field9C -= 1;
+    } else {
+        if (a2 != 1) goto L_1B;
+        m_FieldA0 -= 1;
+    }
+L_1B:
+    if (!m_Field9C) {
+        if (!m_FieldA8) goto L_40;
+        m_FieldA8 = false;
+        m_FieldAC = 3;
+    }
+L_40:
+    ;
 }
 
 // ============================================================================

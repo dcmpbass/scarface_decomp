@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/BusinessHUD.cpp (5 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/BusinessHUD.cpp (7 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 5 of 11 functions matched (45.45%). NOT COMPLETE YET.
-// The 6 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 7 of 11 functions matched (63.64%). NOT COMPLETE YET.
+// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -315,5 +315,99 @@ public:
 void* BusinessHUD::vfunc_00()
 {
     return DAT_0043636C;
+}
+
+// ============================================================================
+// [VERIFIED] BusinessHUD::vfunc_00 (0x001B2AB0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B2AB0
+// tool: Claude Haiku
+
+struct Vt_001B2AB0 {
+    virtual void v0();
+    virtual void v1();
+    virtual void v2(int a, void* b);
+};
+
+struct Outer_001B2AB0 {
+    char m_pad00[0x60];
+    unsigned char m_Field60;
+    char m_pad61[0x0B];
+    Vt_001B2AB0* m_Field6C;
+    void sub_001B15E0();
+    void sub_001B2270();
+};
+
+extern "C" char DAT_003BF55C[];
+
+struct Class_001B2AB0 {
+    char m_pad00[4];
+    int m_Field04;
+    void sub_001B2AB0();
+};
+
+void Class_001B2AB0::sub_001B2AB0() {
+    Outer_001B2AB0* o = (Outer_001B2AB0*)((char*)this - 0x68);
+    if (m_Field04 == 0) {
+        return;
+    }
+    if ((o->m_Field60 & 0x10) == 0) {
+        return;
+    }
+    Vt_001B2AB0* obj = o->m_Field6C;
+    obj->v2(0, DAT_003BF55C);
+    o->sub_001B15E0();
+    o->sub_001B2270();
+}
+
+// ============================================================================
+// [VERIFIED] BusinessHUD::vfunc_01 (0x001B2AF0, 49 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001B2AF0
+// tool: Claude Haiku
+
+extern "C" char DAT_003BF55C[];
+
+class Obj_001B2AF0
+{
+public:
+    virtual void vf0();
+    virtual void vf1();
+    virtual void vf2();
+    virtual void vf3(int, int);
+};
+
+class Class_001B2AF0
+{
+public:
+    char m_pad00[4];
+    int m_Field04;
+
+    void sub_001B2AF0();
+};
+
+class Target_001B2AF0
+{
+public:
+    void sub_001B15E0();
+    void sub_001B2270();
+};
+
+void Class_001B2AF0::sub_001B2AF0()
+{
+    Target_001B2AF0* t = (Target_001B2AF0*)((char*)this - 0x68);
+    if (m_Field04 != 0) {
+        if (((unsigned char*)t)[0x60] & 0x10) {
+            Obj_001B2AF0* o = *(Obj_001B2AF0**)((char*)t + 0x6c);
+            o->vf3(0, (int)DAT_003BF55C);
+            t->sub_001B15E0();
+            t->sub_001B2270();
+            return;
+        }
+    }
 }
 

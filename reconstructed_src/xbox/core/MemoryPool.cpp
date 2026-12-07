@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/MemoryPool.cpp (8 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, core/MemoryPool.cpp (9 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8 of 13 functions matched (61.54%). NOT COMPLETE YET.
-// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 9 of 13 functions matched (69.23%). NOT COMPLETE YET.
+// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -258,6 +258,67 @@ public:
 };
 
 MemoryPool::MemoryPool() {}                  // building one is what makes the compiler write its tables and the thunk
+}
+
+// ============================================================================
+// [VERIFIED] core::MemoryPool::vfunc_05 (0x002519C0, 56 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002519C0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_002519C0 (0x002519C0, 56 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+struct Object
+{
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05(int);
+};
+
+class Class_002519C0
+{
+public:
+    void sub_002519C0(int a1);
+    char m_pad00[0x10];
+    int m_Field10; // +0x10
+    char m_pad14[0x4];
+    int m_Field18; // +0x18
+    int m_Field1C; // +0x1C
+    int m_Field20; // +0x20
+    char m_pad24[0x4];
+    int m_Field28; // +0x28
+    char m_pad2C[0x4];
+    int m_Field30; // +0x30
+};
+
+void Class_002519C0::sub_002519C0(int a1)
+{
+    int t1, t4;
+
+    t1 = m_Field18;
+    if ((unsigned int)a1 >= (unsigned int)m_Field18) {
+        if ((unsigned int)a1 >= (unsigned int)(m_Field20 * m_Field1C + t1)) goto L_28;
+        *(int*)a1 = m_Field10;
+        m_Field10 = a1;
+        m_Field28 -= 1;
+        return;
+    }
+L_28:
+    t4 = m_Field30;
+    if (m_Field30) {
+        a1 = a1;
+        ((Object*)t4)->vfunc_05(a1);
+        return;
+    }
 }
 
 // ============================================================================

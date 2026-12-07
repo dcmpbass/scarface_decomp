@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ResourceLoader.cpp (3 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ResourceLoader.cpp (4 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 3 of 5 functions matched (60.00%). NOT COMPLETE YET.
-// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
+// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -31,6 +31,51 @@ public:
 void* ResourceLoader::vfunc_00()
 {
     return DAT_0043DBA8;
+}
+
+// ============================================================================
+// [VERIFIED] ResourceLoader::vfunc_42 (0x001E50E0, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001E50E0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// what: 
+
+// sub_001E50E0 (0x001E50E0, 40 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_001E50E0
+{
+public:
+    bool sub_001E50E0();
+    char m_pad00[0x78];
+    int m_Field78; // +0x78
+};
+
+bool Class_001E50E0::sub_001E50E0()
+{
+    int r_eax, r_ecx, r_edx, r_esi;
+
+    r_ecx = (int)this;
+    r_edx = m_Field78;
+    r_eax = 0;
+    if (r_edx > 0) {
+        r_ecx += 124;
+        do {
+            r_esi = *(int*)r_ecx;
+            if (*(unsigned char*)(r_esi + 22) & 127) goto L_24;
+            r_eax += 1;
+            r_ecx += 4;
+        } while (r_eax < r_edx);
+    }
+    r_eax = 0;
+    return r_eax;
+L_24:
+    r_eax = 1;
+    return r_eax;
 }
 
 // ============================================================================

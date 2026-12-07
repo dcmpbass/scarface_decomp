@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDPresentationState.cpp (2 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/HUDPresentationState.cpp (3 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 2 of 9 functions matched (22.22%). NOT COMPLETE YET.
-// The 7 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 3 of 9 functions matched (33.33%). NOT COMPLETE YET.
+// The 6 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -44,6 +44,45 @@ int HUDPresentationState::vfunc_05()
         m_Field08 = 3;
     }
     return r_eax;
+}
+
+// ============================================================================
+// [VERIFIED] HUDPresentationState::vfunc_07 (0x0022E470, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0022E470
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0022E470 (0x0022E470, 65 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" int DAT_0049201C;
+extern "C" char DAT_003D29D4[];
+extern "C" void __cdecl sub_00063CD0(int);
+extern "C" void __cdecl sub_000702E0(int, int, int, int, int);
+extern "C" void __cdecl sub_001AA5D0(int);
+
+class Class_0022E470
+{
+public:
+    void sub_0022E470();
+    char m_pad00[0x8];
+    int m_Field08; // +0x08
+};
+
+void Class_0022E470::sub_0022E470()
+{
+    int t1;
+
+    t1 = DAT_0049201C;
+    if (*(int*)(t1 + 20) == *(int*)(t1 + 24)) {
+        sub_00063CD0(0x40A00000);
+        sub_000702E0((int)DAT_003D29D4, 0, 0, 0, -1);
+        m_Field08 = 5;
+        sub_001AA5D0(1);
+    }
 }
 
 // ============================================================================

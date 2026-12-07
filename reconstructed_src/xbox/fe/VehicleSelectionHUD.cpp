@@ -1,13 +1,52 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/VehicleSelectionHUD.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/VehicleSelectionHUD.cpp (6 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 11 functions matched (36.36%). NOT COMPLETE YET.
-// The 7 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 6 of 11 functions matched (54.55%). NOT COMPLETE YET.
+// The 5 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] VehicleSelectionHUD::vfunc_29 (0x001A3520, 93 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001A3520
+// tool: Claude Haiku
+
+extern "C" char DAT_003BDB54[];
+extern "C" char DAT_003BDB44[];
+extern "C" char DAT_003BDB24[];
+extern "C" char DAT_003BDB04[];
+extern "C" char DAT_003BDAE8[];
+
+void* __cdecl FindObjectByName(char* name);
+
+class C1A3520 {
+public:
+    void sub_001A3520();
+    void sub_00193150();
+    char m_pad00[0x120];
+    void* m_120;
+    void* m_124;
+    char m_pad128[0x12c - 0x128];
+    void* m_12c;
+    void* m_130;
+    void* m_134;
+};
+
+void C1A3520::sub_001A3520()
+{
+    sub_00193150();
+    m_120 = FindObjectByName(DAT_003BDB54);
+    m_124 = FindObjectByName(DAT_003BDB44);
+    m_12c = FindObjectByName(DAT_003BDB24);
+    m_130 = FindObjectByName(DAT_003BDB04);
+    m_134 = FindObjectByName(DAT_003BDAE8);
+}
 
 // ============================================================================
 // [VERIFIED] VehicleSelectionHUD::vfunc_00 (0x001A3660, 60 B)
@@ -137,6 +176,49 @@ VehicleSelectionHUD* VehicleSelectionHUD::vfunc_01(int a1)
         sub_00027600((int)this);
     }
     return this;
+}
+
+// ============================================================================
+// [VERIFIED] VehicleSelectionHUD::vfunc_47 (0x001AEA80, 57 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001AEA80
+// tool: Claude Haiku
+
+extern "C" char DAT_003BF7A0[];
+extern "C" void __cdecl sub_0006FB50(int, int, int);
+
+class Base_00193500
+{
+public:
+    void sub_00193500();
+};
+
+class Class_001AEA80
+{
+public:
+    char m_pad00[0x9d];
+    unsigned char m_Field9D;
+    char m_pad9E[0x14c - 0x9e];
+    int m_Field14C;
+    int m_Field150;
+
+    void sub_001AEA80();
+};
+
+void Class_001AEA80::sub_001AEA80()
+{
+    ((Base_00193500*)this)->sub_00193500();
+    if (m_Field9D) {
+        int a = m_Field14C;
+        if (a > -1) {
+            int b = m_Field150;
+            if (b > -1) {
+                sub_0006FB50((int)DAT_003BF7A0, a, b);
+            }
+        }
+    }
 }
 
 // ============================================================================

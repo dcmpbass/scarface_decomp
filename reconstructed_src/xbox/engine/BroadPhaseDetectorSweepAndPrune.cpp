@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BroadPhaseDetectorSweepAndPrune.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BroadPhaseDetectorSweepAndPrune.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 14 functions matched (28.57%). NOT COMPLETE YET.
-// The 10 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 14 functions matched (35.71%). NOT COMPLETE YET.
+// The 9 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -58,6 +58,37 @@ extern "C" void __fastcall sub_002EAD50(char* value, int unused, int value2, int
     }
     sub_002F6570();
     return;
+}
+
+// ============================================================================
+// [VERIFIED] ravenphysics::BroadPhaseDetectorSweepAndPrune::vfunc_15 (0x002EB1A0, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x002EB1A0
+// tool: Claude Haiku
+
+struct T_002EB1A0 { char d[0x88]; };
+
+class Obj_002EE0A0
+{
+public:
+    void sub_002EE0A0(int, int);
+};
+
+class Class_002EB1A0
+{
+public:
+    unsigned char sub_002EB1A0(int a1, int a2, int a3);
+    void sub_002EADB0(int, int);
+};
+
+unsigned char Class_002EB1A0::sub_002EB1A0(int a1, int a2, int a3)
+{
+    T_002EB1A0 t;
+    ((Obj_002EE0A0*)&t.d[0])->sub_002EE0A0(a1, a2);
+    this->sub_002EADB0((int)&t.d[0], a3);
+    return (unsigned char)t.d[0x2c];
 }
 
 // ============================================================================

@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/VisibilityHUD.cpp (6 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/VisibilityHUD.cpp (8 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 6 of 8 functions matched (75.00%). NOT COMPLETE YET.
-// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 8 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -31,6 +29,39 @@ public:
 void* VisibilityHUD::vfunc_00()
 {
     return DAT_00437FE0;
+}
+
+// ============================================================================
+// [VERIFIED] VisibilityHUD::vfunc_29 (0x001C2420, 39 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C2420
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001C2420 (Proto 0x001C2420, 39 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003C2CB0[];
+extern "C" char DAT_003C2CC8[];
+extern "C" int __cdecl FindObjectByName(int);
+extern "C" void __cdecl sub_00193150(void);
+
+class Class_001C2420
+{
+public:
+    void sub_001C2420();
+    char m_pad00[0x64];
+    int m_Field64; // +0x64
+    int m_Field68; // +0x68
+};
+
+void Class_001C2420::sub_001C2420()
+{
+    sub_00193150();
+    m_Field64 = FindObjectByName((int)DAT_003C2CC8);
+    m_Field68 = FindObjectByName((int)DAT_003C2CB0);
 }
 
 // ============================================================================
@@ -110,6 +141,34 @@ void VisibilityHUD::vfunc_04(int a1)
     m_Field6C = *(int*)(*(int*)(m_Field68 + 44) + 56);
     a1 = 0;
     ((Object*)t4)->vfunc_14(a1);
+}
+
+// ============================================================================
+// [VERIFIED] VisibilityHUD::vfunc_30 (0x001C2480, 40 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001C2480
+// tool: Claude Haiku
+
+extern "C" int __cdecl sub_00220020(void);
+
+class Class_001C2480
+{
+public:
+    void sub_001C2480(int a1);
+    void sub_00193370(int a1);
+    char m_pad00[0x70];
+    int m_Field70;
+    unsigned short m_Field74;
+};
+
+void Class_001C2480::sub_001C2480(int a1)
+{
+    unsigned short s = *(unsigned short*)(*(int*)(a1 + 4) + 8);
+    m_Field74 = s;
+    m_Field70 = sub_00220020();
+    sub_00193370(a1);
 }
 
 // ============================================================================

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/MortarObject.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/MortarObject.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 7 functions matched (57.14%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 7 functions matched (71.43%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -53,6 +53,34 @@ extern "C" void __fastcall sub_001EC6C0(char* value, int unused, int value2)
     }
     ((C_001ef750*)(int)value)->sub_001EF750((unsigned int)value2);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] MortarObject::vfunc_64 (0x001EC700, 47 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001EC700
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_00082690(void* request);
+
+struct Request
+{
+    int m_Field00;
+    int m_Field04;
+    int m_Field08;
+    bool m_Field0C;
+};
+
+extern "C" void __stdcall sub_001EC700(int a1, int a2, int a3)
+{
+    Request request;
+    request.m_Field08 = a1;
+    request.m_Field00 = a2;
+    request.m_Field04 = a3;
+    request.m_Field0C = true;
+    sub_00082690(&request);
 }
 
 // ============================================================================

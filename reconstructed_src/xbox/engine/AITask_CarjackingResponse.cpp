@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_CarjackingResponse.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/AITask_CarjackingResponse.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 7 functions matched (57.14%). NOT COMPLETE YET.
-// The 3 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 7 functions matched (71.43%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -81,6 +81,55 @@ int AITask_CarjackingResponse::vfunc_47()
         return t1;
     }
     return DAT_00489F90;
+}
+
+// ============================================================================
+// [VERIFIED] AITask_CarjackingResponse::vfunc_00 (0x00129830, 54 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00129830
+// tool: Claude Haiku
+
+extern "C" void __cdecl sub_00220D90(int);
+
+class Class_00141130
+{
+public:
+    void sub_00141130();
+};
+
+class Class_00166CE0
+{
+public:
+    char* sub_00166CE0();
+};
+
+class Class_00104FC0
+{
+public:
+    Class_00166CE0* sub_00104FC0();
+};
+
+class Class_00129830
+{
+public:
+    void sub_00129830(int a1);
+};
+
+void Class_00129830::sub_00129830(int a1)
+{
+    switch (a1) {
+    case 0: {
+        Class_00166CE0* p = ((Class_00104FC0*)((char*)this - 0x54))->sub_00104FC0();
+        char* q = (char*)p->sub_00166CE0();
+        ((Class_00141130*)*(int*)(q + 0xcc))->sub_00141130();
+        break;
+    }
+    case 1:
+        sub_00220D90(50);
+        break;
+    }
 }
 
 // ============================================================================

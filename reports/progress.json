@@ -1,30 +1,30 @@
 {
   "schema": "scarface_progress_v1",
-  "updated_at": "2026-12-07 02:07:00",
+  "updated_at": "2026-12-07 18:37:04",
   "compiler": "Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86",
   "verified": {
     "pc": 13344,
-    "xb": 13805,
+    "xb": 14410,
     "proto": 12776,
-    "ps2": 3793,
-    "total": 27149,
-    "bytes": 1300677,
-    "ps2_bytes": 36032,
-    "stubs": 2230
+    "ps2": 4703,
+    "total": 27754,
+    "bytes": 1332151,
+    "ps2_bytes": 49820,
+    "stubs": 2252
   },
   "readable": {
     "pc": 184,
-    "xb": 153,
+    "xb": 157,
     "proto": 30,
     "ps2": 866,
-    "total": 337
+    "total": 341
   },
   "source": {
     "member_functions": {
       "pc": 4720,
-      "xb": 4996,
+      "xb": 5143,
       "proto": 4801,
-      "total": 9716
+      "total": 9863
     },
     "shared_class": {
       "pc": 159,
@@ -34,9 +34,9 @@
     },
     "named": {
       "pc": 3005,
-      "xb": 2928,
+      "xb": 2944,
       "proto": 2395,
-      "total": 5933
+      "total": 5949
     }
   },
   "described": {
@@ -54,32 +54,33 @@
     }
   },
   "size_buckets": {
-    "1-9 B": 3637,
-    "10-19 B": 4186,
-    "20-39 B": 9892,
-    "40-79 B": 6075,
-    "80+ B": 3359
+    "1-9 B": 3639,
+    "10-19 B": 4196,
+    "20-39 B": 10033,
+    "40-79 B": 6480,
+    "80+ B": 3406
   },
   "contributors": {
     "RRutherrfordd (Founder)": 37398,
     "NoahBPeterson": 6198,
+    "dcmpbass decomp fleet": 1515,
     "lemiur": 122
   },
   "unattributed": 0,
   "queue": {
     "pc": 10453,
-    "xb": 8398,
+    "xb": 7801,
     "proto": 0,
-    "ps2": 20504,
-    "total": 18851,
+    "ps2": 19606,
+    "total": 18254,
     "tiers": {
-      "TIER_1_QUICK": 158,
-      "TIER_2_SMALL": 1071,
-      "TIER_3_MEDIUM": 3503,
-      "TIER_4_LARGE": 14119
+      "TIER_1_QUICK": 148,
+      "TIER_2_SMALL": 932,
+      "TIER_3_MEDIUM": 3102,
+      "TIER_4_LARGE": 14072
     },
-    "bytes": 4747930,
-    "stubs": 78
+    "bytes": 4716771,
+    "stubs": 56
   },
   "good_first": [
     {

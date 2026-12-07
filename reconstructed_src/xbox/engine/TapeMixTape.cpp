@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/TapeMixTape.cpp (5 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/TapeMixTape.cpp (6 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 5 of 6 functions matched (83.33%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 6 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -31,6 +29,57 @@ public:
 void* TapeMixTape::vfunc_00()
 {
     return DAT_0043B9D4;
+}
+
+// ============================================================================
+// [VERIFIED] TapeMixTape::vfunc_00 (0x001D80A0, 70 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001D80A0
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_001D80A0 (Proto 0x001D80A0, 70 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+class Class_001D80A0
+{
+public:
+    int sub_001D80A0();
+};
+
+int Class_001D80A0::sub_001D80A0()
+{
+    int r_eax, r_ecx, r_edx;
+
+    r_ecx = (int)this;
+    r_eax = 0;
+    r_ecx += 6;
+    r_edx = 2;
+    do {
+        if (*(short*)(r_ecx + -2) >= 0) {
+            r_eax += 1;
+        }
+        if (*(short*)r_ecx >= 0) {
+            r_eax += 1;
+        }
+        if (*(short*)(r_ecx + 2) >= 0) {
+            r_eax += 1;
+        }
+        if (*(short*)(r_ecx + 4) >= 0) {
+            r_eax += 1;
+        }
+        if (*(short*)(r_ecx + 6) >= 0) {
+            r_eax += 1;
+        }
+        if (*(short*)(r_ecx + 8) >= 0) {
+            r_eax += 1;
+        }
+        r_ecx += 12;
+        r_edx -= 1;
+    } while (r_edx);
+    return r_eax;
 }
 
 // ============================================================================

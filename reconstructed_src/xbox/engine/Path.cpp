@@ -1,9 +1,7 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Path.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/Path.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 5 functions matched (80.00%). NOT COMPLETE YET.
-// The 1 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
-// lines, so you can see what is missing and where; matched ones are the C++ itself.
+// PROGRESS: COMPLETE. All 5 functions are matched.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
@@ -36,6 +34,41 @@ bool Path::vfunc_04(bool a1)
     m_Field14 = 2;
     m_Field18 = a1;
     return a1;
+}
+
+// ============================================================================
+// [VERIFIED] Path::vfunc_02 (0x00033700, 38 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x00033700
+// tool: Claude Haiku
+
+extern "C" void __cdecl OperatorDelete(int);
+
+class Class_00033700
+{
+public:
+    int sub_00033700();
+    char m_pad00[0x4];
+    volatile int m_Field04;
+    char m_pad08[0x4];
+    volatile unsigned short m_Field0C;
+    volatile unsigned short m_Field0E;
+    char m_pad10[0x2];
+    volatile unsigned short m_Field12;
+    volatile bool m_Field14;
+};
+
+int Class_00033700::sub_00033700()
+{
+    OperatorDelete(m_Field04);
+    m_Field04 = 0;
+    m_Field0C = 0;
+    m_Field0E = 0;
+    m_Field12 = 0;
+    m_Field14 = true;
+    return 0;
 }
 
 // ============================================================================

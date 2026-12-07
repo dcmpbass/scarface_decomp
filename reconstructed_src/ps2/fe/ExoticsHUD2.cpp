@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, fe/ExoticsHUD2.cpp (69 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail PS2 SLUS_211.11, fe/ExoticsHUD2.cpp (90 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 69 of 317 functions matched (21.77%). NOT COMPLETE YET.
-// The 248 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
+// PROGRESS: 90 of 317 functions matched (28.39%). NOT COMPLETE YET.
+// The 227 still to do are listed in their place in Original_Binary_Order_PS2.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Metrowerks CodeWarrior for PS2 (decomp.me: mwcps2-3.0.1b103-040528, or the build a block names: docs/PS2.md says why there are two).
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -334,6 +334,37 @@ void Nothing()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_36 (0x004816C0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004816C0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467AD0();                            /* extern */
+
+void func_004816C0(void) {
+    func_00467AD0();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_00 (0x004819A0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly
 // ============================================================================
@@ -406,6 +437,99 @@ extern char D_0081EBC0[];
 char* Get()
 {
     return D_0081EBC0;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_36 (0x004978A0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x004978A0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467AD0();                            /* extern */
+
+void func_004978A0(void) {
+    func_00467AD0();
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_29 (0x00498370, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00498370
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00499FB0();                            /* extern */
+
+void func_00498370(void) {
+    func_00499FB0();
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_35 (0x00499EF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00499EF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467FA0();                            /* extern */
+
+void func_00499EF0(void) {
+    func_00467FA0();
 }
 
 // ============================================================================
@@ -524,6 +648,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_04 (0x005D6610, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005D6610
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468AF0();                            /* extern */
+
+void func_005D6610(void) {
+    func_00468AF0();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_00 (0x005DA450, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -590,6 +745,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_30 (0x005E1CB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E1CB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468300();                            /* extern */
+
+void func_005E1CB0(void) {
+    func_00468300();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_00 (0x005E5890, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -608,6 +794,37 @@ char* Get()
 // Does nothing.
 void Nothing()
 {
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_45 (0x005E5EB0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E5EB0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467510();                            /* extern */
+
+void func_005E5EB0(void) {
+    func_00467510();
 }
 
 // ============================================================================
@@ -632,6 +849,68 @@ extern char D_0082F1A0[];
 char* Get()
 {
     return D_0082F1A0;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_29 (0x005E8070, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E8070
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468BA0();                            /* extern */
+
+void func_005E8070(void) {
+    func_00468BA0();
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_29 (0x005E8390, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005E8390
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468BA0();                            /* extern */
+
+void func_005E8390(void) {
+    func_00468BA0();
 }
 
 // ============================================================================
@@ -668,6 +947,37 @@ extern char D_0082F280[];
 char* Get()
 {
     return D_0082F280;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_04 (0x005EDA00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005EDA00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468AF0();                            /* extern */
+
+void func_005EDA00(void) {
+    func_00468AF0();
 }
 
 // ============================================================================
@@ -717,6 +1027,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_37 (0x005F5ED0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F5ED0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004671E0();                            /* extern */
+
+void func_005F5ED0(void) {
+    func_004671E0();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_41 (0x005F5FE0, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -724,6 +1065,37 @@ char* Get()
 float Number()
 {
     return -1.0f;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_47 (0x005F5FF0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F5FF0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467910();                            /* extern */
+
+void func_005F5FF0(void) {
+    func_00467910();
 }
 
 // ============================================================================
@@ -736,6 +1108,37 @@ extern char D_0082F4B0[];
 char* Get()
 {
     return D_0082F4B0;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_04 (0x005F7E00, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F7E00
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468AF0();                            /* extern */
+
+void func_005F7E00(void) {
+    func_00468AF0();
 }
 
 // ============================================================================
@@ -778,6 +1181,68 @@ void Nothing()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_37 (0x005F9010, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F9010
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_004671E0();                            /* extern */
+
+void func_005F9010(void) {
+    func_004671E0();
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_47 (0x005F9680, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005F9680
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467910();                            /* extern */
+
+void func_005F9680(void) {
+    func_00467910();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_41 (0x005F96E0, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -809,6 +1274,37 @@ void Nothing()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_45 (0x005FF150, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x005FF150
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467510();                            /* extern */
+
+void func_005FF150(void) {
+    func_00467510();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_00 (0x006036A0, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -818,6 +1314,37 @@ extern char D_0082FD90[];
 char* Get()
 {
     return D_0082FD90;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_04 (0x00603830, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00603830
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468AF0();                            /* extern */
+
+void func_00603830(void) {
+    func_00468AF0();
 }
 
 // ============================================================================
@@ -869,6 +1396,68 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_36 (0x006047D0, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x006047D0
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467AD0();                            /* extern */
+
+void func_006047D0(void) {
+    func_00467AD0();
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_29 (0x00604910, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00604910
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468BA0();                            /* extern */
+
+void func_00604910(void) {
+    func_00468BA0();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_00 (0x00604B10, 12 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -902,6 +1491,37 @@ char* Get()
 }
 
 // ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_46 (0x00606230, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00606230
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00467970();                            /* extern */
+
+void func_00606230(void) {
+    func_00467970();
+}
+
+// ============================================================================
 // [VERIFIED] ExoticsHUD2::vfunc_41 (0x00606240, 16 B)
 // By: RRutherrfordd (Founder) | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
 // ============================================================================
@@ -921,5 +1541,36 @@ extern char D_0082FFD0[];
 char* Get()
 {
     return D_0082FFD0;
+}
+
+// ============================================================================
+// [VERIFIED] ExoticsHUD2::vfunc_04 (0x00608900, 8 B)
+// By: dcmpbass decomp fleet | Flags: -O3 -lang c++ -str readonly -Cpp_exceptions off
+// ============================================================================
+// bin: ps2
+// va: 0x00608900
+// tool: automatic pass: same code as a matched function of another PS2 game on the fleet, addresses swapped
+
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+#ifndef M2C_DEFINES
+#define M2C_DEFINES
+typedef s32 M2C_UNK;
+typedef s8 M2C_UNK8;
+typedef s16 M2C_UNK16;
+typedef s32 M2C_UNK32;
+#define M2C_FIELD(expr, type_ptr, offset) (*(type_ptr)((s8 *)(expr) + (offset)))
+#define M2C_BITWISE(type, expr) ((type)(expr))
+#define M2C_ERROR(desc) (0)
+#define M2C_CARRY 0
+#define M2C_OVERFLOW(a) (0)
+#endif
+
+extern "C" M2C_UNK func_00468AF0();                            /* extern */
+
+void func_00608900(void) {
+    func_00468AF0();
 }
 

@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/PauseMenuPageRewards.cpp (4 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, fe/PauseMenuPageRewards.cpp (5 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 4 of 12 functions matched (33.33%). NOT COMPLETE YET.
-// The 8 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 5 of 12 functions matched (41.67%). NOT COMPLETE YET.
+// The 7 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -213,6 +213,37 @@ void PauseMenuPageRewards::vfunc_65()
     if (r_eax == 2) {
         sub_001CC9F0(1);
         r_eax = sub_000802E0((int)DAT_003BE4B8);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] PauseMenuPageRewards::vfunc_54 (0x001CCE50, 34 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x001CCE50
+// tool: Claude Haiku
+
+struct Obj1CCE50
+{
+    virtual void f0() = 0;
+    virtual void f1(int a) = 0;
+};
+
+class Class_001CCE50
+{
+public:
+    void sub_001CCE50(int a1);
+    void sub_001CA720(int a1);
+    char m_pad00[0x7C];
+    int m_Field7C;
+};
+
+void Class_001CCE50::sub_001CCE50(int a1)
+{
+    sub_001CA720(a1);
+    if (m_Field7C) {
+        ((Obj1CCE50*)m_Field7C)->f1(a1);
     }
 }
 

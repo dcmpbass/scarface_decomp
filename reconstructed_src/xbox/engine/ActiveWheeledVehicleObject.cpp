@@ -1,8 +1,8 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ActiveWheeledVehicleObject.cpp (7 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/ActiveWheeledVehicleObject.cpp (8 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 7 of 17 functions matched (41.18%). NOT COMPLETE YET.
-// The 10 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 8 of 17 functions matched (47.06%). NOT COMPLETE YET.
+// The 9 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
@@ -235,6 +235,68 @@ extern "C" void __fastcall sub_00214AF0(char* value, int unused, int value2)
     ((C_00214900*)(int)value)->sub_00214900((unsigned int)value2);
     ((C_000c2710*)ptr)->sub_000C2710((unsigned int)value2);
     return;
+}
+
+// ============================================================================
+// [VERIFIED] ActiveWheeledVehicleObject::vfunc_16 (0x0021B710, 65 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0021B710
+// tool: x86-msvc71-r001 (our fine-tuned local model)
+
+// sub_0021B710 (Proto 0x0021B710, 65 bytes)
+// Starter code written from the disassembly. Names and types are guesses; rename and
+// retype them as you work it out. Calls and globals already use their real addresses.
+
+extern "C" char DAT_003D03B0[];
+extern "C" int __cdecl sub_00078520(int);
+extern "C" int __cdecl sub_0007CB10(int);
+
+class Class_0021B710
+{
+public:
+    virtual void vfunc_00();
+    virtual void vfunc_01();
+    virtual void vfunc_02();
+    virtual void vfunc_03();
+    virtual void vfunc_04();
+    virtual void vfunc_05();
+    virtual void vfunc_06();
+    virtual void vfunc_07();
+    virtual void vfunc_08();
+    virtual void vfunc_09();
+    virtual void vfunc_10();
+    virtual void vfunc_11();
+    virtual void vfunc_12();
+    virtual void vfunc_13();
+    virtual void vfunc_14();
+    virtual void vfunc_15();
+    virtual void vfunc_16();
+    virtual void vfunc_17();
+    void sub_0021B710();
+    char m_pad04[0x8];
+    int m_Field0C; // +0x0C
+    char m_pad10[0x4];
+    int m_Field14; // +0x14
+    int m_Field18; // +0x18
+};
+
+void Class_0021B710::sub_0021B710()
+{
+    int t1;
+
+    t1 = *(int*)(m_Field0C + 208);
+    if (*(int*)(m_Field0C + 208)) {
+        if (m_Field18) goto L_3F;
+        m_Field18 = sub_0007CB10(t1);
+        m_Field14 = sub_00078520((int)DAT_003D03B0);
+        if (!m_Field18) goto L_3F;
+        vfunc_17();
+        return;
+    }
+L_3F:
+    ;
 }
 
 // ============================================================================

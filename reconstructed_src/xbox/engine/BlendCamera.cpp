@@ -1,13 +1,161 @@
 // ============================================================================
-// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BlendCamera.cpp (8 verified)
+// SCARFACE: THE WORLD IS YOURS — Retail Xbox default.xbe, engine/BlendCamera.cpp (10 verified)
 // GENERATED from reports/verified_registry.json by portal/tools/registry_outputs.py. Do not edit.
-// PROGRESS: 8 of 12 functions matched (66.67%). NOT COMPLETE YET.
-// The 4 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
+// PROGRESS: 10 of 12 functions matched (83.33%). NOT COMPLETE YET.
+// The 2 still to do are listed in their place in Original_Binary_Order_Xbox.cpp as "// [TODO] address name (size)"
 // lines, so you can see what is missing and where; matched ones are the C++ itself.
 // Every [VERIFIED] block compiled byte-for-byte with Microsoft (R) 32-bit C/C++ Optimizing Compiler Version 13.10.3052 for 80x86.
 // Blocks marked 'excerpt' are cut from the named source file and are built from that file;
 // every other block compiles on its own. The file as a whole is not one translation unit.
 // ============================================================================
+
+// ============================================================================
+// [VERIFIED] BlendCamera::vfunc_39 (0x0014F220, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0014F220
+// tool: Claude Haiku
+
+class Q_0014F220 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void d6() {}
+    virtual void d7() {}
+    virtual void d8() {}
+    virtual void d9() {}
+    virtual void d10() {}
+    virtual void d11() {}
+    virtual void d12() {}
+    virtual void d13() {}
+    virtual void d14() {}
+    virtual void d15() {}
+    virtual void d16() {}
+    virtual void d17() {}
+    virtual void d18() {}
+    virtual void d19() {}
+    virtual void d20() {}
+    virtual void d21() {}
+    virtual void d22() {}
+    virtual void d23() {}
+    virtual void d24() {}
+    virtual void d25() {}
+    virtual void d26() {}
+    virtual void d27() {}
+    virtual void d28() {}
+    virtual void d29() {}
+    virtual void d30() {}
+    virtual void d31() {}
+    virtual void d32() {}
+    virtual void d33() {}
+    virtual void d34() {}
+    virtual void d35() {}
+    virtual void d36() {}
+    virtual void d37() {}
+    virtual void d38() {}
+    virtual void f39(int a) {}
+};
+
+class Obj_0014F220 {
+public:
+    char m_00[0xac];
+    Q_0014F220* m_ac;
+    Q_0014F220* m_b0;
+    unsigned char m_b4;
+    void sub_0014F220(int a);
+};
+
+void Obj_0014F220::sub_0014F220(int a) {
+    if (m_ac != 0) {
+        if (m_b4 != 0) {
+            m_ac->f39(a);
+        }
+    }
+    if (m_b0 != 0) {
+        m_b0->f39(a);
+    }
+}
+
+// ============================================================================
+// [VERIFIED] BlendCamera::vfunc_43 (0x0014F270, 69 B)
+// By: dcmpbass decomp fleet | Flags: /O2 /Ot /Oy /G6 /Gd /GR /EHsc /Zp4
+// ============================================================================
+// bin: xb
+// va: 0x0014F270
+// tool: Claude Haiku
+
+class Q_0014F270 {
+public:
+    virtual void d0() {}
+    virtual void d1() {}
+    virtual void d2() {}
+    virtual void d3() {}
+    virtual void d4() {}
+    virtual void d5() {}
+    virtual void d6() {}
+    virtual void d7() {}
+    virtual void d8() {}
+    virtual void d9() {}
+    virtual void d10() {}
+    virtual void d11() {}
+    virtual void d12() {}
+    virtual void d13() {}
+    virtual void d14() {}
+    virtual void d15() {}
+    virtual void d16() {}
+    virtual void d17() {}
+    virtual void d18() {}
+    virtual void d19() {}
+    virtual void d20() {}
+    virtual void d21() {}
+    virtual void d22() {}
+    virtual void d23() {}
+    virtual void d24() {}
+    virtual void d25() {}
+    virtual void d26() {}
+    virtual void d27() {}
+    virtual void d28() {}
+    virtual void d29() {}
+    virtual void d30() {}
+    virtual void d31() {}
+    virtual void d32() {}
+    virtual void d33() {}
+    virtual void d34() {}
+    virtual void d35() {}
+    virtual void d36() {}
+    virtual void d37() {}
+    virtual void d38() {}
+    virtual void d39() {}
+    virtual void d40() {}
+    virtual void d41() {}
+    virtual void d42() {}
+    virtual void f43(int a) {}
+};
+
+class Obj_0014F270 {
+public:
+    char m_00[0xac];
+    Q_0014F270* m_ac;
+    Q_0014F270* m_b0;
+    unsigned char m_b4;
+    void sub_0014F270(int a);
+};
+
+void Obj_0014F270::sub_0014F270(int a) {
+    if (m_ac != 0) {
+        if (m_b4 != 0) {
+            m_ac->f43(a);
+        }
+    }
+    if (m_b0 != 0) {
+        m_b0->f43(a);
+    }
+}
 
 // ============================================================================
 // [VERIFIED] BlendCamera::vfunc_00 (0x0014F2C0, 6 B)
