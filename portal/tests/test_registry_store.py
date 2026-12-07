@@ -77,13 +77,16 @@ def test_a_registry_with_no_archive_beside_it_is_as_before(tmp_path, archive_on)
     assert RS.live_only(json.loads(live.read_text()), live)["entries"].keys() == {"xb:0x00011000"}
 
 
-def test_the_repository_is_pc_only(archive_on):
-    """As committed: the Xbox, prototype and PS2 matches are in reports/archive/, the live registry is the PC's."""
-    assert RS.archived_groups() == {"xb", "proto", "ps2"}
+def test_the_repository_works_on_pc_xbox_and_ps2(archive_on):
+    """As committed on the xbox-ps2 branch: the Xbox and PS2 matches are back in the live registry (upstream's
+    "Coming back to a version", reports/archive/README.md); only the prototype stays archived."""
+    assert RS.archived_groups() == {"proto"}
     live = json.loads(RS.LIVE.read_text(encoding="utf-8"))["entries"]
-    assert live and all(e["bin"] == "pc" for e in live.values())
+    bins = {RS.group_of(e["bin"]) for e in live.values()}
+    assert bins == {"pc", "xb", "ps2"}
+    assert RS.is_active("xb") and RS.is_active("ps2") and RS.is_active("ps2pause") and RS.is_archived("proto")
     every = RS.entries()
-    assert any(k.startswith("xb:") for k in every) and any(k.startswith("ps2") for k in every)
+    assert any(k.startswith("proto:") for k in every)             # the archive is still read
 
 
 def test_the_portal_turns_archived_builds_down(archive_on):
@@ -92,13 +95,15 @@ def test_the_portal_turns_archived_builds_down(archive_on):
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     S = importlib.import_module("decomp_portal_server")
+    # xbox-ps2 branch: the prototype is the archived build here; the Xbox game is worked on again.
+    proto = {"id": "proto_00012000", "bin": "proto", "fva_int": 0x12000, "size": 4, "symbol": "sub_00012000", "flags": "/O2"}
     xb = {"id": "xb_00011000", "bin": "xb", "fva_int": 0x11000, "size": 4, "symbol": "sub_00011000", "flags": "/O2"}
     pc = {"id": "pc_00401000", "bin": "pc", "fva_int": 0x401000, "size": 4, "symbol": "sub_00401000", "flags": "/O2"}
-    assert S.archived(xb) and not S.archived(pc)
-    assert not S.in_default_queue(xb) and S.in_default_queue(pc)
+    assert S.archived(proto) and not S.archived(pc) and not S.archived(xb)
+    assert not S.in_default_queue(proto) and S.in_default_queue(pc)
     with pytest.raises(ValueError, match="PC game only"):
-        S.record_verified(xb, "void f() {}", "me", "test", {}, write=False)
-    assert S.describe_verified(xb, "Does a thing.", "me") == S.ARCHIVED_HELP
+        S.record_verified(proto, "void f() {}", "me", "test", {}, write=False)
+    assert S.describe_verified(proto, "Does a thing.", "me") == S.ARCHIVED_HELP
 
 
 def test_the_status_block_says_what_is_archived():
@@ -108,3 +113,6 @@ def test_the_status_block_says_what_is_archived():
     assert "PC game only for now" in text and "the Xbox game (2)" in text and "April 2006 Xbox prototype (1)" in text
     assert "| Xbox" not in text
     assert "| Xbox `default.xbe`" in RO.status_block(reg, None, set())
+    # xbox-ps2 branch: with only the prototype archived, the Xbox column is back and the prototype line says so
+    both = RO.status_block(reg, None, {"proto"})
+    assert "| Xbox `default.xbe`" in both and "archived in `reports/archive/`" in both and "PC game only" not in both

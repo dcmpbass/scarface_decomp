@@ -68,18 +68,18 @@
   "unattributed": 0,
   "queue": {
     "pc": 10453,
-    "xb": 0,
+    "xb": 8398,
     "proto": 0,
-    "ps2": 0,
-    "total": 10453,
+    "ps2": 20504,
+    "total": 18851,
     "tiers": {
-      "TIER_1_QUICK": 115,
-      "TIER_2_SMALL": 741,
-      "TIER_3_MEDIUM": 1999,
-      "TIER_4_LARGE": 7598
+      "TIER_1_QUICK": 158,
+      "TIER_2_SMALL": 1071,
+      "TIER_3_MEDIUM": 3503,
+      "TIER_4_LARGE": 14119
     },
-    "bytes": 2482054,
-    "stubs": 0
+    "bytes": 4747930,
+    "stubs": 78
   },
   "good_first": [
     {
@@ -155,8 +155,6 @@
     "readable": 184
   },
   "archived": {
-    "proto": 12776,
-    "ps2": 3793,
-    "xb": 13805
+    "proto": 12776
   }
 }

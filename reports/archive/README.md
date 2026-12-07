@@ -1,5 +1,11 @@
 # The archive: the other versions' matches
 
+> **On the `xbox-ps2` branch (dcmpbass fork):** the Xbox and PS2 matches came back, as described under
+> "Coming back to a version" below: the entries of `registry_xb.json` and `registry_ps2.json` were moved,
+> unchanged, into `reports/verified_registry.json`, and those two files were deleted. Only
+> `registry_proto.json` (the April 2006 prototype) is still archived here. See the README's
+> "This branch: Xbox + PS2, continued" section.
+
 Since 7 December 2026 the project works on the PC game (`Scarface.exe` 1.00.2) only. The matches already made
 of the other versions were moved out of `reports/verified_registry.json` into this folder, as they were:
 

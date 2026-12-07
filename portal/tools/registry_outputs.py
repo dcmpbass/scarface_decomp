@@ -277,8 +277,9 @@ def pc_totals(registry: dict, recon_dir: Path) -> dict:
 
 def status_block(registry: dict, pc: Optional[dict] = None, archived: Optional[set] = None) -> str:
     """archived: the groups of builds kept in reports/archive/ (registry_store.py); with any, the block is the
-    PC game's alone and says what is archived."""
-    if archived:
+    PC game's alone and says what is archived (branch xbox-ps2: only while the Xbox game is archived; with the Xbox
+    and PS2 matches back in the live registry the block shows them again and says the prototype stays archived)."""
+    if archived and "xb" in archived:
         return _status_block_pc(registry, pc, archived)
     entries = list(registry.get("entries", {}).values())
     is_stub = stub_test()
@@ -304,7 +305,8 @@ def status_block(registry: dict, pc: Optional[dict] = None, archived: Optional[s
         "| :--- | ---: | ---: | ---: |",
         f"| Verified functions | **{by['pc']:,}** | {by['xb']:,} | {by['pc'] + by['xb']:,} |",
         "",
-    ] + ([f"Plus {by['proto']:,} in the April 2006 Xbox prototype (`game.xbe`), unreleased code, counted on its own.", ""]
+    ] + ([f"Plus {by['proto']:,} in the April 2006 Xbox prototype (`game.xbe`), unreleased code, counted on its own"
+          + (", archived in `reports/archive/`." if "proto" in (archived or ()) else "."), ""]
          if by["proto"] else []) + ([f"Plus {ps2:,} in the PS2 game (`SLUS_211.11` and its overlays), built with its own "
                                      "compiler, counted on its own.", ""]
          if ps2 else []) + [
