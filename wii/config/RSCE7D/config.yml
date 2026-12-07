@@ -1,0 +1,13 @@
+# decomp-toolkit project config for Scarface: The World Is Yours (Wii, NTSC-U, RSCE7D).
+# object: the game's program with its header's BSS size word widened from 0x312C to 0x1132F4 (see README.md and
+# tools/prepare_dol.py, which makes it from your own copy: retail sha1 e530fd59c2d2f6540fd1eff6f7150f4d0e81ff4f).
+# The start-up code clears .sbss2/.bss outside the header's BSS range; decomp-toolkit needs them inside it, and
+# its rebuild writes the widened range, so the rebuilt main.dol is checked against this copy byte for byte.
+object: orig/RSCE7D/sys/main.dol
+hash: c862f57e9eb53d2aa8c54c6df333d81ec5b21ba5
+symbols: config/RSCE7D/symbols.txt
+splits: config/RSCE7D/splits.txt
+mw_comment_version: 14
+detect_objects: true
+detect_strings: true
+write_asm: true

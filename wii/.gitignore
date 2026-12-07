@@ -1,0 +1,41 @@
+# IDE folders
+.idea/
+.vs/
+
+# Caches
+__pycache__
+.mypy_cache
+.cache/
+
+# Your copy of the game: never commit it (put main.dol in orig/RSCE7D/sys/, see README.md)
+orig/*/*
+!orig/*/.gitkeep
+*.dol
+*.rel
+*.elf
+*.o
+*.map
+*.MAP
+*.iso
+*.wbfs
+*.rvz
+*.wia
+*.ciso
+*.gcm
+
+# Build files (dtk writes the game's assembly to build/RSCE7D/asm at build time: never commit it)
+build/
+.ninja_*
+build.ninja
+*.s
+
+# decompctx output
+ctx.*
+*.ctx
+
+# Generated configs (objdiff.json is committed so objdiff can open the project before configure.py runs)
+compile_commands.json
+
+# Miscellaneous
+/*.txt
+*.exe

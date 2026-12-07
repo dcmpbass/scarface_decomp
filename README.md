@@ -1,3 +1,10 @@
+<!-- wii-branch:start -->
+> **Branch `wii`: the Wii version (RSCE7D) is in [`wii/`](wii/README.md).** It is continued by dcmpbass on this
+> fork; the upstream project is PC-only and never had a Wii version. Status: 4,017 of
+> 30,392 functions, 28,712 of 5,626,460 code bytes (so far only tiny functions of 1-3 instructions). The rest
+> of this README is upstream's, about the PC version.
+<!-- wii-branch:end -->
+
 # scarface_decomp
 
 ![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B)
